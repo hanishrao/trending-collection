@@ -1,15 +1,20 @@
 {
-  "updated_at": "2026-12-01T18:25:30.841744+00:00",
-  "snapshot_date": "2026-12-01",
+  "updated_at": "2026-12-02T23:40:08.508817+00:00",
+  "snapshot_date": "2026-12-02",
   "tracking_started": "2026-11-03",
-  "comparison_date": "2026-11-30",
+  "comparison_date": "2026-12-01",
   "comparison_interval_days": 1,
-  "window_start": "2026-11-25",
+  "window_start": "2026-11-26",
   "observed_days_7d": 7,
   "window_days": 7,
   "sample_limit": 20,
   "scope": "Observed Hugging Face top-20 rankings; positive rank_change means rising.",
   "daily_leaders": [
+    {
+      "date": "2026-12-02",
+      "id": "Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo"
+    },
     {
       "date": "2026-12-01",
       "id": "thinkingmachines/Inkling-2-Mini",
@@ -39,53 +44,48 @@
       "date": "2026-11-26",
       "id": "thinkingmachines/Inkling-2-Mini",
       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
-    },
-    {
-      "date": "2026-11-25",
-      "id": "thinkingmachines/Inkling-2-Mini",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
     }
   ],
   "items": [
     {
-      "id": "thinkingmachines/Inkling-2-Mini",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "id": "Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
       "rank": 1,
-      "status": "continuing",
-      "first_seen": "2026-11-21",
-      "appearances_7d": 7,
-      "rank_change": 0,
-      "likes_change": 244
-    },
-    {
-      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-      "rank": 2,
-      "status": "continuing",
-      "first_seen": "2026-11-25",
-      "appearances_7d": 7,
-      "rank_change": 0,
-      "likes_change": 164
-    },
-    {
-      "id": "baidu/Unlimited-SVG",
-      "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "rank": 3,
       "status": "new",
-      "first_seen": "2026-12-01",
+      "first_seen": "2026-12-02",
       "appearances_7d": 1,
       "rank_change": null,
       "likes_change": null
     },
     {
-      "id": "SulphurAI/Sulphur-3",
-      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "id": "baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "rank": 2,
+      "status": "continuing",
+      "first_seen": "2026-12-01",
+      "appearances_7d": 2,
+      "rank_change": 1,
+      "likes_change": 673
+    },
+    {
+      "id": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "rank": 3,
+      "status": "continuing",
+      "first_seen": "2026-11-21",
+      "appearances_7d": 7,
+      "rank_change": -2,
+      "likes_change": -3180
+    },
+    {
+      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "rank": 4,
       "status": "continuing",
-      "first_seen": "2026-11-22",
+      "first_seen": "2026-11-25",
       "appearances_7d": 7,
-      "rank_change": 0,
-      "likes_change": 67
+      "rank_change": -2,
+      "likes_change": -4
     },
     {
       "id": "kandinskylab/Kandinsky-ImageSR-2.0",
@@ -93,157 +93,157 @@
       "rank": 5,
       "status": "continuing",
       "first_seen": "2026-11-28",
-      "appearances_7d": 4,
-      "rank_change": 0,
-      "likes_change": 116
-    },
-    {
-      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-      "rank": 6,
-      "status": "continuing",
-      "first_seen": "2026-11-27",
       "appearances_7d": 5,
-      "rank_change": 1,
-      "likes_change": 68
+      "rank_change": 0,
+      "likes_change": -4
     },
     {
-      "id": "Lightricks/LTX-2.5",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "rank": 7,
-      "status": "continuing",
-      "first_seen": "2026-11-03",
-      "appearances_7d": 7,
-      "rank_change": -1,
-      "likes_change": 200
-    },
-    {
-      "id": "unsloth/Inkling-2-Mini-GGUF",
-      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
-      "rank": 8,
-      "status": "continuing",
-      "first_seen": "2026-11-21",
-      "appearances_7d": 7,
-      "rank_change": -5,
-      "likes_change": 79
-    },
-    {
-      "id": "ibm-granite/granite-docling-v2-2b",
-      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-      "rank": 9,
-      "status": "new",
-      "first_seen": "2026-12-01",
-      "appearances_7d": 1,
-      "rank_change": null,
-      "likes_change": null
-    },
-    {
-      "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
-      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
-      "rank": 10,
-      "status": "continuing",
-      "first_seen": "2026-11-26",
-      "appearances_7d": 6,
-      "rank_change": -1,
-      "likes_change": 69
-    },
-    {
-      "id": "mistralai/Mistral-Multimodal-Embed-1B",
-      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
-      "rank": 11,
-      "status": "new",
-      "first_seen": "2026-12-01",
-      "appearances_7d": 1,
-      "rank_change": null,
-      "likes_change": null
-    },
-    {
-      "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-      "rank": 12,
+      "id": "SulphurAI/Sulphur-3",
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "rank": 6,
       "status": "continuing",
       "first_seen": "2026-11-22",
       "appearances_7d": 7,
       "rank_change": -2,
-      "likes_change": 47
+      "likes_change": -266
     },
     {
-      "id": "poseljacob/Inkling-2-Mini-tweet-v5",
-      "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
-      "rank": 13,
-      "status": "new",
-      "first_seen": "2026-12-01",
-      "appearances_7d": 1,
-      "rank_change": null,
-      "likes_change": null
-    },
-    {
-      "id": "sand-ai/MAGI-2-preview",
-      "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
-      "rank": 14,
+      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "rank": 7,
       "status": "continuing",
       "first_seen": "2026-11-27",
-      "appearances_7d": 5,
-      "rank_change": 1,
-      "likes_change": 55
+      "appearances_7d": 6,
+      "rank_change": -1,
+      "likes_change": -47
     },
     {
-      "id": "llamaindex/OCRia-nano-1",
-      "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
-      "rank": 15,
+      "id": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "rank": 8,
       "status": "continuing",
-      "first_seen": "2026-11-25",
+      "first_seen": "2026-11-03",
       "appearances_7d": 7,
-      "rank_change": -7,
-      "likes_change": 52
+      "rank_change": -1,
+      "likes_change": -435
+    },
+    {
+      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "rank": 9,
+      "status": "continuing",
+      "first_seen": "2026-11-21",
+      "appearances_7d": 7,
+      "rank_change": -1,
+      "likes_change": -144
+    },
+    {
+      "id": "ibm-granite/granite-docling-v2-2b",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "rank": 10,
+      "status": "continuing",
+      "first_seen": "2026-12-01",
+      "appearances_7d": 2,
+      "rank_change": -1,
+      "likes_change": 105
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "rank": 11,
+      "status": "continuing",
+      "first_seen": "2026-11-26",
+      "appearances_7d": 7,
+      "rank_change": -1,
+      "likes_change": -77
     },
     {
       "id": "inclusionAI/Ming-Image-0.2-Design",
       "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
-      "rank": 16,
+      "rank": 12,
       "status": "continuing",
       "first_seen": "2026-11-30",
-      "appearances_7d": 2,
-      "rank_change": 3,
-      "likes_change": 63
+      "appearances_7d": 3,
+      "rank_change": 4,
+      "likes_change": -57
     },
     {
-      "id": "harness-hub/Inkling-2-Mini-pi-adapted",
-      "url": "https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted",
-      "rank": 17,
+      "id": "google/cellgemma-e4b",
+      "url": "https://huggingface.co/google/cellgemma-e4b",
+      "rank": 13,
       "status": "new",
-      "first_seen": "2026-12-01",
+      "first_seen": "2026-12-02",
       "appearances_7d": 1,
       "rank_change": null,
       "likes_change": null
+    },
+    {
+      "id": "mistralai/Mistral-Multimodal-Embed-1B",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+      "rank": 14,
+      "status": "continuing",
+      "first_seen": "2026-12-01",
+      "appearances_7d": 2,
+      "rank_change": -3,
+      "likes_change": 95
     },
     {
       "id": "Qwen/Qwen3.8-27B",
       "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-      "rank": 18,
+      "rank": 15,
       "status": "continuing",
       "first_seen": "2026-11-03",
       "appearances_7d": 7,
-      "rank_change": -2,
-      "likes_change": 91
+      "rank_change": 3,
+      "likes_change": -1378
     },
     {
-      "id": "higurashi-ai/Haru-4B",
-      "url": "https://huggingface.co/higurashi-ai/Haru-4B",
-      "rank": 19,
+      "id": "poseljacob/Inkling-2-Mini-tweet-v5",
+      "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+      "rank": 16,
+      "status": "continuing",
+      "first_seen": "2026-12-01",
+      "appearances_7d": 2,
+      "rank_change": -3,
+      "likes_change": 131
+    },
+    {
+      "id": "sand-ai/MAGI-2-preview",
+      "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
+      "rank": 17,
+      "status": "continuing",
+      "first_seen": "2026-11-27",
+      "appearances_7d": 6,
+      "rank_change": -3,
+      "likes_change": -97
+    },
+    {
+      "id": "facebook/sam-3d-body-dinov3",
+      "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+      "rank": 18,
       "status": "reentry",
-      "first_seen": "2026-11-15",
-      "appearances_7d": 3,
+      "first_seen": "2026-11-24",
+      "appearances_7d": 2,
       "rank_change": null,
       "likes_change": null
     },
     {
-      "id": "sliderforthewin/Looped-Qwen3.8-27B",
-      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B",
+      "id": "llamaindex/OCRia-nano-1",
+      "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+      "rank": 19,
+      "status": "continuing",
+      "first_seen": "2026-11-25",
+      "appearances_7d": 7,
+      "rank_change": -4,
+      "likes_change": -90
+    },
+    {
+      "id": "strata-engine/Inkling-2-Mini-Strata",
+      "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
       "rank": 20,
-      "status": "new",
-      "first_seen": "2026-12-01",
-      "appearances_7d": 1,
+      "status": "reentry",
+      "first_seen": "2026-11-26",
+      "appearances_7d": 6,
       "rank_change": null,
       "likes_change": null
     }

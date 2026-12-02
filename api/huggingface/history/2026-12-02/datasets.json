@@ -1,0 +1,730 @@
+{
+  "title": "Hugging Face Trending Datasets",
+  "source": "https://huggingface.co/datasets?sort=trending",
+  "updated_at": "2026-12-02T23:40:08.521864+00:00",
+  "ranking": "huggingface_trending_score",
+  "download_window_days": 30,
+  "items": [
+    {
+      "rank": 1,
+      "id": "Vyber07/cyber-security",
+      "url": "https://huggingface.co/datasets/Vyber07/cyber-security",
+      "downloads_30d": 136441,
+      "downloads_all_time": 151932,
+      "likes": 2377,
+      "trending_score": 421,
+      "created_at": "2026-05-30T16:41:46.000Z",
+      "last_modified": "2026-08-31T17:57:10.000Z",
+      "licenses": [
+        "apache-2.0"
+      ],
+      "tags": [
+        "task_categories:text-generation",
+        "task_categories:question-answering",
+        "language:en",
+        "license:apache-2.0",
+        "size_categories:n<1K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us",
+        "cybersecurity",
+        "penetration-testing",
+        "red-team",
+        "blue-team",
+        "web-security",
+        "cloud-security",
+        "malware",
+        "forensics",
+        "exploit",
+        "vulnerability",
+        "iot",
+        "ai-security",
+        "bug-bounty",
+        "offensive-security",
+        "defensive-security"
+      ],
+      "task_categories": [
+        "text-generation",
+        "question-answering"
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "nvidia/simready-assets",
+      "url": "https://huggingface.co/datasets/nvidia/simready-assets",
+      "downloads_30d": 1197359,
+      "downloads_all_time": 2429229,
+      "likes": 1822,
+      "trending_score": 102,
+      "created_at": "2026-06-29T15:38:26.000Z",
+      "last_modified": "2026-11-19T22:07:42.000Z",
+      "licenses": [
+        "cc-by-4.0"
+      ],
+      "tags": [
+        "license:cc-by-4.0",
+        "region:us",
+        "simready"
+      ],
+      "task_categories": []
+    },
+    {
+      "rank": 3,
+      "id": "google/physical-engineerings-last-exam",
+      "url": "https://huggingface.co/datasets/google/physical-engineerings-last-exam",
+      "downloads_30d": 644306,
+      "downloads_all_time": 645598,
+      "likes": 335,
+      "trending_score": 36,
+      "created_at": "2026-10-18T08:54:22.000Z",
+      "last_modified": "2026-11-25T01:51:01.000Z",
+      "licenses": [
+        "cc-by-4.0"
+      ],
+      "tags": [
+        "benchmark:official",
+        "benchmark:eval-yaml",
+        "task_categories:text-generation",
+        "task_categories:question-answering",
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:n<1K",
+        "format:parquet",
+        "modality:document",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "library:harbor",
+        "arxiv:2610.30537",
+        "region:us",
+        "benchmark",
+        "agents",
+        "engineering",
+        "electrical-engineering",
+        "civil-engineering",
+        "structural-engineering",
+        "mechanical-engineering",
+        "harbor"
+      ],
+      "task_categories": [
+        "text-generation",
+        "question-answering"
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "harness-hub/UltraTerminal",
+      "url": "https://huggingface.co/datasets/harness-hub/UltraTerminal",
+      "downloads_30d": 3391,
+      "downloads_all_time": 3391,
+      "likes": 82,
+      "trending_score": 25.5,
+      "created_at": "2026-11-27T05:34:24.000Z",
+      "last_modified": "2026-12-02T15:22:41.000Z",
+      "licenses": [
+        "other"
+      ],
+      "tags": [
+        "language:en",
+        "license:other",
+        "size_categories:1K<n<10K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "library:harbor",
+        "library:openenv",
+        "region:us",
+        "agents",
+        "coding",
+        "cyber",
+        "knowledge-work",
+        "business-automation",
+        "harbor",
+        "openenv",
+        "reinforcement-learning"
+      ],
+      "task_categories": []
+    },
+    {
+      "rank": 5,
+      "id": "liumindmind/Fable-Kawaii-3D-ThreeJS",
+      "url": "https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS",
+      "downloads_30d": 19691,
+      "downloads_all_time": 19691,
+      "likes": 79,
+      "trending_score": 25,
+      "created_at": "2026-11-29T01:52:26.000Z",
+      "last_modified": "2026-11-30T13:38:25.000Z",
+      "licenses": [
+        "mit"
+      ],
+      "tags": [
+        "task_categories:text-generation",
+        "language:en",
+        "language:zh",
+        "language:ja",
+        "license:mit",
+        "size_categories:1K<n<10K",
+        "format:json",
+        "modality:image",
+        "modality:text",
+        "modality:video",
+        "modality:3d",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us",
+        "3d",
+        "threejs",
+        "kawaii",
+        "diorama",
+        "code",
+        "html",
+        "javascript",
+        "sft",
+        "dpo",
+        "bilingual"
+      ],
+      "task_categories": [
+        "text-generation"
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "Angais/pixel-art-atlas-1.4m",
+      "url": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m",
+      "downloads_30d": 88238,
+      "downloads_all_time": 88238,
+      "likes": 733,
+      "trending_score": 18,
+      "created_at": "2026-11-06T12:37:24.000Z",
+      "last_modified": "2026-11-06T13:05:13.000Z",
+      "licenses": [
+        "cc0-1.0"
+      ],
+      "tags": [
+        "task_categories:text-to-image",
+        "language:en",
+        "license:cc0-1.0",
+        "size_categories:1M<n<10M",
+        "format:parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us",
+        "pixel-art",
+        "sprites",
+        "synthetic",
+        "ai-generated"
+      ],
+      "task_categories": [
+        "text-to-image"
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "bones-studio/seed",
+      "url": "https://huggingface.co/datasets/bones-studio/seed",
+      "downloads_30d": 19895,
+      "downloads_all_time": 62174,
+      "likes": 528,
+      "trending_score": 16.5,
+      "created_at": "2026-03-10T23:17:48.000Z",
+      "last_modified": "2026-05-03T15:03:12.000Z",
+      "licenses": [
+        "other"
+      ],
+      "tags": [
+        "task_categories:robotics",
+        "task_categories:text-to-video",
+        "task_categories:video-text-to-text",
+        "language:en",
+        "license:other",
+        "size_categories:100K<n<1M",
+        "region:us",
+        "motion-capture",
+        "humanoid-robotics",
+        "human-motion",
+        "physical-ai",
+        "whole-body-control",
+        "NVIDIA-SOMA",
+        "Unitree-G1",
+        "BVH",
+        "MuJoCo",
+        "language-to-action",
+        "locomotion",
+        "gesture",
+        "dance",
+        "object-interaction",
+        "multimodal",
+        "annotated"
+      ],
+      "task_categories": [
+        "robotics",
+        "text-to-video",
+        "video-text-to-text"
+      ]
+    },
+    {
+      "rank": 8,
+      "id": "ccore/ThreeJS-3D-Scenes-v2",
+      "url": "https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2",
+      "downloads_30d": 7215,
+      "downloads_all_time": 7215,
+      "likes": 102,
+      "trending_score": 14.5,
+      "created_at": "2026-11-17T22:46:50.000Z",
+      "last_modified": "2026-11-17T22:47:16.000Z",
+      "licenses": [
+        "mit"
+      ],
+      "tags": [
+        "task_categories:text-generation",
+        "language:en",
+        "license:mit",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:image",
+        "modality:text",
+        "modality:3d",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us",
+        "3d",
+        "threejs",
+        "code",
+        "reasoning",
+        "conversational",
+        "html",
+        "javascript",
+        "voxel",
+        "multidomain"
+      ],
+      "task_categories": [
+        "text-generation"
+      ]
+    },
+    {
+      "rank": 9,
+      "id": "LumineResearch/Lumine2-data",
+      "url": "https://huggingface.co/datasets/LumineResearch/Lumine2-data",
+      "downloads_30d": 1549,
+      "downloads_all_time": 1549,
+      "likes": 72,
+      "trending_score": 14.5,
+      "created_at": "2026-11-30T20:36:00.000Z",
+      "last_modified": "2026-12-02T05:58:21.000Z",
+      "licenses": [
+        "cc-by-4.0"
+      ],
+      "tags": [
+        "language:zh",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "modality:video",
+        "library:webdataset",
+        "arxiv:2612.02332",
+        "region:us",
+        "gaming",
+        "gameplay",
+        "video",
+        "keyboard-and-mouse",
+        "generalist-agent",
+        "multimodal",
+        "webdataset",
+        "lumine2"
+      ],
+      "task_categories": []
+    },
+    {
+      "rank": 10,
+      "id": "Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill",
+      "url": "https://huggingface.co/datasets/Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill",
+      "downloads_30d": 1036,
+      "downloads_all_time": 1036,
+      "likes": 82,
+      "trending_score": 12,
+      "created_at": "2026-11-21T01:40:14.000Z",
+      "last_modified": "2026-11-26T14:13:28.000Z",
+      "licenses": [
+        "cc-by-sa-4.0",
+        "apache-2.0"
+      ],
+      "tags": [
+        "task_categories:text-generation",
+        "source_datasets:nvidia/Nemotron-RL-coding-competitive_coding",
+        "language:en",
+        "license:cc-by-sa-4.0",
+        "license:apache-2.0",
+        "size_categories:1K<n<10K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us",
+        "reasoning",
+        "distillation",
+        "code",
+        "competitive-programming",
+        "chain-of-thought",
+        "deepseek-v4.1-flash"
+      ],
+      "task_categories": [
+        "text-generation"
+      ]
+    },
+    {
+      "rank": 11,
+      "id": "ArnieRamesh/CounterStrike-Dataset",
+      "url": "https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset",
+      "downloads_30d": 7639,
+      "downloads_all_time": 7639,
+      "likes": 54,
+      "trending_score": 11.5,
+      "created_at": "2026-11-07T10:49:32.000Z",
+      "last_modified": "2026-12-02T21:48:49.000Z",
+      "licenses": [
+        "cc-by-nc-4.0"
+      ],
+      "tags": [
+        "task_categories:reinforcement-learning",
+        "task_categories:image-segmentation",
+        "task_categories:depth-estimation",
+        "task_categories:object-detection",
+        "license:cc-by-nc-4.0",
+        "size_categories:10K<n<100K",
+        "modality:video",
+        "modality:audio",
+        "modality:tabular",
+        "modality:3d",
+        "library:webdataset",
+        "arxiv:2612.01376",
+        "region:us",
+        "video",
+        "audio",
+        "tabular",
+        "3d",
+        "world-models",
+        "counter-strike-2",
+        "cs2",
+        "multi-agent",
+        "gameplay",
+        "webdataset",
+        "video-action",
+        "arxiv:2612.01376"
+      ],
+      "task_categories": [
+        "reinforcement-learning",
+        "image-segmentation",
+        "depth-estimation",
+        "object-detection"
+      ]
+    },
+    {
+      "rank": 12,
+      "id": "poseljacob/tweet-human-vs-ai-v5",
+      "url": "https://huggingface.co/datasets/poseljacob/tweet-human-vs-ai-v5",
+      "downloads_30d": 1888,
+      "downloads_all_time": 1888,
+      "likes": 66,
+      "trending_score": 11.5,
+      "created_at": "2026-11-30T18:02:07.000Z",
+      "last_modified": "2026-11-30T18:03:58.000Z",
+      "licenses": [
+        "mit"
+      ],
+      "tags": [
+        "task_categories:text-classification",
+        "task_categories:text-generation",
+        "language:en",
+        "license:mit",
+        "region:us"
+      ],
+      "task_categories": [
+        "text-classification",
+        "text-generation"
+      ]
+    },
+    {
+      "rank": 13,
+      "id": "Vinyeh/AutoOntologyBench",
+      "url": "https://huggingface.co/datasets/Vinyeh/AutoOntologyBench",
+      "downloads_30d": 1519,
+      "downloads_all_time": 1519,
+      "likes": 72,
+      "trending_score": 11,
+      "created_at": "2026-11-08T09:00:06.000Z",
+      "last_modified": "2026-11-28T13:02:23.000Z",
+      "licenses": [
+        "cc-by-4.0"
+      ],
+      "tags": [
+        "task_categories:text-generation",
+        "task_categories:question-answering",
+        "language:en",
+        "language:zh",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:json",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:2611.27734",
+        "region:us"
+      ],
+      "task_categories": [
+        "text-generation",
+        "question-answering"
+      ]
+    },
+    {
+      "rank": 14,
+      "id": "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+      "url": "https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
+      "downloads_30d": 4329,
+      "downloads_all_time": 15513,
+      "likes": 488,
+      "trending_score": 10.5,
+      "created_at": "2026-09-02T12:52:47.000Z",
+      "last_modified": "2026-10-10T12:16:08.000Z",
+      "licenses": [
+        "apache-2.0"
+      ],
+      "tags": [
+        "task_categories:text-generation",
+        "task_categories:question-answering",
+        "language:en",
+        "license:apache-2.0",
+        "size_categories:10K<n<100K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us",
+        "fable 5.1",
+        "coding",
+        "synthetic",
+        "thinking",
+        "think",
+        "reason",
+        "reasoning",
+        "distill",
+        "distillation",
+        "agent",
+        "agentic",
+        "SFT",
+        "CoT",
+        "code",
+        "programming",
+        "thought",
+        "thoughts",
+        "SWE",
+        "tool-use",
+        "mythos 5.1",
+        "mythos",
+        "fable class",
+        "mythos class",
+        "fable 5",
+        "mythos 5"
+      ],
+      "task_categories": [
+        "text-generation",
+        "question-answering"
+      ]
+    },
+    {
+      "rank": 15,
+      "id": "facedev0/cs2-chat-toxicity-5m",
+      "url": "https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m",
+      "downloads_30d": 352,
+      "downloads_all_time": 352,
+      "likes": 54,
+      "trending_score": 9.5,
+      "created_at": "2026-11-29T17:34:15.000Z",
+      "last_modified": "2026-11-29T17:34:49.000Z",
+      "licenses": [
+        "cc-by-nc-4.0"
+      ],
+      "tags": [
+        "task_categories:text-classification",
+        "task_ids:multi-class-classification",
+        "task_ids:hate-speech-detection",
+        "language:en",
+        "language:multilingual",
+        "license:cc-by-nc-4.0",
+        "size_categories:100K<n<1M",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us",
+        "toxicity",
+        "content-moderation",
+        "hate-speech",
+        "gaming",
+        "counter-strike",
+        "chat",
+        "conversational"
+      ],
+      "task_categories": [
+        "text-classification"
+      ]
+    },
+    {
+      "rank": 16,
+      "id": "ZijunCui/IsaacWave",
+      "url": "https://huggingface.co/datasets/ZijunCui/IsaacWave",
+      "downloads_30d": 72,
+      "downloads_all_time": 72,
+      "likes": 9,
+      "trending_score": 9,
+      "created_at": "2026-11-26T19:54:47.000Z",
+      "last_modified": "2026-12-02T17:02:54.000Z",
+      "licenses": [
+        "cc-by-4.0"
+      ],
+      "tags": [
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "modality:image",
+        "arxiv:2612.00215",
+        "region:us",
+        "audio-visual",
+        "object-removal",
+        "physics-simulation"
+      ],
+      "task_categories": []
+    },
+    {
+      "rank": 17,
+      "id": "Inception3D/HABI-12K",
+      "url": "https://huggingface.co/datasets/Inception3D/HABI-12K",
+      "downloads_30d": 24866,
+      "downloads_all_time": 24866,
+      "likes": 48,
+      "trending_score": 9,
+      "created_at": "2026-11-27T05:36:56.000Z",
+      "last_modified": "2026-12-02T18:03:48.000Z",
+      "licenses": [
+        "cc-by-nc-4.0"
+      ],
+      "tags": [
+        "license:cc-by-nc-4.0",
+        "size_categories:10K<n<100K",
+        "modality:video",
+        "modality:3d",
+        "library:datasets",
+        "library:mlcroissant",
+        "arxiv:2611.37118",
+        "region:us",
+        "3d",
+        "indoor-scenes",
+        "synthetic",
+        "panoramas",
+        "depth-estimation",
+        "novel-view-synthesis"
+      ],
+      "task_categories": []
+    },
+    {
+      "rank": 18,
+      "id": "nvidia/PhysicalAI-Autonomous-Vehicles",
+      "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles",
+      "downloads_30d": 269686,
+      "downloads_all_time": 3804276,
+      "likes": 1172,
+      "trending_score": 8.5,
+      "created_at": "2025-05-27T16:29:36.000Z",
+      "last_modified": "2026-12-01T23:49:07.000Z",
+      "licenses": [
+        "other"
+      ],
+      "tags": [
+        "license:other",
+        "region:us"
+      ],
+      "task_categories": []
+    },
+    {
+      "rank": 19,
+      "id": "Lego-X/UXInteract",
+      "url": "https://huggingface.co/datasets/Lego-X/UXInteract",
+      "downloads_30d": 3810,
+      "downloads_all_time": 3810,
+      "likes": 54,
+      "trending_score": 8.5,
+      "created_at": "2026-11-19T14:22:13.000Z",
+      "last_modified": "2026-12-01T04:18:40.000Z",
+      "licenses": [
+        "other"
+      ],
+      "tags": [
+        "language:en",
+        "license:other",
+        "size_categories:n<1K",
+        "modality:text",
+        "library:datasets",
+        "library:harbor",
+        "library:mlcroissant",
+        "region:us",
+        "rl-environment",
+        "harbor"
+      ],
+      "task_categories": []
+    },
+    {
+      "rank": 20,
+      "id": "yurun-chen/EgoUseBench",
+      "url": "https://huggingface.co/datasets/yurun-chen/EgoUseBench",
+      "downloads_30d": 185,
+      "downloads_all_time": 185,
+      "likes": 56,
+      "trending_score": 8.5,
+      "created_at": "2026-11-25T12:20:35.000Z",
+      "last_modified": "2026-12-02T16:17:41.000Z",
+      "licenses": [
+        "other"
+      ],
+      "tags": [
+        "task_categories:video-text-to-text",
+        "language:en",
+        "license:other",
+        "arxiv:2611.34466",
+        "region:us",
+        "benchmark",
+        "computer-use",
+        "egocentric-video",
+        "agent"
+      ],
+      "task_categories": [
+        "video-text-to-text"
+      ]
+    }
+  ]
+}

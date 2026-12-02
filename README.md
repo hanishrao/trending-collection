@@ -5,7 +5,7 @@ Discover GitHub repositories, Hugging Face models and datasets worth exploring.
 
 [GitHub](#github) · [Models](#models) · [Datasets](#datasets) · [Analytics](#analytics) · [Archives](#archives) · [API & RSS](#api)
 
-**3,514 GitHub days archived since 2015** · **6 featured languages** · **Daily collection**
+**3,515 GitHub days archived since 2015** · **6 featured languages** · **Daily collection**
 
 Hugging Face history begins with the first saved snapshot. Each source’s collection date appears below.
 
@@ -13,15 +13,15 @@ Hugging Face history begins with the first saved snapshot. Each source’s colle
 
 | Explore | Source freshness | Start here |
 |---|---|---|
-| GitHub | Latest archive: 2026-12-01 | Browse tools and libraries across six featured languages |
-| Hugging Face models | 2026-12-01 18:25 UTC | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
-| Hugging Face datasets | 2026-12-01 18:25 UTC | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) |
+| GitHub | Latest archive: 2026-12-02 | Browse tools and libraries across six featured languages |
+| Hugging Face models | 2026-12-02 23:40 UTC | [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) |
+| Hugging Face datasets | 2026-12-02 23:40 UTC | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) |
 
 <a id="github"></a>
 
 ## 🔥 Today's Trending · GitHub trending
 
-Archive date: **2026-12-01**. One pick per featured language; expand for the top three.
+Archive date: **2026-12-02**. One pick per featured language; expand for the top three.
 
 | Repository | Language | What it does |
 |---|---|---|
@@ -58,47 +58,47 @@ Archive date: **2026-12-01**. One pick per featured language; expand for the top
 
 </details>
 
-[Full GitHub day](./2026/2026-12-01.md)
+[Full GitHub day](./2026/2026-12-02.md)
 
 <a id="models"></a>
 
 ## 🤗 Hugging Face models
 
-Collected 2026-12-01 18:25 UTC · Top 20 by Hugging Face trending rank.
+Collected 2026-12-02 23:40 UTC · Top 20 by Hugging Face trending rank.
 
 | Model | Task | Parameters | Downloads · 30d | Likes |
 |---|---|---|---|---|
-| [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | image-text-to-text | 26.4B | 264,829 | 7,070 |
-| [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) | text-generation | — | 793,413 | 1,077 |
-| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | image-text-to-text | 3.3B | 206 | 652 |
-| [SulphurAI/Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3) | — | — | 1,033,077 | 1,605 |
-| [kandinskylab/Kandinsky-ImageSR-2.0](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) | image-to-image | 4B | 4,002 | 563 |
+| [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | text-generation | 1.1T | 3,035 | 1,584 |
+| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | image-text-to-text | 3.3B | 5,610 | 1,325 |
+| [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | image-text-to-text | 26.4B | 286,752 | 3,890 |
+| [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) | text-generation | — | 881,090 | 1,073 |
+| [kandinskylab/Kandinsky-ImageSR-2.0](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) | image-to-image | 4B | 5,452 | 559 |
 
 <details>
 <summary>Explore all 20 models</summary>
 
 | Model | Task | Parameters | Downloads · 30d | Likes |
 |---|---|---|---|---|
-| [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | image-text-to-text | 26.4B | 264,829 | 7,070 |
-| [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) | text-generation | — | 793,413 | 1,077 |
-| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | image-text-to-text | 3.3B | 206 | 652 |
-| [SulphurAI/Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3) | — | — | 1,033,077 | 1,605 |
-| [kandinskylab/Kandinsky-ImageSR-2.0](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) | image-to-image | 4B | 4,002 | 563 |
-| [ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF) | text-generation | — | 201,798 | 505 |
-| [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | image-to-video | — | 3,075,785 | 14,211 |
-| [unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) | image-text-to-text | — | 4,564,134 | 1,847 |
-| [ibm-granite/granite-docling-v2-2b](https://huggingface.co/ibm-granite/granite-docling-v2-2b) | image-text-to-text | 2.7B | 602 | 223 |
-| [nvidia/Nemotron-Labs-Image-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B) | text-to-image | 32.6B | 3,190 | 533 |
-| [mistralai/Mistral-Multimodal-Embed-1B](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) | feature-extraction | 1.2B | 932 | 190 |
-| [AtomicChat/Inkling-2-Mini-Uncensored-GGUF](https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF) | image-text-to-text | — | 1,758,702 | 1,225 |
-| [poseljacob/Inkling-2-Mini-tweet-v5](https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5) | — | — | 0 | 143 |
-| [sand-ai/MAGI-2-preview](https://huggingface.co/sand-ai/MAGI-2-preview) | image-text-to-video | — | 0 | 523 |
-| [llamaindex/OCRia-nano-1](https://huggingface.co/llamaindex/OCRia-nano-1) | image-to-text | — | 17,416 | 522 |
-| [inclusionAI/Ming-Image-0.2-Design](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) | text-to-image | — | 1,623 | 363 |
-| [harness-hub/Inkling-2-Mini-pi-adapted](https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted) | image-text-to-text | — | 261 | 147 |
-| [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | image-text-to-text | 27.8B | 4,953,420 | 22,182 |
-| [higurashi-ai/Haru-4B](https://huggingface.co/higurashi-ai/Haru-4B) | audio-to-audio | 5.3B | 13,368 | 1,302 |
-| [sliderforthewin/Looped-Qwen3.8-27B](https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B) | — | — | 0 | 116 |
+| [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | text-generation | 1.1T | 3,035 | 1,584 |
+| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | image-text-to-text | 3.3B | 5,610 | 1,325 |
+| [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | image-text-to-text | 26.4B | 286,752 | 3,890 |
+| [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) | text-generation | — | 881,090 | 1,073 |
+| [kandinskylab/Kandinsky-ImageSR-2.0](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) | image-to-image | 4B | 5,452 | 559 |
+| [SulphurAI/Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3) | — | — | 1,105,896 | 1,339 |
+| [ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF) | text-generation | — | 230,289 | 458 |
+| [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | image-to-video | — | 3,059,203 | 13,776 |
+| [unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) | image-text-to-text | — | 4,862,336 | 1,703 |
+| [ibm-granite/granite-docling-v2-2b](https://huggingface.co/ibm-granite/granite-docling-v2-2b) | image-text-to-text | 2.7B | 3,088 | 328 |
+| [nvidia/Nemotron-Labs-Image-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B) | text-to-image | 32.6B | 3,488 | 456 |
+| [inclusionAI/Ming-Image-0.2-Design](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) | text-to-image | — | 1,979 | 306 |
+| [google/cellgemma-e4b](https://huggingface.co/google/cellgemma-e4b) | text-generation | 7.7B | 1,544 | 314 |
+| [mistralai/Mistral-Multimodal-Embed-1B](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) | feature-extraction | 1.2B | 3,636 | 285 |
+| [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | image-text-to-text | 27.8B | 4,794,947 | 20,804 |
+| [poseljacob/Inkling-2-Mini-tweet-v5](https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5) | — | — | 0 | 274 |
+| [sand-ai/MAGI-2-preview](https://huggingface.co/sand-ai/MAGI-2-preview) | image-text-to-video | — | 0 | 426 |
+| [facebook/sam-3d-body-dinov3](https://huggingface.co/facebook/sam-3d-body-dinov3) | — | — | 24,957 | 2,196 |
+| [llamaindex/OCRia-nano-1](https://huggingface.co/llamaindex/OCRia-nano-1) | image-to-text | — | 20,043 | 432 |
+| [strata-engine/Inkling-2-Mini-Strata](https://huggingface.co/strata-engine/Inkling-2-Mini-Strata) | image-text-to-text | — | 6,709 | 333 |
 
 </details>
 
@@ -107,75 +107,75 @@ Collected 2026-12-01 18:25 UTC · Top 20 by Hugging Face trending rank.
 
 | Model | License | Library | Last updated |
 |---|---|---|---|
+| [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | other | transformers | 2026-12-02 17:52 UTC |
+| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | mit | transformers | 2026-12-01 10:09 UTC |
 | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | apache-2.0 | transformers | 2026-11-30 22:50 UTC |
 | [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF) | apache-2.0 | llama.cpp | 2026-11-24 21:12 UTC |
-| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | mit | transformers | 2026-12-01 10:09 UTC |
+| [kandinskylab/Kandinsky-ImageSR-2.0](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) | mit | diffusers | 2026-12-02 12:21 UTC |
 | [SulphurAI/Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3) | other | minimax-h3 | 2026-11-21 09:16 UTC |
-| [kandinskylab/Kandinsky-ImageSR-2.0](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) | mit | diffusers | 2026-12-01 07:14 UTC |
 | [ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF) | apache-2.0 | gguf | 2026-11-26 21:53 UTC |
 | [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | other | diffusion-single-file | 2026-11-26 10:57 UTC |
 | [unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/Inkling-2-Mini-GGUF) | apache-2.0 | — | 2026-11-23 16:29 UTC |
 | [ibm-granite/granite-docling-v2-2b](https://huggingface.co/ibm-granite/granite-docling-v2-2b) | apache-2.0 | transformers | 2026-12-01 12:52 UTC |
 | [nvidia/Nemotron-Labs-Image-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B) | other | transformers | 2026-12-01 04:08 UTC |
+| [inclusionAI/Ming-Image-0.2-Design](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) | mit | custom | 2026-12-01 13:36 UTC |
+| [google/cellgemma-e4b](https://huggingface.co/google/cellgemma-e4b) | apache-2.0 | transformers | 2026-12-01 13:21 UTC |
 | [mistralai/Mistral-Multimodal-Embed-1B](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) | apache-2.0 | transformers | 2026-12-01 16:42 UTC |
-| [AtomicChat/Inkling-2-Mini-Uncensored-GGUF](https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF) | apache-2.0 | — | 2026-11-29 02:53 UTC |
+| [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | apache-2.0 | transformers | 2026-11-07 04:42 UTC |
 | [poseljacob/Inkling-2-Mini-tweet-v5](https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5) | mit | — | 2026-11-30 18:20 UTC |
 | [sand-ai/MAGI-2-preview](https://huggingface.co/sand-ai/MAGI-2-preview) | apache-2.0 | — | 2026-08-05 09:15 UTC |
+| [facebook/sam-3d-body-dinov3](https://huggingface.co/facebook/sam-3d-body-dinov3) | other | sam-3d-body | 2025-12-10 18:45 UTC |
 | [llamaindex/OCRia-nano-1](https://huggingface.co/llamaindex/OCRia-nano-1) | other | liteparse | 2026-12-01 16:25 UTC |
-| [inclusionAI/Ming-Image-0.2-Design](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) | mit | custom | 2026-12-01 13:36 UTC |
-| [harness-hub/Inkling-2-Mini-pi-adapted](https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted) | apache-2.0 | peft | 2026-12-01 15:10 UTC |
-| [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | apache-2.0 | transformers | 2026-11-07 04:42 UTC |
-| [higurashi-ai/Haru-4B](https://huggingface.co/higurashi-ai/Haru-4B) | apache-2.0 | — | 2026-11-13 01:22 UTC |
-| [sliderforthewin/Looped-Qwen3.8-27B](https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B) | mit | mlx | 2026-11-29 17:35 UTC |
+| [strata-engine/Inkling-2-Mini-Strata](https://huggingface.co/strata-engine/Inkling-2-Mini-Strata) | apache-2.0 | — | 2026-11-26 19:24 UTC |
 
 </details>
 
-**In this sample:** image-text-to-text: 7 · Unknown: 3 · text-generation: 2 · text-to-image: 2.
+**In this sample:** image-text-to-text: 6 · text-generation: 4 · Unknown: 3 · text-to-image: 2.
 Each model has one task label. Counts describe this collected ranking, not the whole Hub.
 
 <a id="datasets"></a>
 
 ## 🤗 Hugging Face datasets
 
-Collected 2026-12-01 18:25 UTC · Top 20 by Hugging Face trending rank.
+Collected 2026-12-02 23:40 UTC · Top 20 by Hugging Face trending rank.
 
 | Dataset | Category | Downloads · 30d | Likes | License |
 |---|---|---|---|---|
-| [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | text-generation, question-answering | 131,126 | 2,540 | apache-2.0 |
-| [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | — | 1,027,338 | 1,997 | cc-by-4.0 |
-| [google/physical-engineerings-last-exam](https://huggingface.co/datasets/google/physical-engineerings-last-exam) | text-generation, question-answering | 639,222 | 487 | cc-by-4.0 |
-| [Angais/pixel-art-atlas-1.4m](https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m) | text-to-image | 87,100 | 903 | cc0-1.0 |
-| [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal) | — | 2,664 | 44 | other |
+| [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | text-generation, question-answering | 136,441 | 2,377 | apache-2.0 |
+| [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | — | 1,197,359 | 1,822 | cc-by-4.0 |
+| [google/physical-engineerings-last-exam](https://huggingface.co/datasets/google/physical-engineerings-last-exam) | text-generation, question-answering | 644,306 | 335 | cc-by-4.0 |
+| [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal) | — | 3,391 | 82 | other |
+| [liumindmind/Fable-Kawaii-3D-ThreeJS](https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS) | text-generation | 19,691 | 79 | mit |
 
 <details>
 <summary>Explore all 20 datasets</summary>
 
 | Dataset | Category | Downloads · 30d | Likes | License |
 |---|---|---|---|---|
-| [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | text-generation, question-answering | 131,126 | 2,540 | apache-2.0 |
-| [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | — | 1,027,338 | 1,997 | cc-by-4.0 |
-| [google/physical-engineerings-last-exam](https://huggingface.co/datasets/google/physical-engineerings-last-exam) | text-generation, question-answering | 639,222 | 487 | cc-by-4.0 |
-| [Angais/pixel-art-atlas-1.4m](https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m) | text-to-image | 87,100 | 903 | cc0-1.0 |
-| [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal) | — | 2,664 | 44 | other |
-| [bones-studio/seed](https://huggingface.co/datasets/bones-studio/seed) | robotics, text-to-video, video-tex… | 19,877 | 737 | other |
-| [ccore/ThreeJS-3D-Scenes-v2](https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2) | text-generation | 6,495 | 254 | mit |
-| [poseljacob/tweet-human-vs-ai-v5](https://huggingface.co/datasets/poseljacob/tweet-human-vs-ai-v5) | text-classification, text-generati… | 777 | 14 | mit |
-| [Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-…](https://huggingface.co/datasets/Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill) | text-generation | 913 | 218 | cc-by-sa-4.0, apache-2.0 |
-| [inclusionAI/LingSante-MedGuard](https://huggingface.co/datasets/inclusionAI/LingSante-MedGuard) | text-classification | 577 | 188 | — |
-| [MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x](https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x) | text-generation, question-answering | 4,351 | 784 | apache-2.0 |
-| [liumindmind/Fable-Kawaii-3D-ThreeJS](https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS) | text-generation | 2,575 | 80 | mit |
-| [nvidia/USDCraft-10K](https://huggingface.co/datasets/nvidia/USDCraft-10K) | robotics | 130,693 | 317 | apache-2.0 |
-| [gaia-benchmark/GAIA](https://huggingface.co/datasets/gaia-benchmark/GAIA) | — | 37,153 | 1,139 | — |
-| [yurun-chen/EgoUseBench](https://huggingface.co/datasets/yurun-chen/EgoUseBench) | — | 161 | 129 | other |
-| [facedev0/cs2-chat-toxicity-5m](https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m) | text-classification | 199 | 83 | cc-by-nc-4.0 |
-| [nvidia/PhysicalAI-Autonomous-Vehicles](https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles) | — | 268,993 | 1,384 | other |
-| [KantaHayashiAI/ClimbLab-Ja](https://huggingface.co/datasets/KantaHayashiAI/ClimbLab-Ja) | text-generation | 11,435 | 11 | odc-by |
-| [Lego-X/UXInteract](https://huggingface.co/datasets/Lego-X/UXInteract) | — | 2,082 | 144 | other |
-| [ccore/CCORE-Web-Designs](https://huggingface.co/datasets/ccore/CCORE-Web-Designs) | text-generation | 1,526 | 144 | — |
+| [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | text-generation, question-answering | 136,441 | 2,377 | apache-2.0 |
+| [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | — | 1,197,359 | 1,822 | cc-by-4.0 |
+| [google/physical-engineerings-last-exam](https://huggingface.co/datasets/google/physical-engineerings-last-exam) | text-generation, question-answering | 644,306 | 335 | cc-by-4.0 |
+| [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal) | — | 3,391 | 82 | other |
+| [liumindmind/Fable-Kawaii-3D-ThreeJS](https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS) | text-generation | 19,691 | 79 | mit |
+| [Angais/pixel-art-atlas-1.4m](https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m) | text-to-image | 88,238 | 733 | cc0-1.0 |
+| [bones-studio/seed](https://huggingface.co/datasets/bones-studio/seed) | robotics, text-to-video, video-tex… | 19,895 | 528 | other |
+| [ccore/ThreeJS-3D-Scenes-v2](https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2) | text-generation | 7,215 | 102 | mit |
+| [LumineResearch/Lumine2-data](https://huggingface.co/datasets/LumineResearch/Lumine2-data) | — | 1,549 | 72 | cc-by-4.0 |
+| [Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-…](https://huggingface.co/datasets/Jackrong/DeepSeek-V4.1-Flash-Nemotron-Competitive-Coding-Distill) | text-generation | 1,036 | 82 | cc-by-sa-4.0, apache-2.0 |
+| [ArnieRamesh/CounterStrike-Dataset](https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset) | reinforcement-learning, image-segm… | 7,639 | 54 | cc-by-nc-4.0 |
+| [poseljacob/tweet-human-vs-ai-v5](https://huggingface.co/datasets/poseljacob/tweet-human-vs-ai-v5) | text-classification, text-generati… | 1,888 | 66 | mit |
+| [Vinyeh/AutoOntologyBench](https://huggingface.co/datasets/Vinyeh/AutoOntologyBench) | text-generation, question-answering | 1,519 | 72 | cc-by-4.0 |
+| [MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x](https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x) | text-generation, question-answering | 4,329 | 488 | apache-2.0 |
+| [facedev0/cs2-chat-toxicity-5m](https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m) | text-classification | 352 | 54 | cc-by-nc-4.0 |
+| [ZijunCui/IsaacWave](https://huggingface.co/datasets/ZijunCui/IsaacWave) | — | 72 | 9 | cc-by-4.0 |
+| [Inception3D/HABI-12K](https://huggingface.co/datasets/Inception3D/HABI-12K) | — | 24,866 | 48 | cc-by-nc-4.0 |
+| [nvidia/PhysicalAI-Autonomous-Vehicles](https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles) | — | 269,686 | 1,172 | other |
+| [Lego-X/UXInteract](https://huggingface.co/datasets/Lego-X/UXInteract) | — | 3,810 | 54 | other |
+| [yurun-chen/EgoUseBench](https://huggingface.co/datasets/yurun-chen/EgoUseBench) | video-text-to-text | 185 | 56 | other |
 
 </details>
 
-**In this sample:** text-generation: 9 · Unknown: 6 · question-answering: 3 · text-classification: 3.
+**In this sample:** text-generation: 8 · Unknown: 7 · question-answering: 4 · text-classification: 2.
 Datasets may have multiple categories. Counts describe this collected ranking, not the whole Hub.
 
 <a id="analytics"></a>
@@ -186,15 +186,15 @@ Hugging Face movement is measured within our tracked top 20, separately for mode
 
 ### Models
 
-Comparing 2026-12-01 with 2026-11-30 (1-day interval). Coverage: 7/7 days observed.
+Comparing 2026-12-02 with 2026-12-01 (1-day interval). Coverage: 7/7 days observed.
 
-**6 new to tracking** · **1 re-entries**
+**2 new to tracking** · **2 re-entries**
 
 | Rising entry | Rank change | Likes change |
 |---|---|---|
-| [inclusionAI/Ming-Image-0.2-Design](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) | ↑ 3 | +63 |
-| [ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF) | ↑ 1 | +68 |
-| [sand-ai/MAGI-2-preview](https://huggingface.co/sand-ai/MAGI-2-preview) | ↑ 1 | +55 |
+| [inclusionAI/Ming-Image-0.2-Design](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) | ↑ 4 | -57 |
+| [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) | ↑ 3 | -1,378 |
+| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | ↑ 1 | +673 |
 
 <details>
 <summary>Repeat appearances in the last seven days</summary>
@@ -214,13 +214,13 @@ Comparing 2026-12-01 with 2026-11-30 (1-day interval). Coverage: 7/7 days observ
 
 | Snapshot date | Leader |
 |---|---|
+| 2026-12-02 | [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) |
 | 2026-12-01 | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
 | 2026-11-30 | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
 | 2026-11-29 | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
 | 2026-11-28 | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
 | 2026-11-27 | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
 | 2026-11-26 | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
-| 2026-11-25 | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini) |
 
 </details>
 
@@ -229,28 +229,24 @@ Comparing 2026-12-01 with 2026-11-30 (1-day interval). Coverage: 7/7 days observ
 
 | Entry | Status | First observed |
 |---|---|---|
-| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | new | 2026-12-01 |
-| [ibm-granite/granite-docling-v2-2b](https://huggingface.co/ibm-granite/granite-docling-v2-2b) | new | 2026-12-01 |
-| [mistralai/Mistral-Multimodal-Embed-1B](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) | new | 2026-12-01 |
-| [poseljacob/Inkling-2-Mini-tweet-v5](https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5) | new | 2026-12-01 |
-| [harness-hub/Inkling-2-Mini-pi-adapted](https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted) | new | 2026-12-01 |
-| [higurashi-ai/Haru-4B](https://huggingface.co/higurashi-ai/Haru-4B) | reentry | 2026-11-15 |
-| [sliderforthewin/Looped-Qwen3.8-27B](https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B) | new | 2026-12-01 |
+| [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | new | 2026-12-02 |
+| [google/cellgemma-e4b](https://huggingface.co/google/cellgemma-e4b) | new | 2026-12-02 |
+| [facebook/sam-3d-body-dinov3](https://huggingface.co/facebook/sam-3d-body-dinov3) | reentry | 2026-11-24 |
+| [strata-engine/Inkling-2-Mini-Strata](https://huggingface.co/strata-engine/Inkling-2-Mini-Strata) | reentry | 2026-11-26 |
 
 </details>
 
 ### Datasets
 
-Comparing 2026-12-01 with 2026-11-30 (1-day interval). Coverage: 7/7 days observed.
+Comparing 2026-12-02 with 2026-12-01 (1-day interval). Coverage: 7/7 days observed.
 
 **5 new to tracking** · **0 re-entries**
 
 | Rising entry | Rank change | Likes change |
 |---|---|---|
-| [liumindmind/Fable-Kawaii-3D-ThreeJS](https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS) | ↑ 4 | +39 |
-| [bones-studio/seed](https://huggingface.co/datasets/bones-studio/seed) | ↑ 3 | +30 |
-| [nvidia/PhysicalAI-Autonomous-Vehicles](https://huggingface.co/datasets/nvidia/PhysicalAI-Autonomous-Vehicles) | ↑ 2 | +31 |
-| [Lego-X/UXInteract](https://huggingface.co/datasets/Lego-X/UXInteract) | ↑ 1 | +33 |
+| [liumindmind/Fable-Kawaii-3D-ThreeJS](https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS) | ↑ 7 | -1 |
+| [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal) | ↑ 1 | +38 |
+| [facedev0/cs2-chat-toxicity-5m](https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m) | ↑ 1 | -29 |
 
 <details>
 <summary>Repeat appearances in the last seven days</summary>
@@ -270,13 +266,13 @@ Comparing 2026-12-01 with 2026-11-30 (1-day interval). Coverage: 7/7 days observ
 
 | Snapshot date | Leader |
 |---|---|
+| 2026-12-02 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) |
 | 2026-12-01 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) |
 | 2026-11-30 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) |
 | 2026-11-29 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) |
 | 2026-11-28 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) |
 | 2026-11-27 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) |
 | 2026-11-26 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) |
-| 2026-11-25 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) |
 
 </details>
 
@@ -285,11 +281,11 @@ Comparing 2026-12-01 with 2026-11-30 (1-day interval). Coverage: 7/7 days observ
 
 | Entry | Status | First observed |
 |---|---|---|
-| [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal) | new | 2026-12-01 |
-| [poseljacob/tweet-human-vs-ai-v5](https://huggingface.co/datasets/poseljacob/tweet-human-vs-ai-v5) | new | 2026-12-01 |
-| [gaia-benchmark/GAIA](https://huggingface.co/datasets/gaia-benchmark/GAIA) | new | 2026-12-01 |
-| [facedev0/cs2-chat-toxicity-5m](https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m) | new | 2026-12-01 |
-| [KantaHayashiAI/ClimbLab-Ja](https://huggingface.co/datasets/KantaHayashiAI/ClimbLab-Ja) | new | 2026-12-01 |
+| [LumineResearch/Lumine2-data](https://huggingface.co/datasets/LumineResearch/Lumine2-data) | new | 2026-12-02 |
+| [ArnieRamesh/CounterStrike-Dataset](https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset) | new | 2026-12-02 |
+| [Vinyeh/AutoOntologyBench](https://huggingface.co/datasets/Vinyeh/AutoOntologyBench) | new | 2026-12-02 |
+| [ZijunCui/IsaacWave](https://huggingface.co/datasets/ZijunCui/IsaacWave) | new | 2026-12-02 |
+| [Inception3D/HABI-12K](https://huggingface.co/datasets/Inception3D/HABI-12K) | new | 2026-12-02 |
 
 </details>
 
@@ -314,13 +310,13 @@ First observed in our tracked GitHub archive during the last 30 days; these are 
 
 | Date | Python | Rust | JavaScript | Go | Swift | TypeScript |
 |---|---|---|---|---|---|---|
+| [2026-12-02](./2026/2026-12-02.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-12-01](./2026/2026-12-01.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-30](./2026/2026-11-30.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-29](./2026/2026-11-29.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-28](./2026/2026-11-28.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-27](./2026/2026-11-27.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 | [2026-11-26](./2026/2026-11-26.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
-| [2026-11-25](./2026/2026-11-25.md) | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [jan](https://github.com/janhq/jan) | [ECC](https://github.com/affaan-m/ECC) | [olake-go](https://github.com/datazip-inc/olake-go) | [hidden](https://github.com/consolelabs/hidden) | [plugins](https://github.com/cursor/plugins) |
 
 </details>
 
