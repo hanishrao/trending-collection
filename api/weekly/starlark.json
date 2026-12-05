@@ -2,47 +2,17 @@
   "title": "GitHub Starlark Languages Daily Trending",
   "description": "Daily Trending of Starlark Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 04 Dec 2026 02:49:42 GMT",
+  "pubDate": "Sat, 05 Dec 2026 10:05:19 GMT",
   "items": [
     {
-      "title": "GoogleContainerTools / distroless",
-      "url": "https://github.com/GoogleContainerTools/distroless",
-      "description": "🥑 Language focused docker images, minus the operating system.",
+      "title": "bazelbuild / rules_rust",
+      "url": "https://github.com/bazelbuild/rules_rust",
+      "description": "Rust rules for Bazel",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 23336,
-      "forks": 1450,
-      "added_stars": "27 stars this week"
-    },
-    {
-      "title": "googleapis / googleapis",
-      "url": "https://github.com/googleapis/googleapis",
-      "description": "Public interface definitions of Google APIs.",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 8855,
-      "forks": 2640,
-      "added_stars": "13 stars this week"
-    },
-    {
-      "title": "bazel-contrib / rules_python",
-      "url": "https://github.com/bazel-contrib/rules_python",
-      "description": "Bazel Python Rules",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 694,
-      "forks": 745,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "bazelbuild / bazel-central-registry",
-      "url": "https://github.com/bazelbuild/bazel-central-registry",
-      "description": "The central registry of Bazel modules for the Bzlmod external dependency system.",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 404,
-      "forks": 994,
-      "added_stars": "0 stars this week"
+      "stars": 858,
+      "forks": 704,
+      "added_stars": "2 stars this week"
     },
     {
       "title": "uber / hermetic_cc_toolchain",
@@ -51,7 +21,47 @@
       "language": "Starlark",
       "languageColor": "#76d275",
       "stars": 408,
+      "forks": 93,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "googleapis / googleapis",
+      "url": "https://github.com/googleapis/googleapis",
+      "description": "Public interface definitions of Google APIs.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 8857,
+      "forks": 2640,
+      "added_stars": "13 stars this week"
+    },
+    {
+      "title": "openconfig / gnoi",
+      "url": "https://github.com/openconfig/gnoi",
+      "description": "gRPC Network Operations Interface (gNOI) defines a set of gRPC-based microservices for executing operational commands on network devices.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 196,
       "forks": 92,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "tilt-dev / tilt-extensions",
+      "url": "https://github.com/tilt-dev/tilt-extensions",
+      "description": "Extensions for Tilt",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 244,
+      "forks": 196,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "bazelbuild / bazel-central-registry",
+      "url": "https://github.com/bazelbuild/bazel-central-registry",
+      "description": "The central registry of Bazel modules for the Bzlmod external dependency system.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 404,
+      "forks": 996,
       "added_stars": "0 stars this week"
     },
     {
@@ -65,34 +75,44 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "cncf / xds",
-      "url": "https://github.com/cncf/xds",
-      "description": "xDS API Working Group",
+      "title": "tronbyt / apps",
+      "url": "https://github.com/tronbyt/apps",
+      "description": "Hard Fork of Tidbyt Community Repo",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 273,
-      "forks": 85,
+      "stars": 69,
+      "forks": 176,
       "added_stars": "0 stars this week"
     },
     {
-      "title": "bazelbuild / rules_rust",
-      "url": "https://github.com/bazelbuild/rules_rust",
-      "description": "Rust rules for Bazel",
+      "title": "ethpandaops / ethereum-package",
+      "url": "https://github.com/ethpandaops/ethereum-package",
+      "description": "A Kurtosis package that deploys a private, portable, and modular Ethereum devnet",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 858,
-      "forks": 704,
-      "added_stars": "2 stars this week"
+      "stars": 488,
+      "forks": 361,
+      "added_stars": "0 stars this week"
     },
     {
-      "title": "tilt-dev / tilt-extensions",
-      "url": "https://github.com/tilt-dev/tilt-extensions",
-      "description": "Extensions for Tilt",
+      "title": "bazelbuild / bazel-skylib",
+      "url": "https://github.com/bazelbuild/bazel-skylib",
+      "description": "Common useful functions and rules for Bazel",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 245,
-      "forks": 196,
+      "stars": 444,
+      "forks": 207,
       "added_stars": "0 stars this week"
+    },
+    {
+      "title": "bazel-contrib / rules_python",
+      "url": "https://github.com/bazel-contrib/rules_python",
+      "description": "Bazel Python Rules",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 694,
+      "forks": 745,
+      "added_stars": "1 star this week"
     },
     {
       "title": "bazelbuild / rules_swift",
@@ -100,19 +120,19 @@
       "description": "Bazel rules to build Swift on Apple and Linux platforms",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 356,
+      "stars": 357,
       "forks": 185,
-      "added_stars": "0 stars this week"
+      "added_stars": "1 star this week"
     },
     {
-      "title": "grpc / grpc-proto",
-      "url": "https://github.com/grpc/grpc-proto",
-      "description": "gRPC-defined protobufs for peripheral services such as health checking, load balancing, etc.",
+      "title": "bazel-contrib / toolchains_llvm",
+      "url": "https://github.com/bazel-contrib/toolchains_llvm",
+      "description": "Clang/LLVM toolchains for Bazel: project-controlled compiler versions, checksum-verified downloads, flexible linker selection, and cross-compilation.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 296,
-      "forks": 116,
-      "added_stars": "0 stars this week"
+      "stars": 375,
+      "forks": 289,
+      "added_stars": "1 star this week"
     }
   ]
 }

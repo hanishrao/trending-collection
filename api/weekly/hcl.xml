@@ -4,16 +4,16 @@
   <title>GitHub Hcl Languages Daily Trending</title>
   <description>Daily Trending of Hcl Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Fri, 04 Dec 2026 02:49:42 GMT</pubDate>
+  <pubDate>Sat, 05 Dec 2026 10:05:19 GMT</pubDate>
   <item>
-    <title>GoogleCloudPlatform / cloud-foundation-fabric</title>
-    <link>https://github.com/GoogleCloudPlatform/cloud-foundation-fabric</link>
-    <description>End-to-end modular samples and landing zones toolkit for Terraform on GCP.</description>
+    <title>terraform-google-modules / terraform-google-kubernetes-engine</title>
+    <link>https://github.com/terraform-google-modules/terraform-google-kubernetes-engine</link>
+    <description>Configures opinionated GKE clusters</description>
   </item>
   <item>
-    <title>terraform-aws-modules / terraform-aws-vpc</title>
-    <link>https://github.com/terraform-aws-modules/terraform-aws-vpc</link>
-    <description>Terraform module to create AWS VPC resources 🇺🇦</description>
+    <title>ministryofjustice / cloud-platform-environments</title>
+    <link>https://github.com/ministryofjustice/cloud-platform-environments</link>
+    <description>Environment configuration for the Cloud Platform</description>
   </item>
   <item>
     <title>terraform-aws-modules / terraform-aws-eks</title>
@@ -21,24 +21,39 @@
     <description>Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦</description>
   </item>
   <item>
-    <title>techiescamp / devops-projects</title>
-    <link>https://github.com/techiescamp/devops-projects</link>
-    <description>DevOps Real World Projects for Aspiring DevOps Engineers [Beginner to Advanced]</description>
+    <title>terraform-aws-modules / terraform-aws-vpc</title>
+    <link>https://github.com/terraform-aws-modules/terraform-aws-vpc</link>
+    <description>Terraform module to create AWS VPC resources 🇺🇦</description>
   </item>
   <item>
-    <title>terraform-aws-modules / terraform-aws-elasticache</title>
-    <link>https://github.com/terraform-aws-modules/terraform-aws-elasticache</link>
-    <description>Terraform module to create AWS ElastiCache resources 🇺🇦</description>
+    <title>cloudposse / terraform-yaml-config</title>
+    <link>https://github.com/cloudposse/terraform-yaml-config</link>
+    <description>Terraform module to convert local and remote YAML configuration templates into Terraform lists and maps</description>
   </item>
   <item>
-    <title>terraform-google-modules / terraform-google-project-factory</title>
-    <link>https://github.com/terraform-google-modules/terraform-google-project-factory</link>
-    <description>Creates an opinionated Google Cloud project by using Shared VPC, IAM, and Google Cloud APIs</description>
+    <title>cloudposse / terraform-aws-iam-s3-user</title>
+    <link>https://github.com/cloudposse/terraform-aws-iam-s3-user</link>
+    <description>Terraform module to provision a basic IAM user with permissions to access S3 resources, e.g. to give the user read/write/delete access to the objects in an S3 bucket</description>
   </item>
   <item>
-    <title>cloudposse / terraform-aws-security-group</title>
-    <link>https://github.com/cloudposse/terraform-aws-security-group</link>
-    <description>Terraform module to provision an AWS Security Group</description>
+    <title>chainguard-images / images</title>
+    <link>https://github.com/chainguard-images/images</link>
+    <description>Public Chainguard Images</description>
+  </item>
+  <item>
+    <title>cloudposse / terraform-aws-ecs-container-definition</title>
+    <link>https://github.com/cloudposse/terraform-aws-ecs-container-definition</link>
+    <description>Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource</description>
+  </item>
+  <item>
+    <title>hashicorp / terraform-cidr-subnets</title>
+    <link>https://github.com/hashicorp/terraform-cidr-subnets</link>
+    <description>A Terraform module for calculating subnet IP address prefixes</description>
+  </item>
+  <item>
+    <title>terraform-google-modules / terraform-google-log-export</title>
+    <link>https://github.com/terraform-google-modules/terraform-google-log-export</link>
+    <description>Creates log exports at the project, folder, or organization level</description>
   </item>
 </channel>
 </rss>

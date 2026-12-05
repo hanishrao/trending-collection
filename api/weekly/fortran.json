@@ -2,8 +2,18 @@
   "title": "GitHub Fortran Languages Daily Trending",
   "description": "Daily Trending of Fortran Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 04 Dec 2026 02:49:42 GMT",
+  "pubDate": "Sat, 05 Dec 2026 10:05:19 GMT",
   "items": [
+    {
+      "title": "cp2k / cp2k",
+      "url": "https://github.com/cp2k/cp2k",
+      "description": "Quantum chemistry and solid state physics software package",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 1254,
+      "forks": 532,
+      "added_stars": "3 stars this week"
+    },
     {
       "title": "MetOffice / jules",
       "url": "https://github.com/MetOffice/jules",
@@ -21,7 +31,7 @@
       "language": "Fortran",
       "languageColor": "#4d41b1",
       "stars": 29,
-      "forks": 81,
+      "forks": 82,
       "added_stars": "1 star this week"
     },
     {
@@ -31,7 +41,7 @@
       "language": "Fortran",
       "languageColor": "#4d41b1",
       "stars": 410,
-      "forks": 811,
+      "forks": 812,
       "added_stars": "1 star this week"
     },
     {
@@ -45,14 +55,24 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "E3SM-Project / E3SM",
-      "url": "https://github.com/E3SM-Project/E3SM",
-      "description": "Energy Exascale Earth System Model source code. NOTE: use \"maint\" branches for your work. Head of master is not validated.",
+      "title": "ecmwf / fckit",
+      "url": "https://github.com/ecmwf/fckit",
+      "description": "A Fortran toolkit for interoperating Fortran with C/C++",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 454,
-      "forks": 492,
-      "added_stars": "2 stars this week"
+      "stars": 48,
+      "forks": 21,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "wrf-model / WRF",
+      "url": "https://github.com/wrf-model/WRF",
+      "description": "The official repository for the Weather Research and Forecasting (WRF) model",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 1822,
+      "forks": 910,
+      "added_stars": "8 stars this week"
     },
     {
       "title": "NGEET / fates",
@@ -62,6 +82,26 @@
       "languageColor": "#4d41b1",
       "stars": 131,
       "forks": 113,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "ElmerCSC / elmerfem",
+      "url": "https://github.com/ElmerCSC/elmerfem",
+      "description": "Official git repository of Elmer FEM software",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 1807,
+      "forks": 420,
+      "added_stars": "16 stars this week"
+    },
+    {
+      "title": "GEOS-ESM / MAPL",
+      "url": "https://github.com/GEOS-ESM/MAPL",
+      "description": "MAPL is a foundation layer of the GEOS architecture, whose original purpose is to supplement the Earth System Modeling Framework (ESMF)",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 45,
+      "forks": 26,
       "added_stars": "0 stars this week"
     },
     {
@@ -75,34 +115,34 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "cp2k / cp2k",
-      "url": "https://github.com/cp2k/cp2k",
-      "description": "Quantum chemistry and solid state physics software package",
+      "title": "E3SM-Project / E3SM",
+      "url": "https://github.com/E3SM-Project/E3SM",
+      "description": "Energy Exascale Earth System Model source code. NOTE: use \"maint\" branches for your work. Head of master is not validated.",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 1252,
-      "forks": 532,
+      "stars": 454,
+      "forks": 492,
+      "added_stars": "2 stars this week"
+    },
+    {
+      "title": "ESCOMP / CTSM",
+      "url": "https://github.com/ESCOMP/CTSM",
+      "description": "Community Terrestrial Systems Model (includes the Community Land Model of CESM)",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 360,
+      "forks": 375,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "Reference-LAPACK / lapack",
+      "url": "https://github.com/Reference-LAPACK/lapack",
+      "description": "LAPACK development repository",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 1929,
+      "forks": 524,
       "added_stars": "3 stars this week"
-    },
-    {
-      "title": "wrf-model / WRF",
-      "url": "https://github.com/wrf-model/WRF",
-      "description": "The official repository for the Weather Research and Forecasting (WRF) model",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 1821,
-      "forks": 910,
-      "added_stars": "6 stars this week"
-    },
-    {
-      "title": "ElmerCSC / elmerfem",
-      "url": "https://github.com/ElmerCSC/elmerfem",
-      "description": "Official git repository of Elmer FEM software",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 1805,
-      "forks": 419,
-      "added_stars": "15 stars this week"
     }
   ]
 }

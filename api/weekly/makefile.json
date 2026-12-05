@@ -2,8 +2,18 @@
   "title": "GitHub Makefile Languages Daily Trending",
   "description": "Daily Trending of Makefile Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 04 Dec 2026 02:49:42 GMT",
+  "pubDate": "Sat, 05 Dec 2026 10:05:19 GMT",
   "items": [
+    {
+      "title": "openwrt / packages",
+      "url": "https://github.com/openwrt/packages",
+      "description": "Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 4688,
+      "forks": 4084,
+      "added_stars": "5 stars this week"
+    },
     {
       "title": "open-telemetry / opentelemetry-proto",
       "url": "https://github.com/open-telemetry/opentelemetry-proto",
@@ -15,14 +25,24 @@
       "added_stars": "2 stars this week"
     },
     {
-      "title": "openwrt / packages",
-      "url": "https://github.com/openwrt/packages",
-      "description": "Community maintained packages for OpenWrt. Documentation for submitting pull requests is in CONTRIBUTING.md",
+      "title": "open-telemetry / opentelemetry-specification",
+      "url": "https://github.com/open-telemetry/opentelemetry-specification",
+      "description": "Specifications for OpenTelemetry",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 4688,
-      "forks": 4081,
-      "added_stars": "7 stars this week"
+      "stars": 4413,
+      "forks": 1019,
+      "added_stars": "10 stars this week"
+    },
+    {
+      "title": "LibreELEC / LibreELEC.tv",
+      "url": "https://github.com/LibreELEC/LibreELEC.tv",
+      "description": "Just enough OS for KODI",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 2884,
+      "forks": 1224,
+      "added_stars": "14 stars this week"
     },
     {
       "title": "SiftScience / sift-ios",
@@ -35,14 +55,14 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "spdx / license-list-XML",
-      "url": "https://github.com/spdx/license-list-XML",
-      "description": "Source XML and test text files for the SPDX License List",
+      "title": "Ysurac / openmptcprouter",
+      "url": "https://github.com/Ysurac/openmptcprouter",
+      "description": "OpenMPTCProuter is an open source solution to aggregate multiple internet connections using Multipath TCP (MPTCP) on OpenWrt",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 512,
-      "forks": 407,
-      "added_stars": "1 star this week"
+      "stars": 2576,
+      "forks": 365,
+      "added_stars": "15 stars this week"
     },
     {
       "title": "dbt-labs / dbt-utils",
@@ -50,89 +70,9 @@
       "description": "Utility functions for dbt projects.",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 1843,
+      "stars": 1844,
       "forks": 645,
-      "added_stars": "4 stars this week"
-    },
-    {
-      "title": "itchio / itch.io",
-      "url": "https://github.com/itchio/itch.io",
-      "description": "🐛 Public itch.io issues tracker and documentation - use support instead for private information!",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 284,
-      "forks": 45,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "uber-go / guide",
-      "url": "https://github.com/uber-go/guide",
-      "description": "The Uber Go Style Guide.",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 17808,
-      "forks": 1817,
-      "added_stars": "14 stars this week"
-    },
-    {
-      "title": "liberationfonts / liberation-fonts",
-      "url": "https://github.com/liberationfonts/liberation-fonts",
-      "description": "The Liberation(tm) Fonts is a font family which aims at metric compatibility with Arial, Times New Roman, and Courier New.",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 611,
-      "forks": 31,
-      "added_stars": "6 stars this week"
-    },
-    {
-      "title": "ROCKNIX / distribution",
-      "url": "https://github.com/ROCKNIX/distribution",
-      "description": "",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 1688,
-      "forks": 422,
-      "added_stars": "14 stars this week"
-    },
-    {
-      "title": "awesome-selfhosted / awesome-selfhosted-data",
-      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted-data",
-      "description": "machine-readable data for https://awesome-selfhosted.net",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 1257,
-      "forks": 1554,
-      "added_stars": "12 stars this week"
-    },
-    {
-      "title": "golang-standards / project-layout",
-      "url": "https://github.com/golang-standards/project-layout",
-      "description": "Standard Go Project Layout",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 56756,
-      "forks": 5409,
-      "added_stars": "18 stars this week"
-    },
-    {
-      "title": "SynoCommunity / spksrc",
-      "url": "https://github.com/SynoCommunity/spksrc",
-      "description": "Cross compilation framework to create native packages for the Synology's NAS",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 3230,
-      "forks": 1297,
       "added_stars": "3 stars this week"
-    },
-    {
-      "title": "PartialVolume / shredos.x86_64",
-      "url": "https://github.com/PartialVolume/shredos.x86_64",
-      "description": "Shredos Disk Eraser 64 bit for all Intel 64 bit processors as well as processors from AMD and other vendors which make compatible 64 bit chips. ShredOS - Secure disk erasure/wipe.Official Website: https://shredos.com",
-      "language": "Makefile",
-      "languageColor": "#427819",
-      "stars": 3297,
-      "forks": 151,
-      "added_stars": "6 stars this week"
     },
     {
       "title": "geneontology / go-ontology",
@@ -145,54 +85,94 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "zigcc / awesome-zig",
-      "url": "https://github.com/zigcc/awesome-zig",
-      "description": "A collaborative list of awesome Zig libraries and resources.",
+      "title": "mindsdb / mindshub",
+      "url": "https://github.com/mindsdb/mindshub",
+      "description": "The unified workspace where open-source models get things done for you.",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 2572,
-      "forks": 191,
+      "stars": 39914,
+      "forks": 6227,
+      "added_stars": "28 stars this week"
+    },
+    {
+      "title": "reportportal / reportportal",
+      "url": "https://github.com/reportportal/reportportal",
+      "description": "Main Repository. ReportPortal starts here - see readme below.",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 2041,
+      "forks": 506,
+      "added_stars": "1 star this week"
+    },
+    {
+      "title": "freebsd / freebsd-ports",
+      "url": "https://github.com/freebsd/freebsd-ports",
+      "description": "FreeBSD ports tree (read-only mirror)",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 1239,
+      "forks": 908,
+      "added_stars": "5 stars this week"
+    },
+    {
+      "title": "PartialVolume / shredos.x86_64",
+      "url": "https://github.com/PartialVolume/shredos.x86_64",
+      "description": "Shredos Disk Eraser 64 bit for all Intel 64 bit processors as well as processors from AMD and other vendors which make compatible 64 bit chips. ShredOS - Secure disk erasure/wipe.Official Website: https://shredos.com",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 3299,
+      "forks": 151,
       "added_stars": "7 stars this week"
     },
     {
-      "title": "HaveAGitGat / Tdarr",
-      "url": "https://github.com/HaveAGitGat/Tdarr",
-      "description": "Tdarr - Distributed transcode automation using FFmpeg/HandBrake + Audio/Video library analytics + video health checking (Windows, macOS, Linux & Docker)",
+      "title": "liberationfonts / liberation-fonts",
+      "url": "https://github.com/liberationfonts/liberation-fonts",
+      "description": "The Liberation(tm) Fonts is a font family which aims at metric compatibility with Arial, Times New Roman, and Courier New.",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 4422,
-      "forks": 125,
-      "added_stars": "13 stars this week"
+      "stars": 611,
+      "forks": 31,
+      "added_stars": "5 stars this week"
     },
     {
-      "title": "open-telemetry / opentelemetry-specification",
-      "url": "https://github.com/open-telemetry/opentelemetry-specification",
-      "description": "Specifications for OpenTelemetry",
+      "title": "ROCKNIX / distribution",
+      "url": "https://github.com/ROCKNIX/distribution",
+      "description": "",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 4413,
-      "forks": 1018,
-      "added_stars": "10 stars this week"
+      "stars": 1692,
+      "forks": 423,
+      "added_stars": "18 stars this week"
     },
     {
-      "title": "qmk / qmk_userspace",
-      "url": "https://github.com/qmk/qmk_userspace",
-      "description": "Userspace for the open-source QMK keyboard firmware.",
+      "title": "awesome-selfhosted / awesome-selfhosted-data",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted-data",
+      "description": "machine-readable data for https://awesome-selfhosted.net",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 195,
-      "forks": 2847,
-      "added_stars": "0 stars this week"
+      "stars": 1259,
+      "forks": 1554,
+      "added_stars": "11 stars this week"
     },
     {
-      "title": "LibreELEC / LibreELEC.tv",
-      "url": "https://github.com/LibreELEC/LibreELEC.tv",
-      "description": "Just enough OS for KODI",
+      "title": "SynoCommunity / spksrc",
+      "url": "https://github.com/SynoCommunity/spksrc",
+      "description": "Cross compilation framework to create native packages for the Synology's NAS",
       "language": "Makefile",
       "languageColor": "#427819",
-      "stars": 2884,
-      "forks": 1224,
-      "added_stars": "13 stars this week"
+      "stars": 3232,
+      "forks": 1298,
+      "added_stars": "5 stars this week"
+    },
+    {
+      "title": "golang-standards / project-layout",
+      "url": "https://github.com/golang-standards/project-layout",
+      "description": "Standard Go Project Layout",
+      "language": "Makefile",
+      "languageColor": "#427819",
+      "stars": 56757,
+      "forks": 5410,
+      "added_stars": "21 stars this week"
     }
   ]
 }

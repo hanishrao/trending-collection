@@ -2,26 +2,26 @@
   "title": "GitHub Hcl Languages Daily Trending",
   "description": "Daily Trending of Hcl Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 04 Dec 2026 02:49:42 GMT",
+  "pubDate": "Sat, 05 Dec 2026 10:05:19 GMT",
   "items": [
     {
-      "title": "GoogleCloudPlatform / cloud-foundation-fabric",
-      "url": "https://github.com/GoogleCloudPlatform/cloud-foundation-fabric",
-      "description": "End-to-end modular samples and landing zones toolkit for Terraform on GCP.",
+      "title": "terraform-google-modules / terraform-google-kubernetes-engine",
+      "url": "https://github.com/terraform-google-modules/terraform-google-kubernetes-engine",
+      "description": "Configures opinionated GKE clusters",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 2155,
-      "forks": 1291,
-      "added_stars": "9 stars this week"
+      "stars": 1287,
+      "forks": 1296,
+      "added_stars": "0 stars this week"
     },
     {
-      "title": "terraform-aws-modules / terraform-aws-vpc",
-      "url": "https://github.com/terraform-aws-modules/terraform-aws-vpc",
-      "description": "Terraform module to create AWS VPC resources 🇺🇦",
+      "title": "ministryofjustice / cloud-platform-environments",
+      "url": "https://github.com/ministryofjustice/cloud-platform-environments",
+      "description": "Environment configuration for the Cloud Platform",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 3287,
-      "forks": 4621,
+      "stars": 87,
+      "forks": 39,
       "added_stars": "0 stars this week"
     },
     {
@@ -30,48 +30,78 @@
       "description": "Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 5018,
+      "stars": 5016,
       "forks": 4416,
-      "added_stars": "2 stars this week"
+      "added_stars": "1 star this week"
     },
     {
-      "title": "techiescamp / devops-projects",
-      "url": "https://github.com/techiescamp/devops-projects",
-      "description": "DevOps Real World Projects for Aspiring DevOps Engineers [Beginner to Advanced]",
+      "title": "terraform-aws-modules / terraform-aws-vpc",
+      "url": "https://github.com/terraform-aws-modules/terraform-aws-vpc",
+      "description": "Terraform module to create AWS VPC resources 🇺🇦",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 2440,
-      "forks": 1647,
-      "added_stars": "5 stars this week"
-    },
-    {
-      "title": "terraform-aws-modules / terraform-aws-elasticache",
-      "url": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
-      "description": "Terraform module to create AWS ElastiCache resources 🇺🇦",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 32,
-      "forks": 74,
+      "stars": 3286,
+      "forks": 4622,
       "added_stars": "0 stars this week"
     },
     {
-      "title": "terraform-google-modules / terraform-google-project-factory",
-      "url": "https://github.com/terraform-google-modules/terraform-google-project-factory",
-      "description": "Creates an opinionated Google Cloud project by using Shared VPC, IAM, and Google Cloud APIs",
+      "title": "cloudposse / terraform-yaml-config",
+      "url": "https://github.com/cloudposse/terraform-yaml-config",
+      "description": "Terraform module to convert local and remote YAML configuration templates into Terraform lists and maps",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 973,
-      "forks": 588,
-      "added_stars": "2 stars this week"
+      "stars": 83,
+      "forks": 27,
+      "added_stars": "0 stars this week"
     },
     {
-      "title": "cloudposse / terraform-aws-security-group",
-      "url": "https://github.com/cloudposse/terraform-aws-security-group",
-      "description": "Terraform module to provision an AWS Security Group",
+      "title": "cloudposse / terraform-aws-iam-s3-user",
+      "url": "https://github.com/cloudposse/terraform-aws-iam-s3-user",
+      "description": "Terraform module to provision a basic IAM user with permissions to access S3 resources, e.g. to give the user read/write/delete access to the objects in an S3 bucket",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 40,
-      "forks": 38,
+      "stars": 58,
+      "forks": 42,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "chainguard-images / images",
+      "url": "https://github.com/chainguard-images/images",
+      "description": "Public Chainguard Images",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 706,
+      "forks": 175,
+      "added_stars": "3 stars this week"
+    },
+    {
+      "title": "cloudposse / terraform-aws-ecs-container-definition",
+      "url": "https://github.com/cloudposse/terraform-aws-ecs-container-definition",
+      "description": "Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 350,
+      "forks": 238,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "hashicorp / terraform-cidr-subnets",
+      "url": "https://github.com/hashicorp/terraform-cidr-subnets",
+      "description": "A Terraform module for calculating subnet IP address prefixes",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 80,
+      "forks": 39,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "terraform-google-modules / terraform-google-log-export",
+      "url": "https://github.com/terraform-google-modules/terraform-google-log-export",
+      "description": "Creates log exports at the project, folder, or organization level",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 108,
+      "forks": 91,
       "added_stars": "0 stars this week"
     }
   ]

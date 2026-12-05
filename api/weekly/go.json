@@ -2,157 +2,187 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 04 Dec 2026 02:49:42 GMT",
+  "pubDate": "Sat, 05 Dec 2026 10:05:19 GMT",
   "items": [
     {
-      "title": "alibaba / open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "title": "google / agentmesh",
+      "url": "https://github.com/google/agentmesh",
+      "description": "Agent Mesh",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 58078,
-      "forks": 4620,
-      "added_stars": "1,511 stars this week"
+      "stars": 1880,
+      "forks": 257,
+      "added_stars": "327 stars this week"
     },
     {
-      "title": "jiwoochris / artex-global",
-      "url": "https://github.com/jiwoochris/artex-global",
-      "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
+      "title": "zzet / gortex",
+      "url": "https://github.com/zzet/gortex",
+      "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 5837,
-      "forks": 4326,
-      "added_stars": "658 stars this week"
+      "stars": 2815,
+      "forks": 288,
+      "added_stars": "706 stars this week"
     },
     {
-      "title": "getarcaneapp / arcane",
-      "url": "https://github.com/getarcaneapp/arcane",
-      "description": "Modern Docker Management, Designed for Everyone",
+      "title": "tailscale / tailcat",
+      "url": "https://github.com/tailscale/tailcat",
+      "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 10817,
-      "forks": 566,
-      "added_stars": "272 stars this week"
+      "stars": 12070,
+      "forks": 575,
+      "added_stars": "1,761 stars this week"
     },
     {
-      "title": "agent-substrate / substrate",
-      "url": "https://github.com/agent-substrate/substrate",
-      "description": "Agent Substrate: the core system",
+      "title": "grafana / grafana",
+      "url": "https://github.com/grafana/grafana",
+      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 8761,
-      "forks": 982,
-      "added_stars": "364 stars this week"
+      "stars": 78460,
+      "forks": 15081,
+      "added_stars": "338 stars this week"
     },
     {
-      "title": "runkids / skillshare",
-      "url": "https://github.com/runkids/skillshare",
-      "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
+      "title": "netdata / netdata",
+      "url": "https://github.com/netdata/netdata",
+      "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 3564,
-      "forks": 306,
-      "added_stars": "201 stars this week"
+      "stars": 81782,
+      "forks": 6752,
+      "added_stars": "138 stars this week"
     },
     {
-      "title": "Tencent / LoopForge",
-      "url": "https://github.com/Tencent/LoopForge",
-      "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
+      "title": "FiloSottile / age",
+      "url": "https://github.com/FiloSottile/age",
+      "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 6272,
-      "forks": 882,
-      "added_stars": "713 stars this week"
+      "stars": 24733,
+      "forks": 707,
+      "added_stars": "219 stars this week"
     },
     {
-      "title": "opensandbox-group / OpenSandbox",
-      "url": "https://github.com/opensandbox-group/OpenSandbox",
-      "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
+      "title": "avelino / awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 18144,
-      "forks": 1773,
-      "added_stars": "204 stars this week"
+      "stars": 197637,
+      "forks": 13820,
+      "added_stars": "1,361 stars this week"
     },
     {
-      "title": "JuliusBrussee / caveman",
-      "url": "https://github.com/JuliusBrussee/caveman",
-      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "title": "meshery / meshery",
+      "url": "https://github.com/meshery/meshery",
+      "description": "Meshery, the cloud native manager",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 124738,
-      "forks": 7306,
-      "added_stars": "1,776 stars this week"
+      "stars": 12425,
+      "forks": 4388,
+      "added_stars": "84 stars this week"
     },
     {
-      "title": "kagent-dev / kagent",
-      "url": "https://github.com/kagent-dev/kagent",
-      "description": "Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord",
+      "title": "go-chi / chi",
+      "url": "https://github.com/go-chi/chi",
+      "description": "lightweight, idiomatic and composable router for building Go HTTP services",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 4624,
-      "forks": 961,
-      "added_stars": "74 stars this week"
+      "stars": 23284,
+      "forks": 1672,
+      "added_stars": "101 stars this week"
     },
     {
-      "title": "gogs / gogs",
-      "url": "https://github.com/gogs/gogs",
-      "description": "The painless way to host your own Git service",
+      "title": "tinygo-org / tinygo",
+      "url": "https://github.com/tinygo-org/tinygo",
+      "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 48027,
-      "forks": 5075,
-      "added_stars": "30 stars this week"
+      "stars": 18183,
+      "forks": 1143,
+      "added_stars": "242 stars this week"
     },
     {
-      "title": "cli / cli",
-      "url": "https://github.com/cli/cli",
-      "description": "GitHub’s official command line tool",
+      "title": "google-gemini / gemini-api-cli",
+      "url": "https://github.com/google-gemini/gemini-api-cli",
+      "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 47472,
-      "forks": 9514,
-      "added_stars": "280 stars this week"
+      "stars": 4909,
+      "forks": 344,
+      "added_stars": "736 stars this week"
     },
     {
-      "title": "Billionmail / BillionMail",
-      "url": "https://github.com/Billionmail/BillionMail",
-      "description": "BillionMail gives you open-source MailServer, NewsLetter, Email Marketing — fully self-hosted, dev-friendly, and free from monthly fees. Join the discord: https://discord.gg/asfXzBUhZr",
+      "title": "hashicorp / terraform",
+      "url": "https://github.com/hashicorp/terraform",
+      "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 16520,
-      "forks": 1842,
-      "added_stars": "47 stars this week"
+      "stars": 50500,
+      "forks": 10610,
+      "added_stars": "171 stars this week"
     },
     {
-      "title": "kubescape / kubescape",
-      "url": "https://github.com/kubescape/kubescape",
-      "description": "Kubescape is an open-source Kubernetes security platform for your IDE, CI/CD pipelines, and clusters. It includes risk analysis, security, compliance, and misconfiguration scanning, saving Kubernetes users and administrators precious time, effort, and resources.",
+      "title": "spf13 / viper",
+      "url": "https://github.com/spf13/viper",
+      "description": "Go configuration with fangs",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 12036,
-      "forks": 1152,
-      "added_stars": "44 stars this week"
+      "stars": 30611,
+      "forks": 2354,
+      "added_stars": "60 stars this week"
     },
     {
-      "title": "docker / compose",
-      "url": "https://github.com/docker/compose",
-      "description": "Define and run multi-container applications with Docker",
+      "title": "jaegertracing / jaeger",
+      "url": "https://github.com/jaegertracing/jaeger",
+      "description": "CNCF Jaeger, a Distributed Tracing Platform",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 39227,
-      "forks": 6078,
-      "added_stars": "430 stars this week"
+      "stars": 23485,
+      "forks": 3313,
+      "added_stars": "49 stars this week"
     },
     {
-      "title": "aquasecurity / trivy",
-      "url": "https://github.com/aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "title": "d2lang / d2",
+      "url": "https://github.com/d2lang/d2",
+      "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 40016,
-      "forks": 991,
-      "added_stars": "236 stars this week"
+      "stars": 26029,
+      "forks": 797,
+      "added_stars": "76 stars this week"
+    },
+    {
+      "title": "charmbracelet / bubbletea",
+      "url": "https://github.com/charmbracelet/bubbletea",
+      "description": "A powerful little TUI framework 🏗",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 46043,
+      "forks": 1831,
+      "added_stars": "158 stars this week"
+    },
+    {
+      "title": "NdoleStudio / httpsms",
+      "url": "https://github.com/NdoleStudio/httpsms",
+      "description": "Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 7139,
+      "forks": 1253,
+      "added_stars": "759 stars this week"
+    },
+    {
+      "title": "GopeedLab / gopeed",
+      "url": "https://github.com/GopeedLab/gopeed",
+      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 28837,
+      "forks": 1886,
+      "added_stars": "697 stars this week"
     }
   ]
 }
