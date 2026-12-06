@@ -4,16 +4,16 @@
   <title>GitHub Hcl Languages Daily Trending</title>
   <description>Daily Trending of Hcl Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Sat, 05 Dec 2026 10:03:03 GMT</pubDate>
+  <pubDate>Sun, 06 Dec 2026 09:45:54 GMT</pubDate>
+  <item>
+    <title>terraform-aws-modules / terraform-aws-vpc</title>
+    <link>https://github.com/terraform-aws-modules/terraform-aws-vpc</link>
+    <description>Terraform module to create AWS VPC resources 🇺🇦</description>
+  </item>
   <item>
     <title>terraform-google-modules / terraform-google-kubernetes-engine</title>
     <link>https://github.com/terraform-google-modules/terraform-google-kubernetes-engine</link>
     <description>Configures opinionated GKE clusters</description>
-  </item>
-  <item>
-    <title>terraform-aws-modules / terraform-aws-eks</title>
-    <link>https://github.com/terraform-aws-modules/terraform-aws-eks</link>
-    <description>Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦</description>
   </item>
   <item>
     <title>GoogleCloudPlatform / cloud-foundation-fabric</title>
@@ -21,19 +21,14 @@
     <description>End-to-end modular samples and landing zones toolkit for Terraform on GCP.</description>
   </item>
   <item>
-    <title>ministryofjustice / modernisation-platform-environments</title>
-    <link>https://github.com/ministryofjustice/modernisation-platform-environments</link>
-    <description>Modernisation platform environments • This repository is defined and managed in Terraform</description>
+    <title>terraform-aws-modules / terraform-aws-eks</title>
+    <link>https://github.com/terraform-aws-modules/terraform-aws-eks</link>
+    <description>Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦</description>
   </item>
   <item>
-    <title>cloudposse / terraform-yaml-config</title>
-    <link>https://github.com/cloudposse/terraform-yaml-config</link>
-    <description>Terraform module to convert local and remote YAML configuration templates into Terraform lists and maps</description>
-  </item>
-  <item>
-    <title>terraform-aws-modules / terraform-aws-vpc</title>
-    <link>https://github.com/terraform-aws-modules/terraform-aws-vpc</link>
-    <description>Terraform module to create AWS VPC resources 🇺🇦</description>
+    <title>Azure / terraform-azurerm-avm-res-storage-storageaccount</title>
+    <link>https://github.com/Azure/terraform-azurerm-avm-res-storage-storageaccount</link>
+    <description>Terraform Azure Verified Resource Module for Storage Account</description>
   </item>
   <item>
     <title>cloudposse / terraform-aws-ecs-container-definition</title>
@@ -41,24 +36,14 @@
     <description>Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource</description>
   </item>
   <item>
-    <title>terraform-google-modules / terraform-google-memorystore</title>
-    <link>https://github.com/terraform-google-modules/terraform-google-memorystore</link>
-    <description>Creates a fully functional Google Memorystore (redis) instance</description>
+    <title>cloudposse / terraform-yaml-config</title>
+    <link>https://github.com/cloudposse/terraform-yaml-config</link>
+    <description>Terraform module to convert local and remote YAML configuration templates into Terraform lists and maps</description>
   </item>
   <item>
-    <title>terraform-google-modules / terraform-google-project-factory</title>
-    <link>https://github.com/terraform-google-modules/terraform-google-project-factory</link>
-    <description>Creates an opinionated Google Cloud project by using Shared VPC, IAM, and Google Cloud APIs</description>
-  </item>
-  <item>
-    <title>terraform-aws-modules / terraform-aws-elasticache</title>
-    <link>https://github.com/terraform-aws-modules/terraform-aws-elasticache</link>
-    <description>Terraform module to create AWS ElastiCache resources 🇺🇦</description>
-  </item>
-  <item>
-    <title>terraform-google-modules / terraform-google-iam</title>
-    <link>https://github.com/terraform-google-modules/terraform-google-iam</link>
-    <description>Manages multiple IAM roles for resources on Google Cloud</description>
+    <title>terraform-google-modules / terraform-google-network</title>
+    <link>https://github.com/terraform-google-modules/terraform-google-network</link>
+    <description>Sets up a new VPC network on Google Cloud</description>
   </item>
 </channel>
 </rss>

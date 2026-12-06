@@ -2,37 +2,27 @@
   "title": "GitHub Haskell Languages Daily Trending",
   "description": "Daily Trending of Haskell Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 05 Dec 2026 10:03:03 GMT",
+  "pubDate": "Sun, 06 Dec 2026 09:45:54 GMT",
   "items": [
-    {
-      "title": "koalaman / shellcheck",
-      "url": "https://github.com/koalaman/shellcheck",
-      "description": "ShellCheck, a static analysis tool for shell scripts",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": 40425,
-      "forks": 1991,
-      "added_stars": "6 stars today"
-    },
     {
       "title": "jgm / pandoc",
       "url": "https://github.com/jgm/pandoc",
       "description": "Universal markup converter",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 47222,
-      "forks": 4358,
-      "added_stars": "30 stars today"
+      "stars": 47239,
+      "forks": 4359,
+      "added_stars": "19 stars today"
     },
     {
-      "title": "hadolint / hadolint",
-      "url": "https://github.com/hadolint/hadolint",
-      "description": "Dockerfile linter, validate inline bash, written in Haskell",
+      "title": "koalaman / shellcheck",
+      "url": "https://github.com/koalaman/shellcheck",
+      "description": "ShellCheck, a static analysis tool for shell scripts",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 12564,
-      "forks": 519,
-      "added_stars": "1 star today"
+      "stars": 40427,
+      "forks": 1991,
+      "added_stars": "5 stars today"
     },
     {
       "title": "simplex-chat / simplex-chat",
@@ -40,39 +30,49 @@
       "description": "SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 19840,
-      "forks": 1336,
-      "added_stars": "7 stars today"
+      "stars": 19847,
+      "forks": 1339,
+      "added_stars": "9 stars today"
     },
     {
-      "title": "haskell / haskell-language-server",
-      "url": "https://github.com/haskell/haskell-language-server",
-      "description": "Official Haskell IDE support via the language server protocol (LSP)",
+      "title": "mattlianje / layoutz",
+      "url": "https://github.com/mattlianje/layoutz",
+      "description": "Simple, beautiful CLI output",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 2968,
-      "forks": 474,
+      "stars": 400,
+      "forks": 14,
+      "added_stars": "2 stars today"
+    },
+    {
+      "title": "ghc / ghc",
+      "url": "https://github.com/ghc/ghc",
+      "description": "Mirror of the Glasgow Haskell Compiler. Please submit issues and patches to GHC's Gitlab instance (https://gitlab.haskell.org/ghc/ghc). First time contributors are encouraged to get started with the newcomers info (https://gitlab.haskell.org/ghc/ghc/wikis/contributing).",
+      "language": "Haskell",
+      "languageColor": "#5e5086",
+      "stars": 3290,
+      "forks": 746,
       "added_stars": "0 stars today"
     },
     {
-      "title": "monoscope-tech / monoscope",
-      "url": "https://github.com/monoscope-tech/monoscope",
-      "description": "Monoscope lets you ingest and explore your logs, traces and metrics. We store these in S3 compatible buckets. Query in natural language via LLMs.",
+      "title": "augustss / MicroHs",
+      "url": "https://github.com/augustss/MicroHs",
+      "description": "Haskell implemented with combinators",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 2168,
-      "forks": 92,
+      "stars": 811,
+      "forks": 108,
       "added_stars": "1 star today"
     },
     {
-      "title": "hledgerorg / hledger",
-      "url": "https://github.com/hledgerorg/hledger",
-      "description": "Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces.",
+      "title": "HigherOrderCO / Kind",
+      "url": "https://github.com/HigherOrderCO/Kind",
+      "description": "A modern proof language",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 4859,
-      "forks": 432,
-      "added_stars": "9 stars today"
+      "stars": 3768,
+      "forks": 166,
+      "added_stars": "0 stars today"
     },
     {
       "title": "reanimate / reanimate",
@@ -80,38 +80,28 @@
       "description": "Haskell library for building declarative animations based on SVG graphics",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 1474,
-      "forks": 109,
+      "stars": 1480,
+      "forks": 110,
       "added_stars": "4 stars today"
     },
     {
-      "title": "PostgREST / postgrest",
-      "url": "https://github.com/PostgREST/postgrest",
-      "description": "REST API for any Postgres database",
+      "title": "gwern / gwern.net",
+      "url": "https://github.com/gwern/gwern.net",
+      "description": "Site infrastructure for gwern.net. Custom Hakyll website with unique link archiving, popup UX, transclusions/collapses, dark+reader mode, bidirectional backlinks, and typography (sidenotes, dropcaps, link icons, inflation-adjustment, subscripted-citations).",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 27774,
-      "forks": 1241,
+      "stars": 851,
+      "forks": 96,
       "added_stars": "0 stars today"
     },
     {
-      "title": "nammayatri / nammayatri",
-      "url": "https://github.com/nammayatri/nammayatri",
-      "description": "A Direct-to-Driver open mobility platform powering the next-generation of mobility applications in India.",
+      "title": "snoyberg / conduit",
+      "url": "https://github.com/snoyberg/conduit",
+      "description": "A streaming data library",
       "language": "Haskell",
       "languageColor": "#5e5086",
-      "stars": 2586,
-      "forks": 415,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "IntersectMBO / cardano-node",
-      "url": "https://github.com/IntersectMBO/cardano-node",
-      "description": "The core component that is used to participate in a Cardano decentralised blockchain.",
-      "language": "Haskell",
-      "languageColor": "#5e5086",
-      "stars": 3173,
-      "forks": 760,
+      "stars": 914,
+      "forks": 211,
       "added_stars": "0 stars today"
     }
   ]

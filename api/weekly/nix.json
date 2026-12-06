@@ -2,7 +2,7 @@
   "title": "GitHub Nix Languages Daily Trending",
   "description": "Daily Trending of Nix Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 05 Dec 2026 10:05:19 GMT",
+  "pubDate": "Sun, 06 Dec 2026 09:49:13 GMT",
   "items": [
     {
       "title": "nix-community / home-manager",
@@ -10,19 +10,9 @@
       "description": "Manage a user environment using Nix [maintainer=@khaneliman, @rycee]",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 10592,
-      "forks": 2533,
-      "added_stars": "35 stars this week"
-    },
-    {
-      "title": "NixOS / nixpkgs",
-      "url": "https://github.com/NixOS/nixpkgs",
-      "description": "Nix Packages collection & NixOS",
-      "language": "Nix",
-      "languageColor": "#7e7eff",
-      "stars": 27057,
-      "forks": 20962,
-      "added_stars": "87 stars this week"
+      "stars": 10597,
+      "forks": 2535,
+      "added_stars": "33 stars this week"
     },
     {
       "title": "Mic92 / sops-nix",
@@ -30,9 +20,9 @@
       "description": "Atomic secret provisioning for NixOS based on sops",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 3320,
+      "stars": 3324,
       "forks": 247,
-      "added_stars": "21 stars this week"
+      "added_stars": "22 stars this week"
     },
     {
       "title": "nix-darwin / nix-darwin",
@@ -40,9 +30,19 @@
       "description": "Manage your macOS using Nix",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 6119,
-      "forks": 682,
+      "stars": 6122,
+      "forks": 681,
       "added_stars": "21 stars this week"
+    },
+    {
+      "title": "NixOS / nixpkgs",
+      "url": "https://github.com/NixOS/nixpkgs",
+      "description": "Nix Packages collection & NixOS",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 27068,
+      "forks": 20973,
+      "added_stars": "88 stars this week"
     },
     {
       "title": "microvm-nix / microvm.nix",
@@ -50,9 +50,39 @@
       "description": "NixOS MicroVMs",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 3140,
+      "stars": 3141,
       "forks": 249,
-      "added_stars": "24 stars this week"
+      "added_stars": "19 stars this week"
+    },
+    {
+      "title": "NixOS / nixos-hardware",
+      "url": "https://github.com/NixOS/nixos-hardware",
+      "description": "A collection of NixOS modules covering hardware quirks.",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 3381,
+      "forks": 1016,
+      "added_stars": "8 stars this week"
+    },
+    {
+      "title": "numtide / llm-agents.nix",
+      "url": "https://github.com/numtide/llm-agents.nix",
+      "description": "Nix packages for AI coding agents and development tools. Automatically updated daily.",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 2369,
+      "forks": 351,
+      "added_stars": "31 stars this week"
+    },
+    {
+      "title": "nix-community / disko",
+      "url": "https://github.com/nix-community/disko",
+      "description": "Declarative disk partitioning and formatting using nix [maintainers=@lassulus @Enzime @iFreilicht @Mic92 @phaer]",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 3472,
+      "forks": 348,
+      "added_stars": "17 stars this week"
     },
     {
       "title": "supabase / postgres",
@@ -63,36 +93,6 @@
       "stars": 1811,
       "forks": 288,
       "added_stars": "3 stars this week"
-    },
-    {
-      "title": "NixOS / nixos-hardware",
-      "url": "https://github.com/NixOS/nixos-hardware",
-      "description": "A collection of NixOS modules covering hardware quirks.",
-      "language": "Nix",
-      "languageColor": "#7e7eff",
-      "stars": 3379,
-      "forks": 1015,
-      "added_stars": "8 stars this week"
-    },
-    {
-      "title": "nix-community / disko",
-      "url": "https://github.com/nix-community/disko",
-      "description": "Declarative disk partitioning and formatting using nix [maintainers=@lassulus @Enzime @iFreilicht @Mic92 @phaer]",
-      "language": "Nix",
-      "languageColor": "#7e7eff",
-      "stars": 3471,
-      "forks": 348,
-      "added_stars": "16 stars this week"
-    },
-    {
-      "title": "numtide / llm-agents.nix",
-      "url": "https://github.com/numtide/llm-agents.nix",
-      "description": "Nix packages for AI coding agents and development tools. Automatically updated daily.",
-      "language": "Nix",
-      "languageColor": "#7e7eff",
-      "stars": 2368,
-      "forks": 350,
-      "added_stars": "34 stars this week"
     }
   ]
 }
