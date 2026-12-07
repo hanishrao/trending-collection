@@ -2,8 +2,18 @@
   "title": "GitHub Starlark Languages Daily Trending",
   "description": "Daily Trending of Starlark Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 06 Dec 2026 09:49:13 GMT",
+  "pubDate": "Mon, 07 Dec 2026 10:53:54 GMT",
   "items": [
+    {
+      "title": "tronbyt / apps",
+      "url": "https://github.com/tronbyt/apps",
+      "description": "Hard Fork of Tidbyt Community Repo",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 70,
+      "forks": 177,
+      "added_stars": "0 stars this week"
+    },
     {
       "title": "bazelbuild / rules_rust",
       "url": "https://github.com/bazelbuild/rules_rust",
@@ -11,7 +21,7 @@
       "language": "Starlark",
       "languageColor": "#76d275",
       "stars": 858,
-      "forks": 704,
+      "forks": 701,
       "added_stars": "1 star this week"
     },
     {
@@ -20,8 +30,8 @@
       "description": "Bazel C/C++ toolchain for cross-compiling C/C++ programs",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 409,
-      "forks": 93,
+      "stars": 408,
+      "forks": 95,
       "added_stars": "1 star this week"
     },
     {
@@ -30,9 +40,9 @@
       "description": "Public interface definitions of Google APIs.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 8859,
+      "stars": 8860,
       "forks": 2640,
-      "added_stars": "15 stars this week"
+      "added_stars": "16 stars this week"
     },
     {
       "title": "tilt-dev / tilt-extensions",
@@ -42,6 +52,16 @@
       "languageColor": "#76d275",
       "stars": 244,
       "forks": 196,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "bazelbuild / bazel-central-registry",
+      "url": "https://github.com/bazelbuild/bazel-central-registry",
+      "description": "The central registry of Bazel modules for the Bzlmod external dependency system.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 404,
+      "forks": 997,
       "added_stars": "0 stars this week"
     },
     {
@@ -55,23 +75,13 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "tronbyt / apps",
-      "url": "https://github.com/tronbyt/apps",
-      "description": "Hard Fork of Tidbyt Community Repo",
+      "title": "bazel-contrib / rules_perl",
+      "url": "https://github.com/bazel-contrib/rules_perl",
+      "description": "Perl rules for Bazel",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 69,
-      "forks": 177,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "bazelbuild / bazel-central-registry",
-      "url": "https://github.com/bazelbuild/bazel-central-registry",
-      "description": "The central registry of Bazel modules for the Bzlmod external dependency system.",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 404,
-      "forks": 996,
+      "stars": 31,
+      "forks": 50,
       "added_stars": "0 stars this week"
     },
     {
@@ -80,18 +90,8 @@
       "description": "A Kurtosis package that deploys a private, portable, and modular Ethereum devnet",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 488,
-      "forks": 361,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "bazel-contrib / rules_perl",
-      "url": "https://github.com/bazel-contrib/rules_perl",
-      "description": "Perl rules for Bazel",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 31,
-      "forks": 50,
+      "stars": 487,
+      "forks": 360,
       "added_stars": "0 stars this week"
     },
     {
@@ -113,16 +113,6 @@
       "stars": 444,
       "forks": 207,
       "added_stars": "0 stars this week"
-    },
-    {
-      "title": "bazelbuild / rules_swift",
-      "url": "https://github.com/bazelbuild/rules_swift",
-      "description": "Bazel rules to build Swift on Apple and Linux platforms",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 357,
-      "forks": 185,
-      "added_stars": "1 star this week"
     },
     {
       "title": "bazel-contrib / toolchains_llvm",

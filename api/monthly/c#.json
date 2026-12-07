@@ -2,17 +2,67 @@
   "title": "GitHub C# Languages Daily Trending",
   "description": "Daily Trending of C# Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 06 Dec 2026 09:51:33 GMT",
+  "pubDate": "Mon, 07 Dec 2026 10:57:17 GMT",
   "items": [
+    {
+      "title": "bol-van / zapret2",
+      "url": "https://github.com/bol-van/zapret2",
+      "description": "anti-dpi software",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 6648,
+      "forks": 316,
+      "added_stars": "32 stars today"
+    },
+    {
+      "title": "radareorg / radare2",
+      "url": "https://github.com/radareorg/radare2",
+      "description": "UNIX-like reverse engineering framework and command-line toolset",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 25592,
+      "forks": 3485,
+      "added_stars": "13 stars today"
+    },
+    {
+      "title": "86Box / 86Box",
+      "url": "https://github.com/86Box/86Box",
+      "description": "Emulator of x86-based machines.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 5065,
+      "forks": 664,
+      "added_stars": "6 stars today"
+    },
+    {
+      "title": "bmdhacks / malisx2",
+      "url": "https://github.com/bmdhacks/malisx2",
+      "description": "Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel driver, built for the ARMSX2 PS2 emulator",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 253,
+      "forks": 27,
+      "added_stars": "3 stars today"
+    },
     {
       "title": "JustVugg / colibri",
       "url": "https://github.com/JustVugg/colibri",
       "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 55003,
-      "forks": 6630,
-      "added_stars": "246 stars today"
+      "stars": 55165,
+      "forks": 6648,
+      "added_stars": "170 stars today"
+    },
+    {
+      "title": "openssh / openssh-portable",
+      "url": "https://github.com/openssh/openssh-portable",
+      "description": "Portable OpenSSH",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 4205,
+      "forks": 2250,
+      "added_stars": "47 stars today"
     },
     {
       "title": "open-quantum-safe / liboqs",
@@ -20,69 +70,19 @@
       "description": "C library for prototyping and experimenting with quantum-resistant cryptography",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 3197,
-      "forks": 828,
-      "added_stars": "9 stars today"
+      "stars": 3210,
+      "forks": 830,
+      "added_stars": "17 stars today"
     },
     {
-      "title": "OISF / suricata",
-      "url": "https://github.com/OISF/suricata",
-      "description": "Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Security Monitoring engine developed by the OISF and the Suricata community.",
+      "title": "pbatard / rufus",
+      "url": "https://github.com/pbatard/rufus",
+      "description": "The Reliable USB Formatting Utility",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 6991,
-      "forks": 1812,
-      "added_stars": "9 stars today"
-    },
-    {
-      "title": "Gamer92000 / echo-dot-assist",
-      "url": "https://github.com/Gamer92000/echo-dot-assist",
-      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 1749,
-      "forks": 157,
-      "added_stars": "25 stars today"
-    },
-    {
-      "title": "tursodatabase / libsql",
-      "url": "https://github.com/tursodatabase/libsql",
-      "description": "libSQL is a fork of SQLite that is both Open Source, and Open Contributions.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 17493,
-      "forks": 576,
-      "added_stars": "13 stars today"
-    },
-    {
-      "title": "ROCm / hrx-system",
-      "url": "https://github.com/ROCm/hrx-system",
-      "description": "HRX: Hip Runtime Extended, and Loom",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 194,
-      "forks": 47,
-      "added_stars": "7 stars today"
-    },
-    {
-      "title": "meta / zstd",
-      "url": "https://github.com/meta/zstd",
-      "description": "Zstandard - Fast real-time compression algorithm",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 28491,
-      "forks": 2736,
-      "added_stars": "16 stars today"
-    },
-    {
-      "title": "FRRouting / frr",
-      "url": "https://github.com/FRRouting/frr",
-      "description": "The FRRouting Protocol Suite",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 4409,
-      "forks": 1706,
-      "added_stars": "2 stars today"
+      "stars": 38622,
+      "forks": 3219,
+      "added_stars": "10 stars today"
     },
     {
       "title": "betaflight / betaflight",
@@ -90,79 +90,39 @@
       "description": "Open Source Flight Controller Firmware",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 11866,
+      "stars": 11873,
       "forks": 4209,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "git / git",
-      "url": "https://github.com/git/git",
-      "description": "Git Source Code Mirror - This is a publish-only repository but pull requests can be turned into patches to the mailing list via GitGitGadget (https://gitgitgadget.github.io/). Please follow Documentation/SubmittingPatches procedure for any of your improvements.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 64649,
-      "forks": 28732,
-      "added_stars": "22 stars today"
-    },
-    {
-      "title": "duixcom / Duix-Avatar",
-      "url": "https://github.com/duixcom/Duix-Avatar",
-      "description": "🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 16566,
-      "forks": 2831,
-      "added_stars": "6 stars today"
-    },
-    {
-      "title": "memtest86plus / memtest86plus",
-      "url": "https://github.com/memtest86plus/memtest86plus",
-      "description": "Official repo for Memtest86+",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 1930,
-      "forks": 153,
       "added_stars": "8 stars today"
     },
     {
-      "title": "Mbed-TLS / mbedtls",
-      "url": "https://github.com/Mbed-TLS/mbedtls",
-      "description": "An open source, portable, easy to use, readable and flexible TLS library, and reference implementation of the PSA Cryptography API. Releases are on a varying cadence, typically around 3 - 6 months between releases.",
+      "title": "brunodev85 / winlator",
+      "url": "https://github.com/brunodev85/winlator",
+      "description": "Android application for running Windows applications with Wine and Box86/Box64",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 7106,
-      "forks": 3046,
-      "added_stars": "0 stars today"
+      "stars": 20391,
+      "forks": 2110,
+      "added_stars": "16 stars today"
     },
     {
-      "title": "bol-van / zapret2",
-      "url": "https://github.com/bol-van/zapret2",
-      "description": "anti-dpi software",
+      "title": "mpv-player / mpv",
+      "url": "https://github.com/mpv-player/mpv",
+      "description": "🎥 Command line media player",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 6619,
-      "forks": 314,
-      "added_stars": "37 stars today"
+      "stars": 38479,
+      "forks": 3724,
+      "added_stars": "18 stars today"
     },
     {
-      "title": "meshcore-dev / MeshCore",
-      "url": "https://github.com/meshcore-dev/MeshCore",
-      "description": "A new lightweight, hybrid routing mesh protocol for packet radios",
+      "title": "xiaojieonly / Ehviewer_CN_SXJ",
+      "url": "https://github.com/xiaojieonly/Ehviewer_CN_SXJ",
+      "description": "ehviewer，用爱发电，快乐前行",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 4221,
-      "forks": 1712,
-      "added_stars": "10 stars today"
-    },
-    {
-      "title": "tmux / tmux",
-      "url": "https://github.com/tmux/tmux",
-      "description": "tmux source code",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 50835,
-      "forks": 3072,
-      "added_stars": "27 stars today"
+      "stars": 30048,
+      "forks": 808,
+      "added_stars": "53 stars today"
     }
   ]
 }

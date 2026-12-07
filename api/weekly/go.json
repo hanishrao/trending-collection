@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 06 Dec 2026 09:49:13 GMT",
+  "pubDate": "Mon, 07 Dec 2026 10:53:54 GMT",
   "items": [
     {
       "title": "zzet / gortex",
@@ -10,9 +10,9 @@
       "description": "High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https://discord.gg/39MFHu3J5d",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 2838,
-      "forks": 293,
-      "added_stars": "724 stars this week"
+      "stars": 2852,
+      "forks": 295,
+      "added_stars": "373 stars this week"
     },
     {
       "title": "tailscale / tailcat",
@@ -20,9 +20,9 @@
       "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 12170,
-      "forks": 579,
-      "added_stars": "1,880 stars this week"
+      "stars": 12219,
+      "forks": 583,
+      "added_stars": "1,837 stars this week"
     },
     {
       "title": "FiloSottile / age",
@@ -30,69 +30,9 @@
       "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 24772,
-      "forks": 706,
-      "added_stars": "239 stars this week"
-    },
-    {
-      "title": "grafana / grafana",
-      "url": "https://github.com/grafana/grafana",
-      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 78471,
-      "forks": 15085,
-      "added_stars": "315 stars this week"
-    },
-    {
-      "title": "google / agentmesh",
-      "url": "https://github.com/google/agentmesh",
-      "description": "Agent Mesh",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 1888,
-      "forks": 258,
-      "added_stars": "192 stars this week"
-    },
-    {
-      "title": "GopeedLab / gopeed",
-      "url": "https://github.com/GopeedLab/gopeed",
-      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 28963,
-      "forks": 1898,
-      "added_stars": "768 stars this week"
-    },
-    {
-      "title": "netdata / netdata",
-      "url": "https://github.com/netdata/netdata",
-      "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 81796,
-      "forks": 6756,
-      "added_stars": "137 stars this week"
-    },
-    {
-      "title": "avelino / awesome-go",
-      "url": "https://github.com/avelino/awesome-go",
-      "description": "A curated list of awesome Go frameworks, libraries and software",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 197788,
-      "forks": 13823,
-      "added_stars": "1,329 stars this week"
-    },
-    {
-      "title": "meshery / meshery",
-      "url": "https://github.com/meshery/meshery",
-      "description": "Meshery, the cloud native manager",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 12427,
-      "forks": 4396,
-      "added_stars": "85 stars this week"
+      "stars": 24815,
+      "forks": 708,
+      "added_stars": "258 stars this week"
     },
     {
       "title": "tinygo-org / tinygo",
@@ -100,49 +40,9 @@
       "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 18191,
-      "forks": 1143,
-      "added_stars": "244 stars this week"
-    },
-    {
-      "title": "hashicorp / terraform",
-      "url": "https://github.com/hashicorp/terraform",
-      "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 50510,
-      "forks": 10610,
-      "added_stars": "160 stars this week"
-    },
-    {
-      "title": "spf13 / viper",
-      "url": "https://github.com/spf13/viper",
-      "description": "Go configuration with fangs",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 30622,
-      "forks": 2353,
-      "added_stars": "65 stars this week"
-    },
-    {
-      "title": "NdoleStudio / httpsms",
-      "url": "https://github.com/NdoleStudio/httpsms",
-      "description": "Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 7171,
-      "forks": 1256,
-      "added_stars": "733 stars this week"
-    },
-    {
-      "title": "traefik / traefik",
-      "url": "https://github.com/traefik/traefik",
-      "description": "The Cloud Native Application Proxy",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 65999,
-      "forks": 6345,
-      "added_stars": "240 stars this week"
+      "stars": 18193,
+      "forks": 1144,
+      "added_stars": "249 stars this week"
     },
     {
       "title": "googleapis / mcp-toolbox",
@@ -150,29 +50,129 @@
       "description": "MCP Toolbox for Databases is an open source MCP server for databases.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 17085,
-      "forks": 1832,
+      "stars": 17145,
+      "forks": 1839,
+      "added_stars": "102 stars this week"
+    },
+    {
+      "title": "netdata / netdata",
+      "url": "https://github.com/netdata/netdata",
+      "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 81814,
+      "forks": 6756,
+      "added_stars": "138 stars this week"
+    },
+    {
+      "title": "avelino / awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 197996,
+      "forks": 13831,
+      "added_stars": "1,306 stars this week"
+    },
+    {
+      "title": "meshery / meshery",
+      "url": "https://github.com/meshery/meshery",
+      "description": "Meshery, the cloud native manager",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 12435,
+      "forks": 4405,
+      "added_stars": "77 stars this week"
+    },
+    {
+      "title": "NdoleStudio / httpsms",
+      "url": "https://github.com/NdoleStudio/httpsms",
+      "description": "Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 7205,
+      "forks": 1260,
+      "added_stars": "479 stars this week"
+    },
+    {
+      "title": "skyhook-io / radar",
+      "url": "https://github.com/skyhook-io/radar",
+      "description": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 4374,
+      "forks": 289,
+      "added_stars": "103 stars this week"
+    },
+    {
+      "title": "GopeedLab / gopeed",
+      "url": "https://github.com/GopeedLab/gopeed",
+      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 29117,
+      "forks": 1914,
+      "added_stars": "865 stars this week"
+    },
+    {
+      "title": "JuliusBrussee / caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 125329,
+      "forks": 7358,
+      "added_stars": "1,698 stars this week"
+    },
+    {
+      "title": "multica-ai / multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 59397,
+      "forks": 7823,
+      "added_stars": "1,005 stars this week"
+    },
+    {
+      "title": "grafana / grafana",
+      "url": "https://github.com/grafana/grafana",
+      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 78513,
+      "forks": 15088,
+      "added_stars": "233 stars this week"
+    },
+    {
+      "title": "slavakurilyak / awesome-ai-agents",
+      "url": "https://github.com/slavakurilyak/awesome-ai-agents",
+      "description": "Awesome list of 300+ agentic AI resources",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3083,
+      "forks": 811,
       "added_stars": "104 stars this week"
     },
     {
-      "title": "go-chi / chi",
-      "url": "https://github.com/go-chi/chi",
-      "description": "lightweight, idiomatic and composable router for building Go HTTP services",
+      "title": "gofiber / fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 23303,
-      "forks": 1673,
-      "added_stars": "106 stars this week"
+      "stars": 40445,
+      "forks": 2268,
+      "added_stars": "96 stars this week"
     },
     {
-      "title": "datazip-inc / olake-go",
-      "url": "https://github.com/datazip-inc/olake-go",
-      "description": "OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc/olake. Table maintenance lives in datazip-inc/olake-fusion.",
+      "title": "kubeflow / trainer",
+      "url": "https://github.com/kubeflow/trainer",
+      "description": "Distributed AI Model Training and LLM Fine-Tuning on Kubernetes",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 2595,
-      "forks": 384,
-      "added_stars": "209 stars this week"
+      "stars": 2301,
+      "forks": 1150,
+      "added_stars": "7 stars this week"
     }
   ]
 }

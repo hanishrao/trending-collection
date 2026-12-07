@@ -2,7 +2,7 @@
   "title": "GitHub Nix Languages Daily Trending",
   "description": "Daily Trending of Nix Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 06 Dec 2026 09:51:33 GMT",
+  "pubDate": "Mon, 07 Dec 2026 10:57:17 GMT",
   "items": [
     {
       "title": "NixOS / nixpkgs",
@@ -10,9 +10,9 @@
       "description": "Nix Packages collection & NixOS",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 27068,
-      "forks": 20973,
-      "added_stars": "386 stars this month"
+      "stars": 27083,
+      "forks": 20984,
+      "added_stars": "382 stars this month"
     },
     {
       "title": "nix-community / home-manager",
@@ -20,9 +20,19 @@
       "description": "Manage a user environment using Nix [maintainer=@khaneliman, @rycee]",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 10597,
-      "forks": 2535,
-      "added_stars": "121 stars this month"
+      "stars": 10598,
+      "forks": 2536,
+      "added_stars": "122 stars this month"
+    },
+    {
+      "title": "nix-community / nixos-apple-silicon",
+      "url": "https://github.com/nix-community/nixos-apple-silicon",
+      "description": "Resources to install NixOS bare metal on Apple Silicon Macs [maintainers=@tpwrules,@flokli,@yuyuyureka]",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 1741,
+      "forks": 178,
+      "added_stars": "32 stars this month"
     },
     {
       "title": "Mic92 / sops-nix",
@@ -30,8 +40,8 @@
       "description": "Atomic secret provisioning for NixOS based on sops",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 3324,
-      "forks": 247,
+      "stars": 3326,
+      "forks": 248,
       "added_stars": "75 stars this month"
     },
     {
@@ -40,9 +50,9 @@
       "description": "A collection of NixOS modules covering hardware quirks.",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 3381,
+      "stars": 3380,
       "forks": 1016,
-      "added_stars": "30 stars this month"
+      "added_stars": "31 stars this month"
     },
     {
       "title": "microvm-nix / microvm.nix",
@@ -50,9 +60,9 @@
       "description": "NixOS MicroVMs",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 3141,
+      "stars": 3143,
       "forks": 249,
-      "added_stars": "84 stars this month"
+      "added_stars": "85 stars this month"
     },
     {
       "title": "nix-community / disko",
@@ -60,9 +70,9 @@
       "description": "Declarative disk partitioning and formatting using nix [maintainers=@lassulus @Enzime @iFreilicht @Mic92 @phaer]",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 3472,
+      "stars": 3473,
       "forks": 348,
-      "added_stars": "61 stars this month"
+      "added_stars": "59 stars this month"
     },
     {
       "title": "nix-darwin / nix-darwin",
@@ -70,19 +80,9 @@
       "description": "Manage your macOS using Nix",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 6122,
-      "forks": 681,
-      "added_stars": "74 stars this month"
-    },
-    {
-      "title": "supabase / postgres",
-      "url": "https://github.com/supabase/postgres",
-      "description": "PostgreSQL with extensions and Supabase stuff",
-      "language": "Nix",
-      "languageColor": "#7e7eff",
-      "stars": 1811,
-      "forks": 288,
-      "added_stars": "11 stars this month"
+      "stars": 6127,
+      "forks": 682,
+      "added_stars": "79 stars this month"
     },
     {
       "title": "numtide / llm-agents.nix",
@@ -90,9 +90,19 @@
       "description": "Nix packages for AI coding agents and development tools. Automatically updated daily.",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 2369,
-      "forks": 351,
-      "added_stars": "138 stars this month"
+      "stars": 2376,
+      "forks": 352,
+      "added_stars": "139 stars this month"
+    },
+    {
+      "title": "supabase / postgres",
+      "url": "https://github.com/supabase/postgres",
+      "description": "PostgreSQL with extensions and Supabase stuff",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 1810,
+      "forks": 289,
+      "added_stars": "11 stars this month"
     }
   ]
 }
