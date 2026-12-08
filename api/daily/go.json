@@ -2,17 +2,167 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 07 Dec 2026 10:52:29 GMT",
+  "pubDate": "Tue, 08 Dec 2026 12:42:30 GMT",
   "items": [
     {
-      "title": "GopeedLab / gopeed",
-      "url": "https://github.com/GopeedLab/gopeed",
-      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+      "title": "helm / helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 29116,
-      "forks": 1914,
-      "added_stars": "128 stars today"
+      "stars": 30650,
+      "forks": 7976,
+      "added_stars": "17 stars today"
+    },
+    {
+      "title": "fluxcd / flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 8604,
+      "forks": 848,
+      "added_stars": "5 stars today"
+    },
+    {
+      "title": "rancher / rancher",
+      "url": "https://github.com/rancher/rancher",
+      "description": "Complete container management platform",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 26138,
+      "forks": 3263,
+      "added_stars": "2 stars today"
+    },
+    {
+      "title": "goharbor / harbor",
+      "url": "https://github.com/goharbor/harbor",
+      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 29899,
+      "forks": 5472,
+      "added_stars": "22 stars today"
+    },
+    {
+      "title": "prometheus / prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "description": "The Prometheus monitoring system and time series database.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 68318,
+      "forks": 11133,
+      "added_stars": "42 stars today"
+    },
+    {
+      "title": "grafana / loki",
+      "url": "https://github.com/grafana/loki",
+      "description": "Like Prometheus, but for logs.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 29421,
+      "forks": 4250,
+      "added_stars": "28 stars today"
+    },
+    {
+      "title": "hashicorp / vault",
+      "url": "https://github.com/hashicorp/vault",
+      "description": "A tool for secrets management, encryption as a service, and privileged access management",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 36617,
+      "forks": 4846,
+      "added_stars": "14 stars today"
+    },
+    {
+      "title": "avelino / awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 198391,
+      "forks": 13914,
+      "added_stars": "407 stars today"
+    },
+    {
+      "title": "alibaba / open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 58848,
+      "forks": 4653,
+      "added_stars": "263 stars today"
+    },
+    {
+      "title": "go-gorm / gorm",
+      "url": "https://github.com/go-gorm/gorm",
+      "description": "The fantastic ORM library for Golang, aims to be developer friendly",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 40018,
+      "forks": 4260,
+      "added_stars": "7 stars today"
+    },
+    {
+      "title": "podman-container-tools / podman",
+      "url": "https://github.com/podman-container-tools/podman",
+      "description": "Podman: A tool for managing OCI containers and pods.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 33482,
+      "forks": 3507,
+      "added_stars": "14 stars today"
+    },
+    {
+      "title": "containerd / containerd",
+      "url": "https://github.com/containerd/containerd",
+      "description": "An open and reliable container runtime",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 21572,
+      "forks": 4262,
+      "added_stars": "8 stars today"
+    },
+    {
+      "title": "istio / istio",
+      "url": "https://github.com/istio/istio",
+      "description": "Connect, secure, control, and observe services.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 38570,
+      "forks": 8479,
+      "added_stars": "8 stars today"
+    },
+    {
+      "title": "kubernetes-sigs / kueue",
+      "url": "https://github.com/kubernetes-sigs/kueue",
+      "description": "🚦 Kubernetes-native Job Queueing and Scheduling",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3233,
+      "forks": 969,
+      "added_stars": "7 stars today"
+    },
+    {
+      "title": "k3s-io / k3s",
+      "url": "https://github.com/k3s-io/k3s",
+      "description": "Lightweight Kubernetes",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 34721,
+      "forks": 2807,
+      "added_stars": "25 stars today"
+    },
+    {
+      "title": "mikefarah / yq",
+      "url": "https://github.com/mikefarah/yq",
+      "description": "yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL and properties processor",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 16492,
+      "forks": 1820,
+      "added_stars": "16 stars today"
     },
     {
       "title": "CarterPerez-dev / Cybersecurity-Projects",
@@ -20,169 +170,59 @@
       "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 9831,
-      "forks": 1453,
-      "added_stars": "20 stars today"
+      "stars": 9914,
+      "forks": 1464,
+      "added_stars": "79 stars today"
     },
     {
-      "title": "ollama / ollama",
-      "url": "https://github.com/ollama/ollama",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "title": "golang / go",
+      "url": "https://github.com/golang/go",
+      "description": "The Go programming language",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 189439,
-      "forks": 19450,
-      "added_stars": "146 stars today"
+      "stars": 139559,
+      "forks": 20111,
+      "added_stars": "39 stars today"
     },
     {
-      "title": "henrygd / beszel",
-      "url": "https://github.com/henrygd/beszel",
-      "description": "Lightweight server monitoring with historical data, docker stats, and alerts.",
+      "title": "moby / moby",
+      "url": "https://github.com/moby/moby",
+      "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 27931,
-      "forks": 1243,
-      "added_stars": "21 stars today"
+      "stars": 72381,
+      "forks": 19334,
+      "added_stars": "23 stars today"
     },
     {
-      "title": "Armur-Ai / Pentest-Swarm-AI",
-      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
-      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
+      "title": "GopeedLab / gopeed",
+      "url": "https://github.com/GopeedLab/gopeed",
+      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 3442,
-      "forks": 657,
-      "added_stars": "35 stars today"
+      "stars": 29276,
+      "forks": 1924,
+      "added_stars": "155 stars today"
     },
     {
-      "title": "jaegertracing / jaeger",
-      "url": "https://github.com/jaegertracing/jaeger",
-      "description": "CNCF Jaeger, a Distributed Tracing Platform",
+      "title": "cockroachdb / cockroach",
+      "url": "https://github.com/cockroachdb/cockroach",
+      "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 23493,
-      "forks": 3318,
-      "added_stars": "3 stars today"
-    },
-    {
-      "title": "guohuiyuan / go-music-dl",
-      "url": "https://github.com/guohuiyuan/go-music-dl",
-      "description": "一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平台，支持多源并发搜索与无损音质解析。music-dl交流群：1125708443",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 7184,
-      "forks": 684,
-      "added_stars": "42 stars today"
-    },
-    {
-      "title": "gofiber / fiber",
-      "url": "https://github.com/gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 40445,
-      "forks": 2268,
-      "added_stars": "19 stars today"
-    },
-    {
-      "title": "restic / restic",
-      "url": "https://github.com/restic/restic",
-      "description": "Fast, secure, efficient backup program",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 37771,
-      "forks": 2027,
-      "added_stars": "37 stars today"
-    },
-    {
-      "title": "WireGuard / wireguard-go",
-      "url": "https://github.com/WireGuard/wireguard-go",
-      "description": "Mirror only. Official repository is at https://git.zx2c4.com/wireguard-go",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 4690,
-      "forks": 1777,
+      "stars": 32670,
+      "forks": 4188,
       "added_stars": "12 stars today"
     },
     {
-      "title": "kubeflow / trainer",
-      "url": "https://github.com/kubeflow/trainer",
-      "description": "Distributed AI Model Training and LLM Fine-Tuning on Kubernetes",
+      "title": "grafana / grafana",
+      "url": "https://github.com/grafana/grafana",
+      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 2301,
-      "forks": 1150,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "micro-editor / micro",
-      "url": "https://github.com/micro-editor/micro",
-      "description": "A modern and intuitive terminal-based text editor",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 30124,
-      "forks": 1422,
-      "added_stars": "19 stars today"
-    },
-    {
-      "title": "coder / coder",
-      "url": "https://github.com/coder/coder",
-      "description": "Secure environments for developers and their agents",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 17586,
-      "forks": 1708,
-      "added_stars": "10 stars today"
-    },
-    {
-      "title": "traefik / traefik",
-      "url": "https://github.com/traefik/traefik",
-      "description": "The Cloud Native Application Proxy",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 66029,
-      "forks": 6349,
-      "added_stars": "33 stars today"
-    },
-    {
-      "title": "google / osv.dev",
-      "url": "https://github.com/google/osv.dev",
-      "description": "Open source vulnerability DB and triage service.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3120,
-      "forks": 405,
-      "added_stars": "4 stars today"
-    },
-    {
-      "title": "gotify / server",
-      "url": "https://github.com/gotify/server",
-      "description": "A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui)",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 16267,
-      "forks": 907,
-      "added_stars": "4 stars today"
-    },
-    {
-      "title": "open-telemetry / opentelemetry-collector",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector",
-      "description": "OpenTelemetry Collector",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 7845,
-      "forks": 2394,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "Asymptote-Labs / agent-beacon",
-      "url": "https://github.com/Asymptote-Labs/agent-beacon",
-      "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 4133,
-      "forks": 373,
-      "added_stars": "65 stars today"
+      "stars": 78529,
+      "forks": 15098,
+      "added_stars": "20 stars today"
     }
   ]
 }

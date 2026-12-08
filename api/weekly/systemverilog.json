@@ -2,7 +2,7 @@
   "title": "GitHub Systemverilog Languages Daily Trending",
   "description": "Daily Trending of Systemverilog Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 07 Dec 2026 10:53:54 GMT",
+  "pubDate": "Tue, 08 Dec 2026 12:44:54 GMT",
   "items": [
     {
       "title": "verilator / verilator",
@@ -10,9 +10,9 @@
       "description": "Verilator open-source SystemVerilog simulator and lint system",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": 4144,
-      "forks": 1042,
-      "added_stars": "25 stars this week"
+      "stars": 4147,
+      "forks": 1045,
+      "added_stars": "27 stars this week"
     },
     {
       "title": "lowRISC / opentitan",
@@ -20,19 +20,9 @@
       "description": "OpenTitan: Open source silicon root of trust",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": 3817,
-      "forks": 1185,
-      "added_stars": "22 stars this week"
-    },
-    {
-      "title": "adam-maj / tiny-gpu",
-      "url": "https://github.com/adam-maj/tiny-gpu",
-      "description": "A minimal GPU design in Verilog to learn how GPUs work from the ground up",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 13937,
-      "forks": 1369,
-      "added_stars": "80 stars this week"
+      "stars": 3821,
+      "forks": 1187,
+      "added_stars": "20 stars this week"
     },
     {
       "title": "chipsalliance / caliptra-rtl",
@@ -40,19 +30,9 @@
       "description": "HW Design Collateral for Caliptra RoT IP",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": 167,
+      "stars": 169,
       "forks": 112,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "lowRISC / ibex",
-      "url": "https://github.com/lowRISC/ibex",
-      "description": "Ibex is a small 32-bit RISC-V CPU core with high-level of verification (previously known as zero-riscy)",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 2211,
-      "forks": 853,
-      "added_stars": "11 stars this week"
+      "added_stars": "4 stars this week"
     },
     {
       "title": "chipsalliance / caliptra-ss",
@@ -65,6 +45,16 @@
       "added_stars": "2 stars this week"
     },
     {
+      "title": "lowRISC / ibex",
+      "url": "https://github.com/lowRISC/ibex",
+      "description": "Ibex is a small 32-bit RISC-V CPU core with high-level of verification (previously known as zero-riscy)",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 2214,
+      "forks": 854,
+      "added_stars": "12 stars this week"
+    },
+    {
       "title": "chipsalliance / i3c-core",
       "url": "https://github.com/chipsalliance/i3c-core",
       "description": "",
@@ -75,16 +65,6 @@
       "added_stars": "1 star this week"
     },
     {
-      "title": "openhwfoundation / cvw",
-      "url": "https://github.com/openhwfoundation/cvw",
-      "description": "CORE-V Wally is a configurable RISC-V Processor associated with RISC-V System-on-Chip Design textbook. Contains a 5-stage pipeline, support for A, B, C, D, F, M and Q extensions, and optional caches, BP, FPU, VM/MMU, AHB, RAMs, and peripherals.",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 679,
-      "forks": 609,
-      "added_stars": "3 stars this week"
-    },
-    {
       "title": "openhwfoundation / cvfpu",
       "url": "https://github.com/openhwfoundation/cvfpu",
       "description": "Parametric floating-point unit with support for standard RISC-V formats and operations as well as transprecision formats.",
@@ -92,7 +72,7 @@
       "languageColor": "#DAE1C2",
       "stars": 661,
       "forks": 188,
-      "added_stars": "2 stars this week"
+      "added_stars": "3 stars this week"
     },
     {
       "title": "pulp-platform / axi",
@@ -101,8 +81,28 @@
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
       "stars": 1781,
-      "forks": 384,
+      "forks": 385,
       "added_stars": "13 stars this week"
+    },
+    {
+      "title": "openhwfoundation / cvw",
+      "url": "https://github.com/openhwfoundation/cvw",
+      "description": "CORE-V Wally is a configurable RISC-V Processor associated with RISC-V System-on-Chip Design textbook. Contains a 5-stage pipeline, support for A, B, C, D, F, M and Q extensions, and optional caches, BP, FPU, VM/MMU, AHB, RAMs, and peripherals.",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 680,
+      "forks": 609,
+      "added_stars": "5 stars this week"
+    },
+    {
+      "title": "adam-maj / tiny-gpu",
+      "url": "https://github.com/adam-maj/tiny-gpu",
+      "description": "A minimal GPU design in Verilog to learn how GPUs work from the ground up",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 13944,
+      "forks": 1371,
+      "added_stars": "64 stars this week"
     },
     {
       "title": "pulp-platform / common_cells",
@@ -111,8 +111,18 @@
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
       "stars": 822,
-      "forks": 211,
+      "forks": 212,
       "added_stars": "4 stars this week"
+    },
+    {
+      "title": "chipsalliance / adams-bridge",
+      "url": "https://github.com/chipsalliance/adams-bridge",
+      "description": "Post-Quantum Cryptography IP Core (ML-DSA and ML-KEM)",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 77,
+      "forks": 23,
+      "added_stars": "3 stars this week"
     }
   ]
 }

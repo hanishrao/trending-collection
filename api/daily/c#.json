@@ -2,127 +2,167 @@
   "title": "GitHub C# Languages Daily Trending",
   "description": "Daily Trending of C# Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 07 Dec 2026 10:52:29 GMT",
+  "pubDate": "Tue, 08 Dec 2026 12:42:30 GMT",
   "items": [
+    {
+      "title": "jqlang / jq",
+      "url": "https://github.com/jqlang/jq",
+      "description": "Command-line JSON processor",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 36707,
+      "forks": 2274,
+      "added_stars": "29 stars today"
+    },
+    {
+      "title": "luka-dev / mib2q-carplay-rgi",
+      "url": "https://github.com/luka-dev/mib2q-carplay-rgi",
+      "description": "Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 591,
+      "forks": 95,
+      "added_stars": "14 stars today"
+    },
+    {
+      "title": "php / php-src",
+      "url": "https://github.com/php/php-src",
+      "description": "The PHP Interpreter",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 41901,
+      "forks": 8546,
+      "added_stars": "11 stars today"
+    },
+    {
+      "title": "valkey-io / valkey",
+      "url": "https://github.com/valkey-io/valkey",
+      "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 28065,
+      "forks": 1545,
+      "added_stars": "22 stars today"
+    },
+    {
+      "title": "duixcom / Duix-Avatar",
+      "url": "https://github.com/duixcom/Duix-Avatar",
+      "description": "🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 16696,
+      "forks": 2859,
+      "added_stars": "103 stars today"
+    },
+    {
+      "title": "zephyrproject-rtos / zephyr",
+      "url": "https://github.com/zephyrproject-rtos/zephyr",
+      "description": "Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 17290,
+      "forks": 10666,
+      "added_stars": "19 stars today"
+    },
+    {
+      "title": "FareedKhan-dev / kimi-k3-in-c",
+      "url": "https://github.com/FareedKhan-dev/kimi-k3-in-c",
+      "description": "A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 13071,
+      "forks": 2029,
+      "added_stars": "54 stars today"
+    },
+    {
+      "title": "openwrt / openwrt",
+      "url": "https://github.com/openwrt/openwrt",
+      "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 29538,
+      "forks": 13627,
+      "added_stars": "15 stars today"
+    },
     {
       "title": "bol-van / zapret2",
       "url": "https://github.com/bol-van/zapret2",
       "description": "anti-dpi software",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 6648,
-      "forks": 316,
+      "stars": 6679,
+      "forks": 320,
       "added_stars": "32 stars today"
     },
     {
-      "title": "radareorg / radare2",
-      "url": "https://github.com/radareorg/radare2",
-      "description": "UNIX-like reverse engineering framework and command-line toolset",
+      "title": "Klipper3d / klipper",
+      "url": "https://github.com/Klipper3d/klipper",
+      "description": "Klipper is a 3d-printer firmware",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 25592,
-      "forks": 3485,
-      "added_stars": "13 stars today"
-    },
-    {
-      "title": "86Box / 86Box",
-      "url": "https://github.com/86Box/86Box",
-      "description": "Emulator of x86-based machines.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 5065,
-      "forks": 664,
-      "added_stars": "6 stars today"
-    },
-    {
-      "title": "bmdhacks / malisx2",
-      "url": "https://github.com/bmdhacks/malisx2",
-      "description": "Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel driver, built for the ARMSX2 PS2 emulator",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 253,
-      "forks": 27,
-      "added_stars": "3 stars today"
-    },
-    {
-      "title": "JustVugg / colibri",
-      "url": "https://github.com/JustVugg/colibri",
-      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 55164,
-      "forks": 6648,
-      "added_stars": "170 stars today"
-    },
-    {
-      "title": "openssh / openssh-portable",
-      "url": "https://github.com/openssh/openssh-portable",
-      "description": "Portable OpenSSH",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 4205,
-      "forks": 2250,
-      "added_stars": "47 stars today"
-    },
-    {
-      "title": "open-quantum-safe / liboqs",
-      "url": "https://github.com/open-quantum-safe/liboqs",
-      "description": "C library for prototyping and experimenting with quantum-resistant cryptography",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 3210,
-      "forks": 830,
-      "added_stars": "17 stars today"
-    },
-    {
-      "title": "pbatard / rufus",
-      "url": "https://github.com/pbatard/rufus",
-      "description": "The Reliable USB Formatting Utility",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 38622,
-      "forks": 3219,
-      "added_stars": "10 stars today"
-    },
-    {
-      "title": "betaflight / betaflight",
-      "url": "https://github.com/betaflight/betaflight",
-      "description": "Open Source Flight Controller Firmware",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 11873,
-      "forks": 4209,
+      "stars": 12131,
+      "forks": 5973,
       "added_stars": "8 stars today"
     },
     {
-      "title": "brunodev85 / winlator",
-      "url": "https://github.com/brunodev85/winlator",
-      "description": "Android application for running Windows applications with Wine and Box86/Box64",
+      "title": "effekseer / Effekseer",
+      "url": "https://github.com/effekseer/Effekseer",
+      "description": "",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 20391,
-      "forks": 2110,
-      "added_stars": "16 stars today"
+      "stars": 2412,
+      "forks": 385,
+      "added_stars": "15 stars today"
     },
     {
-      "title": "mpv-player / mpv",
-      "url": "https://github.com/mpv-player/mpv",
-      "description": "🎥 Command line media player",
+      "title": "LiberNT / LiberNT",
+      "url": "https://github.com/LiberNT/LiberNT",
+      "description": "A free Windows-compatible Operating System",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 38479,
-      "forks": 3724,
-      "added_stars": "18 stars today"
+      "stars": 2748,
+      "forks": 171,
+      "added_stars": "54 stars today"
     },
     {
-      "title": "xiaojieonly / Ehviewer_CN_SXJ",
-      "url": "https://github.com/xiaojieonly/Ehviewer_CN_SXJ",
-      "description": "ehviewer，用爱发电，快乐前行",
+      "title": "ventoy / Ventoy",
+      "url": "https://github.com/ventoy/Ventoy",
+      "description": "A new bootable USB solution.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 30048,
-      "forks": 808,
-      "added_stars": "53 stars today"
+      "stars": 81585,
+      "forks": 5116,
+      "added_stars": "57 stars today"
+    },
+    {
+      "title": "DeusData / codebase-memory-mcp",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 49801,
+      "forks": 4164,
+      "added_stars": "73 stars today"
+    },
+    {
+      "title": "tmux / tmux",
+      "url": "https://github.com/tmux/tmux",
+      "description": "tmux source code",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 50921,
+      "forks": 3079,
+      "added_stars": "33 stars today"
+    },
+    {
+      "title": "redis / redis",
+      "url": "https://github.com/redis/redis",
+      "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 78053,
+      "forks": 24996,
+      "added_stars": "36 stars today"
     }
   ]
 }

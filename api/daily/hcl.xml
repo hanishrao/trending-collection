@@ -4,61 +4,51 @@
   <title>GitHub Hcl Languages Daily Trending</title>
   <description>Daily Trending of Hcl Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Mon, 07 Dec 2026 10:52:29 GMT</pubDate>
+  <pubDate>Tue, 08 Dec 2026 12:42:30 GMT</pubDate>
   <item>
-    <title>chainguard-images / images</title>
-    <link>https://github.com/chainguard-images/images</link>
-    <description>Public Chainguard Images</description>
+    <title>GoogleCloudPlatform / cloud-foundation-fabric</title>
+    <link>https://github.com/GoogleCloudPlatform/cloud-foundation-fabric</link>
+    <description>End-to-end modular samples and landing zones toolkit for Terraform on GCP.</description>
   </item>
   <item>
-    <title>ministryofjustice / modernisation-platform-environments</title>
-    <link>https://github.com/ministryofjustice/modernisation-platform-environments</link>
-    <description>Modernisation platform environments • This repository is defined and managed in Terraform</description>
+    <title>terraform-aws-modules / terraform-aws-eks</title>
+    <link>https://github.com/terraform-aws-modules/terraform-aws-eks</link>
+    <description>Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦</description>
   </item>
   <item>
-    <title>ministryofjustice / cloud-platform-environments</title>
-    <link>https://github.com/ministryofjustice/cloud-platform-environments</link>
-    <description>Environment configuration for the Cloud Platform</description>
+    <title>terraform-aws-modules / terraform-aws-vpc</title>
+    <link>https://github.com/terraform-aws-modules/terraform-aws-vpc</link>
+    <description>Terraform module to create AWS VPC resources 🇺🇦</description>
   </item>
   <item>
-    <title>ministryofjustice / modernisation-platform</title>
-    <link>https://github.com/ministryofjustice/modernisation-platform</link>
-    <description>A place for the core work of the Modernisation Platform • This repository is defined and managed in Terraform</description>
+    <title>terraform-google-modules / terraform-google-kubernetes-engine</title>
+    <link>https://github.com/terraform-google-modules/terraform-google-kubernetes-engine</link>
+    <description>Configures opinionated GKE clusters</description>
   </item>
   <item>
-    <title>cloudposse / terraform-aws-tfstate-backend</title>
-    <link>https://github.com/cloudposse/terraform-aws-tfstate-backend</link>
-    <description>Terraform module that provision an S3 bucket to store the `terraform.tfstate` file and a DynamoDB table to lock the state file to prevent concurrent modifications and state corruption.</description>
+    <title>sidpalas / devops-directive-terraform-course</title>
+    <link>https://github.com/sidpalas/devops-directive-terraform-course</link>
+    <description>Companion repo for complete Terraform course</description>
   </item>
   <item>
-    <title>cloudposse / terraform-yaml-config</title>
-    <link>https://github.com/cloudposse/terraform-yaml-config</link>
-    <description>Terraform module to convert local and remote YAML configuration templates into Terraform lists and maps</description>
+    <title>terraform-google-modules / terraform-google-project-factory</title>
+    <link>https://github.com/terraform-google-modules/terraform-google-project-factory</link>
+    <description>Creates an opinionated Google Cloud project by using Shared VPC, IAM, and Google Cloud APIs</description>
   </item>
   <item>
-    <title>semgrep / semgrep-rules</title>
-    <link>https://github.com/semgrep/semgrep-rules</link>
-    <description>Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.</description>
+    <title>cloudposse / terraform-aws-iam-s3-user</title>
+    <link>https://github.com/cloudposse/terraform-aws-iam-s3-user</link>
+    <description>Terraform module to provision a basic IAM user with permissions to access S3 resources, e.g. to give the user read/write/delete access to the objects in an S3 bucket</description>
   </item>
   <item>
-    <title>cloudposse / terraform-aws-ecr</title>
-    <link>https://github.com/cloudposse/terraform-aws-ecr</link>
-    <description>Terraform Module to manage Docker Container Registries on AWS ECR</description>
+    <title>cloudposse / terraform-aws-ecs-container-definition</title>
+    <link>https://github.com/cloudposse/terraform-aws-ecs-container-definition</link>
+    <description>Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource</description>
   </item>
   <item>
-    <title>terraform-google-modules / terraform-google-kms</title>
-    <link>https://github.com/terraform-google-modules/terraform-google-kms</link>
-    <description>Allows managing a keyring, zero or more keys in the keyring, and IAM role bindings on individual keys</description>
-  </item>
-  <item>
-    <title>terraform-google-modules / terraform-google-github-actions-runners</title>
-    <link>https://github.com/terraform-google-modules/terraform-google-github-actions-runners</link>
-    <description>Creates self-hosted GitHub Actions Runners on Google Cloud</description>
-  </item>
-  <item>
-    <title>terraform-google-modules / terraform-google-cloud-nat</title>
-    <link>https://github.com/terraform-google-modules/terraform-google-cloud-nat</link>
-    <description>Creates and configures Cloud NAT</description>
+    <title>cloudposse / terraform-aws-s3-bucket</title>
+    <link>https://github.com/cloudposse/terraform-aws-s3-bucket</link>
+    <description>Terraform module that creates an S3 bucket with an optional IAM user for external CI/CD systems</description>
   </item>
 </channel>
 </rss>

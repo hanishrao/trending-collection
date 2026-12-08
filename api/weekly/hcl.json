@@ -2,7 +2,7 @@
   "title": "GitHub Hcl Languages Daily Trending",
   "description": "Daily Trending of Hcl Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 07 Dec 2026 10:53:54 GMT",
+  "pubDate": "Tue, 08 Dec 2026 12:44:54 GMT",
   "items": [
     {
       "title": "terraform-google-modules / terraform-google-kubernetes-engine",
@@ -11,8 +11,18 @@
       "language": "HCL",
       "languageColor": "#844FBA",
       "stars": 1288,
-      "forks": 1296,
+      "forks": 1295,
       "added_stars": "1 star this week"
+    },
+    {
+      "title": "semgrep / semgrep-rules",
+      "url": "https://github.com/semgrep/semgrep-rules",
+      "description": "Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 1321,
+      "forks": 643,
+      "added_stars": "8 stars this week"
     },
     {
       "title": "terraform-aws-modules / terraform-aws-vpc",
@@ -25,24 +35,14 @@
       "added_stars": "2 stars this week"
     },
     {
-      "title": "ministryofjustice / cloud-platform-environments",
-      "url": "https://github.com/ministryofjustice/cloud-platform-environments",
-      "description": "Environment configuration for the Cloud Platform",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 87,
-      "forks": 39,
-      "added_stars": "0 stars this week"
-    },
-    {
       "title": "terraform-aws-modules / terraform-aws-eks",
       "url": "https://github.com/terraform-aws-modules/terraform-aws-eks",
       "description": "Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 5017,
-      "forks": 4416,
-      "added_stars": "1 star this week"
+      "stars": 5020,
+      "forks": 4417,
+      "added_stars": "3 stars this week"
     },
     {
       "title": "cloudposse / terraform-yaml-config",
@@ -52,16 +52,6 @@
       "languageColor": "#844FBA",
       "stars": 83,
       "forks": 27,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "terraform-google-modules / terraform-google-log-export",
-      "url": "https://github.com/terraform-google-modules/terraform-google-log-export",
-      "description": "Creates log exports at the project, folder, or organization level",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 108,
-      "forks": 91,
       "added_stars": "0 stars this week"
     },
     {
@@ -82,6 +72,16 @@
       "languageColor": "#844FBA",
       "stars": 350,
       "forks": 238,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "bridgecrewio / checkov-action",
+      "url": "https://github.com/bridgecrewio/checkov-action",
+      "description": "This GitHub Action runs Checkov against infrastructure-as-code, open source packages, container images, and CI/CD configurations to identify misconfigurations, vulnerabilities, and license compliance issues.",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 321,
+      "forks": 116,
       "added_stars": "0 stars this week"
     }
   ]
