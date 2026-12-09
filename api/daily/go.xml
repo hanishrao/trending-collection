@@ -4,31 +4,11 @@
   <title>GitHub Go Languages Daily Trending</title>
   <description>Daily Trending of Go Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Tue, 08 Dec 2026 12:42:30 GMT</pubDate>
-  <item>
-    <title>helm / helm</title>
-    <link>https://github.com/helm/helm</link>
-    <description>The Kubernetes Package Manager</description>
-  </item>
-  <item>
-    <title>fluxcd / flux2</title>
-    <link>https://github.com/fluxcd/flux2</link>
-    <description>Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.</description>
-  </item>
+  <pubDate>Wed, 09 Dec 2026 14:05:11 GMT</pubDate>
   <item>
     <title>rancher / rancher</title>
     <link>https://github.com/rancher/rancher</link>
     <description>Complete container management platform</description>
-  </item>
-  <item>
-    <title>goharbor / harbor</title>
-    <link>https://github.com/goharbor/harbor</link>
-    <description>Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.</description>
-  </item>
-  <item>
-    <title>prometheus / prometheus</title>
-    <link>https://github.com/prometheus/prometheus</link>
-    <description>The Prometheus monitoring system and time series database.</description>
   </item>
   <item>
     <title>grafana / loki</title>
@@ -36,9 +16,44 @@
     <description>Like Prometheus, but for logs.</description>
   </item>
   <item>
-    <title>hashicorp / vault</title>
-    <link>https://github.com/hashicorp/vault</link>
-    <description>A tool for secrets management, encryption as a service, and privileged access management</description>
+    <title>alibaba / open-code-review</title>
+    <link>https://github.com/alibaba/open-code-review</link>
+    <description>Secure, fast, efficient, battle-tested at Alibaba&#x27;s scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
+  </item>
+  <item>
+    <title>prometheus / prometheus</title>
+    <link>https://github.com/prometheus/prometheus</link>
+    <description>The Prometheus monitoring system and time series database.</description>
+  </item>
+  <item>
+    <title>goharbor / harbor</title>
+    <link>https://github.com/goharbor/harbor</link>
+    <description>Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.</description>
+  </item>
+  <item>
+    <title>milvus-io / milvus</title>
+    <link>https://github.com/milvus-io/milvus</link>
+    <description>Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search</description>
+  </item>
+  <item>
+    <title>maximhq / bifrost</title>
+    <link>https://github.com/maximhq/bifrost</link>
+    <description>Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS.</description>
+  </item>
+  <item>
+    <title>fluxcd / flux2</title>
+    <link>https://github.com/fluxcd/flux2</link>
+    <description>Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.</description>
+  </item>
+  <item>
+    <title>livekit / livekit</title>
+    <link>https://github.com/livekit/livekit</link>
+    <description>End-to-end realtime stack for connecting humans and AI</description>
+  </item>
+  <item>
+    <title>helm / helm</title>
+    <link>https://github.com/helm/helm</link>
+    <description>The Kubernetes Package Manager</description>
   </item>
   <item>
     <title>avelino / awesome-go</title>
@@ -46,44 +61,24 @@
     <description>A curated list of awesome Go frameworks, libraries and software</description>
   </item>
   <item>
-    <title>alibaba / open-code-review</title>
-    <link>https://github.com/alibaba/open-code-review</link>
-    <description>Secure, fast, efficient, battle-tested at Alibaba&#x27;s scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
+    <title>netbirdio / netbird</title>
+    <link>https://github.com/netbirdio/netbird</link>
+    <description>NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®</description>
   </item>
   <item>
-    <title>go-gorm / gorm</title>
-    <link>https://github.com/go-gorm/gorm</link>
-    <description>The fantastic ORM library for Golang, aims to be developer friendly</description>
+    <title>egoist / mygo</title>
+    <link>https://github.com/egoist/mygo</link>
+    <description>Develop desktop apps with native UI or web frontend in Go</description>
   </item>
   <item>
-    <title>podman-container-tools / podman</title>
-    <link>https://github.com/podman-container-tools/podman</link>
-    <description>Podman: A tool for managing OCI containers and pods.</description>
+    <title>charmbracelet / crush</title>
+    <link>https://github.com/charmbracelet/crush</link>
+    <description>Glamourous agentic coding for all 💘</description>
   </item>
   <item>
-    <title>containerd / containerd</title>
-    <link>https://github.com/containerd/containerd</link>
-    <description>An open and reliable container runtime</description>
-  </item>
-  <item>
-    <title>istio / istio</title>
-    <link>https://github.com/istio/istio</link>
-    <description>Connect, secure, control, and observe services.</description>
-  </item>
-  <item>
-    <title>kubernetes-sigs / kueue</title>
-    <link>https://github.com/kubernetes-sigs/kueue</link>
-    <description>🚦 Kubernetes-native Job Queueing and Scheduling</description>
-  </item>
-  <item>
-    <title>k3s-io / k3s</title>
-    <link>https://github.com/k3s-io/k3s</link>
-    <description>Lightweight Kubernetes</description>
-  </item>
-  <item>
-    <title>mikefarah / yq</title>
-    <link>https://github.com/mikefarah/yq</link>
-    <description>yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL and properties processor</description>
+    <title>getarcaneapp / arcane</title>
+    <link>https://github.com/getarcaneapp/arcane</link>
+    <description>Modern Docker Management, Designed for Everyone</description>
   </item>
   <item>
     <title>CarterPerez-dev / Cybersecurity-Projects</title>
@@ -91,14 +86,9 @@
     <description>Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇</description>
   </item>
   <item>
-    <title>golang / go</title>
-    <link>https://github.com/golang/go</link>
-    <description>The Go programming language</description>
-  </item>
-  <item>
-    <title>moby / moby</title>
-    <link>https://github.com/moby/moby</link>
-    <description>The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems</description>
+    <title>ltaoo / wx_channels_download</title>
+    <link>https://github.com/ltaoo/wx_channels_download</link>
+    <description>微信视频号下载器</description>
   </item>
   <item>
     <title>GopeedLab / gopeed</title>
@@ -106,14 +96,14 @@
     <description>A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.</description>
   </item>
   <item>
-    <title>cockroachdb / cockroach</title>
-    <link>https://github.com/cockroachdb/cockroach</link>
-    <description>CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.</description>
+    <title>infiniflow / ragflow</title>
+    <link>https://github.com/infiniflow/ragflow</link>
+    <description>RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</description>
   </item>
   <item>
-    <title>grafana / grafana</title>
-    <link>https://github.com/grafana/grafana</link>
-    <description>The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.</description>
+    <title>Gentleman-Programming / gentle-ai</title>
+    <link>https://github.com/Gentleman-Programming/gentle-ai</link>
+    <description>Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.</description>
   </item>
 </channel>
 </rss>

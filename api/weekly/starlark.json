@@ -2,7 +2,7 @@
   "title": "GitHub Starlark Languages Daily Trending",
   "description": "Daily Trending of Starlark Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 08 Dec 2026 12:44:54 GMT",
+  "pubDate": "Wed, 09 Dec 2026 14:06:39 GMT",
   "items": [
     {
       "title": "tronbyt / apps",
@@ -35,6 +35,16 @@
       "added_stars": "1 star this week"
     },
     {
+      "title": "googleapis / googleapis",
+      "url": "https://github.com/googleapis/googleapis",
+      "description": "Public interface definitions of Google APIs.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 8859,
+      "forks": 2640,
+      "added_stars": "12 stars this week"
+    },
+    {
       "title": "tilt-dev / tilt-extensions",
       "url": "https://github.com/tilt-dev/tilt-extensions",
       "description": "Extensions for Tilt",
@@ -45,33 +55,23 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "googleapis / googleapis",
-      "url": "https://github.com/googleapis/googleapis",
-      "description": "Public interface definitions of Google APIs.",
+      "title": "bazelbuild / rules_cc",
+      "url": "https://github.com/bazelbuild/rules_cc",
+      "description": "C++ Rules for Bazel",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 8860,
-      "forks": 2640,
-      "added_stars": "14 stars this week"
+      "stars": 253,
+      "forks": 216,
+      "added_stars": "2 stars this week"
     },
     {
-      "title": "openconfig / gnoi",
-      "url": "https://github.com/openconfig/gnoi",
-      "description": "gRPC Network Operations Interface (gNOI) defines a set of gRPC-based microservices for executing operational commands on network devices.",
+      "title": "bazelbuild / apple_support",
+      "url": "https://github.com/bazelbuild/apple_support",
+      "description": "Apple support for Bazel rules",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 196,
-      "forks": 92,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "bazelbuild / rules_rust",
-      "url": "https://github.com/bazelbuild/rules_rust",
-      "description": "Rust rules for Bazel",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 858,
-      "forks": 700,
+      "stars": 110,
+      "forks": 80,
       "added_stars": "1 star this week"
     },
     {
@@ -85,6 +85,26 @@
       "added_stars": "0 stars this week"
     },
     {
+      "title": "bazelbuild / rules_rust",
+      "url": "https://github.com/bazelbuild/rules_rust",
+      "description": "Rust rules for Bazel",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 858,
+      "forks": 700,
+      "added_stars": "1 star this week"
+    },
+    {
+      "title": "bazelbuild / rules_swift",
+      "url": "https://github.com/bazelbuild/rules_swift",
+      "description": "Bazel rules to build Swift on Apple and Linux platforms",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 357,
+      "forks": 186,
+      "added_stars": "1 star this week"
+    },
+    {
       "title": "ethpandaops / ethereum-package",
       "url": "https://github.com/ethpandaops/ethereum-package",
       "description": "A Kurtosis package that deploys a private, portable, and modular Ethereum devnet",
@@ -95,24 +115,14 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "bazel-contrib / rules_python",
-      "url": "https://github.com/bazel-contrib/rules_python",
-      "description": "Bazel Python Rules",
+      "title": "openconfig / gnoi",
+      "url": "https://github.com/openconfig/gnoi",
+      "description": "gRPC Network Operations Interface (gNOI) defines a set of gRPC-based microservices for executing operational commands on network devices.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 694,
-      "forks": 744,
+      "stars": 196,
+      "forks": 92,
       "added_stars": "0 stars this week"
-    },
-    {
-      "title": "bazelbuild / rules_swift",
-      "url": "https://github.com/bazelbuild/rules_swift",
-      "description": "Bazel rules to build Swift on Apple and Linux platforms",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 357,
-      "forks": 185,
-      "added_stars": "1 star this week"
     },
     {
       "title": "grpc / grpc-proto",
@@ -123,6 +133,16 @@
       "stars": 296,
       "forks": 116,
       "added_stars": "0 stars this week"
+    },
+    {
+      "title": "bazel-contrib / rules_python",
+      "url": "https://github.com/bazel-contrib/rules_python",
+      "description": "Bazel Python Rules",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 695,
+      "forks": 746,
+      "added_stars": "1 star this week"
     }
   ]
 }

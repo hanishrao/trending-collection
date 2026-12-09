@@ -2,8 +2,18 @@
   "title": "GitHub Starlark Languages Daily Trending",
   "description": "Daily Trending of Starlark Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 08 Dec 2026 12:42:30 GMT",
+  "pubDate": "Wed, 09 Dec 2026 14:05:11 GMT",
   "items": [
+    {
+      "title": "googleapis / googleapis",
+      "url": "https://github.com/googleapis/googleapis",
+      "description": "Public interface definitions of Google APIs.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 8859,
+      "forks": 2640,
+      "added_stars": "2 stars today"
+    },
     {
       "title": "bazelbuild / bazel-central-registry",
       "url": "https://github.com/bazelbuild/bazel-central-registry",
@@ -15,34 +25,24 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "googleapis / googleapis",
-      "url": "https://github.com/googleapis/googleapis",
-      "description": "Public interface definitions of Google APIs.",
+      "title": "bazelbuild / rules_rust",
+      "url": "https://github.com/bazelbuild/rules_rust",
+      "description": "Rust rules for Bazel",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 8860,
-      "forks": 2640,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "cncf / xds",
-      "url": "https://github.com/cncf/xds",
-      "description": "xDS API Working Group",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 273,
-      "forks": 85,
+      "stars": 858,
+      "forks": 700,
       "added_stars": "0 stars today"
     },
     {
-      "title": "tronbyt / apps",
-      "url": "https://github.com/tronbyt/apps",
-      "description": "Hard Fork of Tidbyt Community Repo",
+      "title": "bazelbuild / rules_cc",
+      "url": "https://github.com/bazelbuild/rules_cc",
+      "description": "C++ Rules for Bazel",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 70,
-      "forks": 180,
-      "added_stars": "0 stars today"
+      "stars": 253,
+      "forks": 216,
+      "added_stars": "1 star today"
     },
     {
       "title": "tilt-dev / tilt-extensions",
@@ -52,6 +52,26 @@
       "languageColor": "#76d275",
       "stars": 244,
       "forks": 196,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "bazel-contrib / rules_python",
+      "url": "https://github.com/bazel-contrib/rules_python",
+      "description": "Bazel Python Rules",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 695,
+      "forks": 746,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "cncf / xds",
+      "url": "https://github.com/cncf/xds",
+      "description": "xDS API Working Group",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 273,
+      "forks": 85,
       "added_stars": "0 stars today"
     },
     {
@@ -65,23 +85,43 @@
       "added_stars": "0 stars today"
     },
     {
+      "title": "mindersec / minder-rules-and-profiles",
+      "url": "https://github.com/mindersec/minder-rules-and-profiles",
+      "description": "A repository containing example Minder rules and profiles",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 25,
+      "forks": 34,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "bazelbuild / rules_swift",
+      "url": "https://github.com/bazelbuild/rules_swift",
+      "description": "Bazel rules to build Swift on Apple and Linux platforms",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 357,
+      "forks": 186,
+      "added_stars": "0 stars today"
+    },
+    {
       "title": "GoogleContainerTools / distroless",
       "url": "https://github.com/GoogleContainerTools/distroless",
       "description": "🥑 Language focused docker images, minus the operating system.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 23347,
+      "stars": 23350,
       "forks": 1451,
       "added_stars": "1 star today"
     },
     {
-      "title": "openconfig / gnoi",
-      "url": "https://github.com/openconfig/gnoi",
-      "description": "gRPC Network Operations Interface (gNOI) defines a set of gRPC-based microservices for executing operational commands on network devices.",
+      "title": "tronbyt / apps",
+      "url": "https://github.com/tronbyt/apps",
+      "description": "Hard Fork of Tidbyt Community Repo",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 196,
-      "forks": 92,
+      "stars": 70,
+      "forks": 181,
       "added_stars": "0 stars today"
     }
   ]

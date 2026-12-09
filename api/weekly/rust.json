@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 08 Dec 2026 12:44:54 GMT",
+  "pubDate": "Wed, 09 Dec 2026 14:06:39 GMT",
   "items": [
     {
       "title": "magnitudedev / magnitude",
@@ -10,49 +10,19 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 12444,
-      "forks": 1049,
-      "added_stars": "2,079 stars this week"
+      "stars": 14156,
+      "forks": 1193,
+      "added_stars": "3,172 stars this week"
     },
     {
-      "title": "dmtrKovalenko / fframes",
-      "url": "https://github.com/dmtrKovalenko/fframes",
-      "description": "programmatic video rendering framework that is actually fast",
+      "title": "grapedjuice / ytm-rs",
+      "url": "https://github.com/grapedjuice/ytm-rs",
+      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 6403,
-      "forks": 203,
-      "added_stars": "3,381 stars this week"
-    },
-    {
-      "title": "trycua / cua",
-      "url": "https://github.com/trycua/cua",
-      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 35060,
-      "forks": 2629,
-      "added_stars": "1,532 stars this week"
-    },
-    {
-      "title": "rustdesk / rustdesk",
-      "url": "https://github.com/rustdesk/rustdesk",
-      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 133975,
-      "forks": 21915,
-      "added_stars": "1,673 stars this week"
-    },
-    {
-      "title": "LootJunkieAzza / NVForever",
-      "url": "https://github.com/LootJunkieAzza/NVForever",
-      "description": "NVForever Rebuilt New Vegas Game Engine in Rust",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 392,
-      "forks": 65,
-      "added_stars": "140 stars this week"
+      "stars": 3978,
+      "forks": 340,
+      "added_stars": "1,531 stars this week"
     },
     {
       "title": "GeorgeXie2333 / usque-app",
@@ -60,9 +30,19 @@
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 663,
-      "forks": 99,
-      "added_stars": "237 stars this week"
+      "stars": 758,
+      "forks": 123,
+      "added_stars": "254 stars this week"
+    },
+    {
+      "title": "trycua / cua",
+      "url": "https://github.com/trycua/cua",
+      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 35224,
+      "forks": 2644,
+      "added_stars": "1,522 stars this week"
     },
     {
       "title": "macro-inc / macro",
@@ -70,9 +50,39 @@
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 6881,
-      "forks": 676,
-      "added_stars": "229 stars this week"
+      "stars": 6915,
+      "forks": 680,
+      "added_stars": "222 stars this week"
+    },
+    {
+      "title": "rustdesk / rustdesk",
+      "url": "https://github.com/rustdesk/rustdesk",
+      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 134228,
+      "forks": 21997,
+      "added_stars": "1,672 stars this week"
+    },
+    {
+      "title": "LootJunkieAzza / NVForever",
+      "url": "https://github.com/LootJunkieAzza/NVForever",
+      "description": "NVForever Rebuilt New Vegas Game Engine in Rust",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 406,
+      "forks": 73,
+      "added_stars": "150 stars this week"
+    },
+    {
+      "title": "lbjlaq / Antigravity-Manager",
+      "url": "https://github.com/lbjlaq/Antigravity-Manager",
+      "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 35287,
+      "forks": 3681,
+      "added_stars": "569 stars this week"
     },
     {
       "title": "aimod-cc / Agent2API",
@@ -80,19 +90,19 @@
       "description": "Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one base URL, with unified OpenAI / Anthropic / Images APIs, multi-account routing, check-in, balance and request reports · 本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一个 base_url 调用 50+ 家模型额度，统一 OpenAI / Anthropic / 生图接口，多账号选路、签到、余额与请求报表一体管理",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 3453,
-      "forks": 949,
-      "added_stars": "451 stars this week"
+      "stars": 3518,
+      "forks": 966,
+      "added_stars": "496 stars this week"
     },
     {
-      "title": "trymirai / uzu",
-      "url": "https://github.com/trymirai/uzu",
-      "description": "A high-performance inference engine for AI models",
+      "title": "EpicGames / lore",
+      "url": "https://github.com/EpicGames/lore",
+      "description": "Lore is a next-generation, open source version control system",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 3579,
-      "forks": 258,
-      "added_stars": "183 stars this week"
+      "stars": 9344,
+      "forks": 525,
+      "added_stars": "79 stars this week"
     }
   ]
 }

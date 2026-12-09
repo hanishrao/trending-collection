@@ -2,27 +2,37 @@
   "title": "GitHub Jsonnet Languages Daily Trending",
   "description": "Daily Trending of Jsonnet Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 08 Dec 2026 12:44:54 GMT",
+  "pubDate": "Wed, 09 Dec 2026 14:06:39 GMT",
   "items": [
-    {
-      "title": "kubernetes-sigs / kubernetes-mixin",
-      "url": "https://github.com/kubernetes-sigs/kubernetes-mixin",
-      "description": "A set of Grafana dashboards and Prometheus alerts for Kubernetes.",
-      "language": "Jsonnet",
-      "languageColor": "#0064bd",
-      "stars": 2495,
-      "forks": 681,
-      "added_stars": "1 star this week"
-    },
     {
       "title": "argoproj / argocd-example-apps",
       "url": "https://github.com/argoproj/argocd-example-apps",
       "description": "Example Apps to Demonstrate Argo CD",
       "language": "Jsonnet",
       "languageColor": "#0064bd",
-      "stars": 2211,
-      "forks": 10658,
+      "stars": 2213,
+      "forks": 10662,
+      "added_stars": "3 stars this week"
+    },
+    {
+      "title": "kubernetes-sigs / kubernetes-mixin",
+      "url": "https://github.com/kubernetes-sigs/kubernetes-mixin",
+      "description": "A set of Grafana dashboards and Prometheus alerts for Kubernetes.",
+      "language": "Jsonnet",
+      "languageColor": "#0064bd",
+      "stars": 2496,
+      "forks": 680,
       "added_stars": "0 stars this week"
+    },
+    {
+      "title": "prometheus-operator / kube-prometheus",
+      "url": "https://github.com/prometheus-operator/kube-prometheus",
+      "description": "Use Prometheus to monitor Kubernetes and applications running on Kubernetes",
+      "language": "Jsonnet",
+      "languageColor": "#0064bd",
+      "stars": 7765,
+      "forks": 2044,
+      "added_stars": "3 stars this week"
     },
     {
       "title": "grafana / jsonnet-libs",
@@ -33,16 +43,6 @@
       "stars": 735,
       "forks": 191,
       "added_stars": "1 star this week"
-    },
-    {
-      "title": "prometheus-operator / kube-prometheus",
-      "url": "https://github.com/prometheus-operator/kube-prometheus",
-      "description": "Use Prometheus to monitor Kubernetes and applications running on Kubernetes",
-      "language": "Jsonnet",
-      "languageColor": "#0064bd",
-      "stars": 7764,
-      "forks": 2044,
-      "added_stars": "2 stars this week"
     }
   ]
 }

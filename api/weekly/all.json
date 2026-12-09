@@ -2,67 +2,27 @@
   "title": "GitHub Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 08 Dec 2026 12:44:54 GMT",
+  "pubDate": "Wed, 09 Dec 2026 14:06:39 GMT",
   "items": [
+    {
+      "title": "thesysdev / openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 21934,
+      "forks": 1719,
+      "added_stars": "5,688 stars this week"
+    },
     {
       "title": "VoltAgent / awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "all",
       "languageColor": null,
-      "stars": 137207,
-      "forks": 15005,
-      "added_stars": "6,680 stars this week"
-    },
-    {
-      "title": "anthropics / formal-math",
-      "url": "https://github.com/anthropics/formal-math",
-      "description": "",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 2276,
-      "forks": 285,
-      "added_stars": "1,039 stars this week"
-    },
-    {
-      "title": "p-e-w / heretic",
-      "url": "https://github.com/p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 46348,
-      "forks": 9198,
-      "added_stars": "2,245 stars this week"
-    },
-    {
-      "title": "jesdga95 / basalt",
-      "url": "https://github.com/jesdga95/basalt",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 4379,
-      "forks": 864,
-      "added_stars": "1,296 stars this week"
-    },
-    {
-      "title": "stablyai / orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 165404,
-      "forks": 10622,
-      "added_stars": "15,894 stars this week"
-    },
-    {
-      "title": "andrewyng / openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": "",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 22018,
-      "forks": 3272,
-      "added_stars": "2,146 stars this week"
+      "stars": 137942,
+      "forks": 15064,
+      "added_stars": "7,273 stars this week"
     },
     {
       "title": "magnitudedev / magnitude",
@@ -70,19 +30,49 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 12441,
-      "forks": 1049,
-      "added_stars": "2,079 stars this week"
+      "stars": 14155,
+      "forks": 1193,
+      "added_stars": "3,172 stars this week"
     },
     {
-      "title": "bitcoin / bitcoin",
-      "url": "https://github.com/bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
+      "title": "jesdga95 / basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 92187,
-      "forks": 39894,
-      "added_stars": "1,243 stars this week"
+      "stars": 4932,
+      "forks": 963,
+      "added_stars": "1,879 stars this week"
+    },
+    {
+      "title": "andrewyng / openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 22436,
+      "forks": 3308,
+      "added_stars": "2,300 stars this week"
+    },
+    {
+      "title": "Niko1221 / Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 58494,
+      "forks": 6766,
+      "added_stars": "8,036 stars this week"
+    },
+    {
+      "title": "stablyai / orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 168603,
+      "forks": 10824,
+      "added_stars": "17,137 stars this week"
     },
     {
       "title": "jundot / omlx",
@@ -90,59 +80,19 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 25107,
-      "forks": 2595,
-      "added_stars": "867 stars this week"
+      "stars": 25237,
+      "forks": 2606,
+      "added_stars": "1,007 stars this week"
     },
     {
-      "title": "mvanhorn / last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 82195,
-      "forks": 7499,
-      "added_stars": "3,959 stars this week"
-    },
-    {
-      "title": "kunkundi / crossdesk",
-      "url": "https://github.com/kunkundi/crossdesk",
-      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "title": "bitcoin / bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 12641,
-      "forks": 1396,
-      "added_stars": "2,738 stars this week"
-    },
-    {
-      "title": "zhouxiaoka / autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 23226,
-      "forks": 3044,
-      "added_stars": "3,834 stars this week"
-    },
-    {
-      "title": "cursor / plugins",
-      "url": "https://github.com/cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 22475,
-      "forks": 2694,
-      "added_stars": "1,750 stars this week"
-    },
-    {
-      "title": "cathrynlavery / diagram-design",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "language": "HTML",
-      "languageColor": "#e34c26",
-      "stars": 80646,
-      "forks": 5557,
-      "added_stars": "4,403 stars this week"
+      "stars": 92250,
+      "forks": 39864,
+      "added_stars": "1,486 stars this week"
     },
     {
       "title": "Infisical / infisical",
@@ -150,9 +100,89 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 33293,
-      "forks": 2951,
-      "added_stars": "1,977 stars this week"
+      "stars": 33466,
+      "forks": 2917,
+      "added_stars": "2,408 stars this week"
+    },
+    {
+      "title": "anthropics / formal-math",
+      "url": "https://github.com/anthropics/formal-math",
+      "description": "",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 2354,
+      "forks": 291,
+      "added_stars": "804 stars this week"
+    },
+    {
+      "title": "cursor / plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 22689,
+      "forks": 2658,
+      "added_stars": "1,782 stars this week"
+    },
+    {
+      "title": "ArnasDon / wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 3983,
+      "forks": 7696,
+      "added_stars": "1,051 stars this week"
+    },
+    {
+      "title": "tt-a1i / archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 106641,
+      "forks": 7390,
+      "added_stars": "4,283 stars this week"
+    },
+    {
+      "title": "mvanhorn / last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 82652,
+      "forks": 7506,
+      "added_stars": "3,692 stars this week"
+    },
+    {
+      "title": "figma / mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 2511,
+      "forks": 296,
+      "added_stars": "256 stars this week"
+    },
+    {
+      "title": "Asymptote-Labs / agent-beacon",
+      "url": "https://github.com/Asymptote-Labs/agent-beacon",
+      "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 4300,
+      "forks": 390,
+      "added_stars": "604 stars this week"
+    },
+    {
+      "title": "kunkundi / crossdesk",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 13006,
+      "forks": 1428,
+      "added_stars": "2,514 stars this week"
     }
   ]
 }

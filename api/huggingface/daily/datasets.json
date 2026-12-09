@@ -1,7 +1,7 @@
 {
   "title": "Hugging Face Trending Datasets",
   "source": "https://huggingface.co/datasets?sort=trending",
-  "updated_at": "2026-12-08T12:41:04.273155+00:00",
+  "updated_at": "2026-12-09T14:02:43.710251+00:00",
   "ranking": "huggingface_trending_score",
   "download_window_days": 30,
   "items": [
@@ -9,10 +9,10 @@
       "rank": 1,
       "id": "Vyber07/cyber-security",
       "url": "https://huggingface.co/datasets/Vyber07/cyber-security",
-      "downloads_30d": 146407,
-      "downloads_all_time": 166039,
-      "likes": 2756,
-      "trending_score": 133.5,
+      "downloads_30d": 147292,
+      "downloads_all_time": 169283,
+      "likes": 2906,
+      "trending_score": 131,
       "created_at": "2026-05-30T16:41:46.000Z",
       "last_modified": "2026-08-31T17:57:10.000Z",
       "licenses": [
@@ -56,10 +56,10 @@
       "rank": 2,
       "id": "google/physical-engineerings-last-exam",
       "url": "https://huggingface.co/datasets/google/physical-engineerings-last-exam",
-      "downloads_30d": 816790,
-      "downloads_all_time": 819360,
-      "likes": 483,
-      "trending_score": 57,
+      "downloads_30d": 897266,
+      "downloads_all_time": 900334,
+      "likes": 574,
+      "trending_score": 60,
       "created_at": "2026-10-18T08:54:22.000Z",
       "last_modified": "2026-11-25T01:51:01.000Z",
       "licenses": [
@@ -102,12 +102,12 @@
       "rank": 3,
       "id": "harness-hub/UltraTerminal",
       "url": "https://huggingface.co/datasets/harness-hub/UltraTerminal",
-      "downloads_30d": 14829,
-      "downloads_all_time": 14829,
-      "likes": 266,
-      "trending_score": 47,
+      "downloads_30d": 19741,
+      "downloads_all_time": 19741,
+      "likes": 354,
+      "trending_score": 45.5,
       "created_at": "2026-11-27T05:34:24.000Z",
-      "last_modified": "2026-12-04T21:24:55.000Z",
+      "last_modified": "2026-12-08T15:27:58.000Z",
       "licenses": [
         "other"
       ],
@@ -142,10 +142,10 @@
       "rank": 4,
       "id": "nvidia/simready-assets",
       "url": "https://huggingface.co/datasets/nvidia/simready-assets",
-      "downloads_30d": 2085419,
-      "downloads_all_time": 3521019,
-      "likes": 2038,
-      "trending_score": 46.5,
+      "downloads_30d": 2383680,
+      "downloads_all_time": 3854160,
+      "likes": 2128,
+      "trending_score": 45,
       "created_at": "2026-06-29T15:38:26.000Z",
       "last_modified": "2026-12-04T23:29:35.000Z",
       "licenses": [
@@ -162,12 +162,12 @@
       "rank": 5,
       "id": "commoncrawl/atlantic-cc-v1.0",
       "url": "https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0",
-      "downloads_30d": 16662,
-      "downloads_all_time": 16663,
-      "likes": 173,
-      "trending_score": 36,
+      "downloads_30d": 34038,
+      "downloads_all_time": 34039,
+      "likes": 260,
+      "trending_score": 38.5,
       "created_at": "2026-11-04T10:01:17.000Z",
-      "last_modified": "2026-12-08T08:36:49.000Z",
+      "last_modified": "2026-12-09T04:47:50.000Z",
       "licenses": [
         "other"
       ],
@@ -194,12 +194,41 @@
     },
     {
       "rank": 6,
+      "id": "r3nzsec/air-ds-2026-001-artex-mizan-chain",
+      "url": "https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain",
+      "downloads_30d": 1566,
+      "downloads_all_time": 1566,
+      "likes": 171,
+      "trending_score": 30.5,
+      "created_at": "2026-12-07T12:44:44.000Z",
+      "last_modified": "2026-12-08T07:32:50.000Z",
+      "licenses": [
+        "cc-by-nc-4.0"
+      ],
+      "tags": [
+        "language:en",
+        "license:cc-by-nc-4.0",
+        "region:us",
+        "cybersecurity",
+        "dfir",
+        "digital-forensics",
+        "incident-response",
+        "threat-hunting",
+        "security-logs",
+        "memory-forensics",
+        "pcap",
+        "ai-agents"
+      ],
+      "task_categories": []
+    },
+    {
+      "rank": 7,
       "id": "LumineResearch/Lumine2-data",
       "url": "https://huggingface.co/datasets/LumineResearch/Lumine2-data",
-      "downloads_30d": 29226,
-      "downloads_all_time": 29226,
-      "likes": 244,
-      "trending_score": 34.5,
+      "downloads_30d": 38750,
+      "downloads_all_time": 38750,
+      "likes": 333,
+      "trending_score": 27.5,
       "created_at": "2026-11-30T20:36:00.000Z",
       "last_modified": "2026-12-02T05:58:21.000Z",
       "licenses": [
@@ -225,13 +254,13 @@
       "task_categories": []
     },
     {
-      "rank": 7,
+      "rank": 8,
       "id": "liumindmind/Fable-Kawaii-3D-ThreeJS",
       "url": "https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS",
-      "downloads_30d": 35074,
-      "downloads_all_time": 35074,
-      "likes": 237,
-      "trending_score": 31,
+      "downloads_30d": 36827,
+      "downloads_all_time": 36827,
+      "likes": 323,
+      "trending_score": 25.5,
       "created_at": "2026-11-29T01:52:26.000Z",
       "last_modified": "2026-11-30T13:38:25.000Z",
       "licenses": [
@@ -270,13 +299,96 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
+      "id": "RPGForgeAI/librivox-character-voices",
+      "url": "https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices",
+      "downloads_30d": 3725,
+      "downloads_all_time": 3725,
+      "likes": 237,
+      "trending_score": 25.5,
+      "created_at": "2026-12-03T06:24:22.000Z",
+      "last_modified": "2026-12-03T19:19:47.000Z",
+      "licenses": [
+        "cc0-1.0",
+        "cc-by-4.0"
+      ],
+      "tags": [
+        "task_categories:text-to-speech",
+        "language:en",
+        "license:cc0-1.0",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:audiofolder",
+        "modality:audio",
+        "modality:text",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us",
+        "voice-cloning",
+        "tts",
+        "librivox",
+        "libritts",
+        "vctk",
+        "characters",
+        "roleplay",
+        "audio"
+      ],
+      "task_categories": [
+        "text-to-speech"
+      ]
+    },
+    {
+      "rank": 10,
+      "id": "nvidia/USDCraft-Daily-10K",
+      "url": "https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K",
+      "downloads_30d": 147404,
+      "downloads_all_time": 147404,
+      "likes": 248,
+      "trending_score": 21,
+      "created_at": "2026-11-27T03:54:57.000Z",
+      "last_modified": "2026-12-08T14:07:08.000Z",
+      "licenses": [
+        "apache-2.0"
+      ],
+      "tags": [
+        "task_categories:robotics",
+        "license:apache-2.0",
+        "size_categories:1K<n<10K",
+        "format:csv",
+        "modality:3d",
+        "modality:image",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:2612.03411",
+        "region:us",
+        "usd",
+        "openusd",
+        "isaac-sim",
+        "physx",
+        "simulation",
+        "deformable-objects",
+        "cloth",
+        "soft-body",
+        "3d",
+        "synthetic",
+        "simready"
+      ],
+      "task_categories": [
+        "robotics"
+      ]
+    },
+    {
+      "rank": 11,
       "id": "ArnieRamesh/CounterStrike-Dataset",
       "url": "https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset",
-      "downloads_30d": 32176,
-      "downloads_all_time": 32184,
-      "likes": 233,
-      "trending_score": 25,
+      "downloads_30d": 38279,
+      "downloads_all_time": 38303,
+      "likes": 312,
+      "trending_score": 17.5,
       "created_at": "2026-11-07T10:49:32.000Z",
       "last_modified": "2026-12-03T09:04:53.000Z",
       "licenses": [
@@ -317,114 +429,47 @@
       ]
     },
     {
-      "rank": 9,
-      "id": "RPGForgeAI/librivox-character-voices",
-      "url": "https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices",
-      "downloads_30d": 2501,
-      "downloads_all_time": 2501,
-      "likes": 164,
-      "trending_score": 22.5,
-      "created_at": "2026-12-03T06:24:22.000Z",
-      "last_modified": "2026-12-03T19:19:47.000Z",
+      "rank": 12,
+      "id": "ACERobotics/Kairos-Data",
+      "url": "https://huggingface.co/datasets/ACERobotics/Kairos-Data",
+      "downloads_30d": 82,
+      "downloads_all_time": 82,
+      "likes": 71,
+      "trending_score": 17.5,
+      "created_at": "2026-12-02T08:24:39.000Z",
+      "last_modified": "2026-12-09T07:28:55.000Z",
       "licenses": [
-        "cc0-1.0",
-        "cc-by-4.0"
-      ],
-      "tags": [
-        "task_categories:text-to-speech",
-        "language:en",
-        "license:cc0-1.0",
-        "license:cc-by-4.0",
-        "size_categories:1K<n<10K",
-        "format:audiofolder",
-        "modality:audio",
-        "modality:text",
-        "library:datasets",
-        "library:mlcroissant",
-        "region:us",
-        "voice-cloning",
-        "tts",
-        "librivox",
-        "libritts",
-        "vctk",
-        "characters",
-        "roleplay",
-        "audio"
-      ],
-      "task_categories": [
-        "text-to-speech"
-      ]
-    },
-    {
-      "rank": 10,
-      "id": "nvidia/USDCraft-Daily-10K",
-      "url": "https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K",
-      "downloads_30d": 97832,
-      "downloads_all_time": 97832,
-      "likes": 160,
-      "trending_score": 19.5,
-      "created_at": "2026-11-27T03:54:57.000Z",
-      "last_modified": "2026-12-06T14:15:26.000Z",
-      "licenses": [
-        "apache-2.0"
+        "other"
       ],
       "tags": [
         "task_categories:robotics",
-        "license:apache-2.0",
-        "size_categories:1K<n<10K",
-        "modality:3d",
-        "modality:image",
-        "arxiv:2612.03411",
+        "language:en",
+        "license:other",
+        "size_categories:1M<n<10M",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:2612.00978",
         "region:us",
-        "usd",
-        "openusd",
-        "isaac-sim",
-        "physx",
-        "simulation",
-        "deformable-objects",
-        "cloth",
-        "soft-body",
-        "3d",
-        "synthetic",
-        "simready"
+        "robotics",
+        "egocentric-video",
+        "embodied-ai"
       ],
       "task_categories": [
         "robotics"
       ]
     },
     {
-      "rank": 11,
-      "id": "poseljacob/tweet-human-vs-ai-v5",
-      "url": "https://huggingface.co/datasets/poseljacob/tweet-human-vs-ai-v5",
-      "downloads_30d": 3448,
-      "downloads_all_time": 3448,
-      "likes": 206,
-      "trending_score": 13.5,
-      "created_at": "2026-11-30T18:02:07.000Z",
-      "last_modified": "2026-11-30T18:03:58.000Z",
-      "licenses": [
-        "mit"
-      ],
-      "tags": [
-        "task_categories:text-classification",
-        "task_categories:text-generation",
-        "language:en",
-        "license:mit",
-        "region:us"
-      ],
-      "task_categories": [
-        "text-classification",
-        "text-generation"
-      ]
-    },
-    {
-      "rank": 12,
+      "rank": 13,
       "id": "LiquidAI/audio-fc",
       "url": "https://huggingface.co/datasets/LiquidAI/audio-fc",
-      "downloads_30d": 1246,
-      "downloads_all_time": 1246,
-      "likes": 162,
-      "trending_score": 13,
+      "downloads_30d": 1794,
+      "downloads_all_time": 1794,
+      "likes": 235,
+      "trending_score": 14.5,
       "created_at": "2026-12-02T02:45:09.000Z",
       "last_modified": "2026-12-02T03:37:45.000Z",
       "licenses": [
@@ -451,90 +496,13 @@
       "task_categories": []
     },
     {
-      "rank": 13,
-      "id": "actava/verticalexploit",
-      "url": "https://huggingface.co/datasets/actava/verticalexploit",
-      "downloads_30d": 25,
-      "downloads_all_time": 25,
-      "likes": 12,
-      "trending_score": 12,
-      "created_at": "2026-11-24T07:22:01.000Z",
-      "last_modified": "2026-12-08T06:08:51.000Z",
-      "licenses": [
-        "other"
-      ],
-      "tags": [
-        "task_categories:other",
-        "language:en",
-        "license:other",
-        "size_categories:n<1K",
-        "format:json",
-        "modality:image",
-        "modality:tabular",
-        "modality:text",
-        "library:datasets",
-        "library:pandas",
-        "library:polars",
-        "library:mlcroissant",
-        "library:harbor",
-        "arxiv:2612.08340",
-        "region:us",
-        "security",
-        "ai-safety",
-        "agents",
-        "benchmark",
-        "exploitation",
-        "enterprise-software",
-        "harbor",
-        "tla-plus"
-      ],
-      "task_categories": [
-        "other"
-      ]
-    },
-    {
       "rank": 14,
-      "id": "Angais/pixel-art-atlas-1.4m",
-      "url": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m",
-      "downloads_30d": 89962,
-      "downloads_all_time": 91520,
-      "likes": 871,
-      "trending_score": 11.5,
-      "created_at": "2026-11-06T12:37:24.000Z",
-      "last_modified": "2026-11-06T13:05:13.000Z",
-      "licenses": [
-        "cc0-1.0"
-      ],
-      "tags": [
-        "task_categories:text-to-image",
-        "language:en",
-        "license:cc0-1.0",
-        "size_categories:1M<n<10M",
-        "format:parquet",
-        "modality:image",
-        "modality:text",
-        "library:datasets",
-        "library:dask",
-        "library:polars",
-        "library:mlcroissant",
-        "region:us",
-        "pixel-art",
-        "sprites",
-        "synthetic",
-        "ai-generated"
-      ],
-      "task_categories": [
-        "text-to-image"
-      ]
-    },
-    {
-      "rank": 15,
       "id": "PrevisWorld/PrevisWorld",
       "url": "https://huggingface.co/datasets/PrevisWorld/PrevisWorld",
-      "downloads_30d": 1160,
-      "downloads_all_time": 1160,
-      "likes": 143,
-      "trending_score": 11,
+      "downloads_30d": 1919,
+      "downloads_all_time": 1919,
+      "likes": 229,
+      "trending_score": 12,
       "created_at": "2026-12-01T12:50:42.000Z",
       "last_modified": "2026-12-02T13:02:46.000Z",
       "licenses": [
@@ -548,52 +516,13 @@
       "task_categories": []
     },
     {
-      "rank": 16,
-      "id": "TheAgenticDataCompany/open-yap-1k",
-      "url": "https://huggingface.co/datasets/TheAgenticDataCompany/open-yap-1k",
-      "downloads_30d": 8141,
-      "downloads_all_time": 21262,
-      "likes": 373,
-      "trending_score": 9,
-      "created_at": "2026-09-02T09:13:14.000Z",
-      "last_modified": "2026-12-05T06:58:12.000Z",
-      "licenses": [
-        "cc-by-4.0"
-      ],
-      "tags": [
-        "task_categories:audio-to-audio",
-        "task_categories:automatic-speech-recognition",
-        "task_categories:text-to-speech",
-        "annotations_creators:machine-generated",
-        "language_creators:crowdsourced",
-        "language:en",
-        "license:cc-by-4.0",
-        "size_categories:n<1K",
-        "format:audiofolder",
-        "modality:audio",
-        "modality:text",
-        "library:datasets",
-        "library:mlcroissant",
-        "region:us",
-        "speech",
-        "audio",
-        "full-duplex",
-        "conversational"
-      ],
-      "task_categories": [
-        "audio-to-audio",
-        "automatic-speech-recognition",
-        "text-to-speech"
-      ]
-    },
-    {
-      "rank": 17,
+      "rank": 15,
       "id": "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
       "url": "https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
-      "downloads_30d": 4453,
-      "downloads_all_time": 17028,
-      "likes": 634,
-      "trending_score": 9,
+      "downloads_30d": 4394,
+      "downloads_all_time": 17304,
+      "likes": 741,
+      "trending_score": 10,
       "created_at": "2026-09-02T12:52:47.000Z",
       "last_modified": "2026-10-10T12:16:08.000Z",
       "licenses": [
@@ -644,118 +573,159 @@
       ]
     },
     {
-      "rank": 18,
-      "id": "HuggingFaceFW/fineweb",
-      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb",
-      "downloads_30d": 445025,
-      "downloads_all_time": 11033112,
-      "likes": 3475,
-      "trending_score": 8.5,
-      "created_at": "2024-04-18T14:33:13.000Z",
-      "last_modified": "2025-07-11T20:16:53.000Z",
+      "rank": 16,
+      "id": "Angais/pixel-art-atlas-1.4m",
+      "url": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m",
+      "downloads_30d": 67926,
+      "downloads_all_time": 92801,
+      "likes": 935,
+      "trending_score": 9.5,
+      "created_at": "2026-11-06T12:37:24.000Z",
+      "last_modified": "2026-11-06T13:05:13.000Z",
       "licenses": [
-        "odc-by"
+        "cc0-1.0"
       ],
       "tags": [
-        "task_categories:text-generation",
+        "task_categories:text-to-image",
         "language:en",
-        "license:odc-by",
-        "size_categories:10B<n<100B",
+        "license:cc0-1.0",
+        "size_categories:1M<n<10M",
         "format:parquet",
-        "modality:tabular",
+        "modality:image",
         "modality:text",
         "library:datasets",
         "library:dask",
         "library:polars",
         "library:mlcroissant",
-        "arxiv:2306.01116",
-        "arxiv:2109.07445",
-        "arxiv:2406.17557",
-        "doi:10.57967/hf/2493",
-        "region:us"
-      ],
-      "task_categories": [
-        "text-generation"
-      ]
-    },
-    {
-      "rank": 19,
-      "id": "SeerRay-Lab/TAE-Bench",
-      "url": "https://huggingface.co/datasets/SeerRay-Lab/TAE-Bench",
-      "downloads_30d": 1224,
-      "downloads_all_time": 1224,
-      "likes": 162,
-      "trending_score": 8.5,
-      "created_at": "2026-11-26T17:30:27.000Z",
-      "last_modified": "2026-12-08T10:18:41.000Z",
-      "licenses": [
-        "other"
-      ],
-      "tags": [
-        "task_categories:image-text-to-text",
-        "task_categories:text-generation",
-        "task_categories:visual-question-answering",
-        "task_categories:document-question-answering",
-        "task_categories:table-question-answering",
-        "language:en",
-        "license:other",
-        "size_categories:n<1K",
-        "arxiv:2611.38972",
         "region:us",
-        "agents",
-        "tool-use",
-        "benchmark",
-        "long-horizon",
-        "multimodal",
-        "agent"
+        "pixel-art",
+        "sprites",
+        "synthetic",
+        "ai-generated"
       ],
       "task_categories": [
-        "image-text-to-text",
-        "text-generation",
-        "visual-question-answering",
-        "document-question-answering",
-        "table-question-answering"
+        "text-to-image"
       ]
     },
     {
-      "rank": 20,
-      "id": "ccore/ThreeJS-3D-Scenes-v2",
-      "url": "https://huggingface.co/datasets/ccore/ThreeJS-3D-Scenes-v2",
-      "downloads_30d": 8713,
-      "downloads_all_time": 8713,
-      "likes": 255,
-      "trending_score": 7.5,
-      "created_at": "2026-11-17T22:46:50.000Z",
-      "last_modified": "2026-11-17T22:47:16.000Z",
+      "rank": 17,
+      "id": "poseljacob/tweet-human-vs-ai-v5",
+      "url": "https://huggingface.co/datasets/poseljacob/tweet-human-vs-ai-v5",
+      "downloads_30d": 3657,
+      "downloads_all_time": 3657,
+      "likes": 312,
+      "trending_score": 8.5,
+      "created_at": "2026-11-30T18:02:07.000Z",
+      "last_modified": "2026-11-30T18:03:58.000Z",
       "licenses": [
         "mit"
       ],
       "tags": [
+        "task_categories:text-classification",
         "task_categories:text-generation",
         "language:en",
         "license:mit",
-        "size_categories:1K<n<10K",
-        "format:parquet",
+        "region:us"
+      ],
+      "task_categories": [
+        "text-classification",
+        "text-generation"
+      ]
+    },
+    {
+      "rank": 18,
+      "id": "actava/verticalexploit",
+      "url": "https://huggingface.co/datasets/actava/verticalexploit",
+      "downloads_30d": 1627,
+      "downloads_all_time": 1627,
+      "likes": 105,
+      "trending_score": 8,
+      "created_at": "2026-11-24T07:22:01.000Z",
+      "last_modified": "2026-12-08T06:08:51.000Z",
+      "licenses": [
+        "other"
+      ],
+      "tags": [
+        "task_categories:other",
+        "language:en",
+        "license:other",
+        "size_categories:n<1K",
+        "format:json",
         "modality:image",
+        "modality:tabular",
         "modality:text",
-        "modality:3d",
         "library:datasets",
         "library:pandas",
         "library:polars",
         "library:mlcroissant",
+        "library:harbor",
+        "arxiv:2612.08340",
         "region:us",
-        "3d",
-        "threejs",
-        "code",
-        "reasoning",
-        "conversational",
-        "html",
-        "javascript",
-        "voxel",
-        "multidomain"
+        "security",
+        "ai-safety",
+        "agents",
+        "benchmark",
+        "exploitation",
+        "enterprise-software",
+        "harbor",
+        "tla-plus"
       ],
       "task_categories": [
-        "text-generation"
+        "other"
+      ]
+    },
+    {
+      "rank": 19,
+      "id": "markov-ai/cad-1000-hours",
+      "url": "https://huggingface.co/datasets/markov-ai/cad-1000-hours",
+      "downloads_30d": 79781,
+      "downloads_all_time": 476544,
+      "likes": 681,
+      "trending_score": 7.5,
+      "created_at": "2026-08-21T10:31:39.000Z",
+      "last_modified": "2026-11-08T20:06:37.000Z",
+      "licenses": [
+        "cc-by-nc-4.0"
+      ],
+      "tags": [
+        "license:cc-by-nc-4.0",
+        "modality:document",
+        "modality:video",
+        "region:us"
+      ],
+      "task_categories": []
+    },
+    {
+      "rank": 20,
+      "id": "avbiswas/gta-6-driving-84K",
+      "url": "https://huggingface.co/datasets/avbiswas/gta-6-driving-84K",
+      "downloads_30d": 1428,
+      "downloads_all_time": 1428,
+      "likes": 220,
+      "trending_score": 7.5,
+      "created_at": "2026-12-02T10:10:04.000Z",
+      "last_modified": "2026-12-02T13:13:57.000Z",
+      "licenses": [
+        "other"
+      ],
+      "tags": [
+        "task_categories:video-classification",
+        "task_categories:robotics",
+        "license:other",
+        "size_categories:n<1K",
+        "modality:video",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us",
+        "world-model",
+        "driving",
+        "gameplay",
+        "controller-inputs",
+        "gta6"
+      ],
+      "task_categories": [
+        "video-classification",
+        "robotics"
       ]
     }
   ]
