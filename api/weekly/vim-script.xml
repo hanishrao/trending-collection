@@ -4,7 +4,7 @@
   <title>GitHub Vim-script Languages Daily Trending</title>
   <description>Daily Trending of Vim-script Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Wed, 09 Dec 2026 14:06:39 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 16:18:31 GMT</pubDate>
   <item>
     <title>neovim / neovim</title>
     <link>https://github.com/neovim/neovim</link>
@@ -21,9 +21,14 @@
     <description>🌺 Minimalist Vim Plugin Manager</description>
   </item>
   <item>
-    <title>preservim / nerdcommenter</title>
-    <link>https://github.com/preservim/nerdcommenter</link>
-    <description>Vim plugin for intensely nerdy commenting powers</description>
+    <title>vim-airline / vim-airline-themes</title>
+    <link>https://github.com/vim-airline/vim-airline-themes</link>
+    <description>A collection of themes for vim-airline</description>
+  </item>
+  <item>
+    <title>andymass / vim-matchup</title>
+    <link>https://github.com/andymass/vim-matchup</link>
+    <description>vim match-up: even better % 👊 navigate and highlight matching words 👊 modern matchit and matchparen. Supports both vim and neovim + tree-sitter.</description>
   </item>
   <item>
     <title>vim / vim</title>
@@ -31,9 +36,9 @@
     <description>The official Vim repository</description>
   </item>
   <item>
-    <title>vim-airline / vim-airline-themes</title>
-    <link>https://github.com/vim-airline/vim-airline-themes</link>
-    <description>A collection of themes for vim-airline</description>
+    <title>VundleVim / Vundle.vim</title>
+    <link>https://github.com/VundleVim/Vundle.vim</link>
+    <description>Vundle, the plug-in manager for Vim</description>
   </item>
   <item>
     <title>github / copilot.vim</title>
@@ -41,14 +46,9 @@
     <description>Neovim plugin for GitHub Copilot</description>
   </item>
   <item>
-    <title>vim-syntastic / syntastic</title>
-    <link>https://github.com/vim-syntastic/syntastic</link>
-    <description>Syntax checking hacks for vim</description>
-  </item>
-  <item>
-    <title>VundleVim / Vundle.vim</title>
-    <link>https://github.com/VundleVim/Vundle.vim</link>
-    <description>Vundle, the plug-in manager for Vim</description>
+    <title>preservim / nerdcommenter</title>
+    <link>https://github.com/preservim/nerdcommenter</link>
+    <description>Vim plugin for intensely nerdy commenting powers</description>
   </item>
   <item>
     <title>vim-test / vim-test</title>
@@ -56,9 +56,9 @@
     <description>Run your tests at the speed of thought</description>
   </item>
   <item>
-    <title>tpope / vim-commentary</title>
-    <link>https://github.com/tpope/vim-commentary</link>
-    <description>commentary.vim: comment stuff out</description>
+    <title>rust-lang / rust.vim</title>
+    <link>https://github.com/rust-lang/rust.vim</link>
+    <description>Vim configuration for Rust.</description>
   </item>
   <item>
     <title>tpope / vim-sleuth</title>
@@ -66,14 +66,9 @@
     <description>sleuth.vim: Heuristically set buffer options</description>
   </item>
   <item>
-    <title>rust-lang / rust.vim</title>
-    <link>https://github.com/rust-lang/rust.vim</link>
-    <description>Vim configuration for Rust.</description>
-  </item>
-  <item>
-    <title>andymass / vim-matchup</title>
-    <link>https://github.com/andymass/vim-matchup</link>
-    <description>vim match-up: even better % 👊 navigate and highlight matching words 👊 modern matchit and matchparen. Supports both vim and neovim + tree-sitter.</description>
+    <title>tpope / vim-commentary</title>
+    <link>https://github.com/tpope/vim-commentary</link>
+    <description>commentary.vim: comment stuff out</description>
   </item>
 </channel>
 </rss>

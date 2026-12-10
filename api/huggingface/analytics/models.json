@@ -1,15 +1,20 @@
 {
-  "updated_at": "2026-12-09T14:02:43.621052+00:00",
-  "snapshot_date": "2026-12-09",
+  "updated_at": "2026-12-10T16:13:43.451118+00:00",
+  "snapshot_date": "2026-12-10",
   "tracking_started": "2026-11-03",
-  "comparison_date": "2026-12-08",
+  "comparison_date": "2026-12-09",
   "comparison_interval_days": 1,
-  "window_start": "2026-12-03",
-  "observed_days_7d": 6,
+  "window_start": "2026-12-04",
+  "observed_days_7d": 7,
   "window_days": 7,
   "sample_limit": 20,
   "scope": "Observed Hugging Face top-20 rankings; positive rank_change means rising.",
   "daily_leaders": [
+    {
+      "date": "2026-12-10",
+      "id": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
     {
       "date": "2026-12-09",
       "id": "Qwen/Qwen4-35B-A3B",
@@ -48,9 +53,9 @@
       "rank": 1,
       "status": "continuing",
       "first_seen": "2026-12-04",
-      "appearances_7d": 6,
+      "appearances_7d": 7,
       "rank_change": 0,
-      "likes_change": 608
+      "likes_change": 498
     },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
@@ -58,49 +63,49 @@
       "rank": 2,
       "status": "continuing",
       "first_seen": "2026-12-05",
-      "appearances_7d": 5,
-      "rank_change": 0,
-      "likes_change": 295
-    },
-    {
-      "id": "Amazon-FMR/Ergo",
-      "url": "https://huggingface.co/Amazon-FMR/Ergo",
-      "rank": 3,
-      "status": "continuing",
-      "first_seen": "2026-12-02",
       "appearances_7d": 6,
       "rank_change": 0,
-      "likes_change": 144
+      "likes_change": 276
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "rank": 4,
+      "rank": 3,
       "status": "continuing",
       "first_seen": "2026-12-05",
-      "appearances_7d": 5,
+      "appearances_7d": 6,
       "rank_change": 1,
-      "likes_change": 402
+      "likes_change": 393
     },
     {
       "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "rank": 5,
+      "rank": 4,
       "status": "continuing",
       "first_seen": "2026-12-07",
-      "appearances_7d": 3,
+      "appearances_7d": 4,
       "rank_change": 1,
-      "likes_change": 256
+      "likes_change": 204
     },
     {
       "id": "baidu/Unlimited-SVG",
       "url": "https://huggingface.co/baidu/Unlimited-SVG",
-      "rank": 6,
+      "rank": 5,
       "status": "continuing",
       "first_seen": "2026-12-01",
-      "appearances_7d": 6,
-      "rank_change": -2,
-      "likes_change": 157
+      "appearances_7d": 7,
+      "rank_change": 1,
+      "likes_change": 139
+    },
+    {
+      "id": "Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "rank": 6,
+      "status": "continuing",
+      "first_seen": "2026-12-02",
+      "appearances_7d": 7,
+      "rank_change": -3,
+      "likes_change": 109
     },
     {
       "id": "CohereLabs/cohere-transcribe-2.0",
@@ -108,19 +113,19 @@
       "rank": 7,
       "status": "continuing",
       "first_seen": "2026-12-08",
-      "appearances_7d": 2,
-      "rank_change": 2,
-      "likes_change": 230
+      "appearances_7d": 3,
+      "rank_change": 0,
+      "likes_change": 154
     },
     {
-      "id": "thinkingmachines/Inkling-2-Mini",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "id": "Qwen/Qwen4-35B-A3B-FP8",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
       "rank": 8,
       "status": "continuing",
-      "first_seen": "2026-11-21",
+      "first_seen": "2026-12-05",
       "appearances_7d": 6,
-      "rank_change": -1,
-      "likes_change": 115
+      "rank_change": 7,
+      "likes_change": 104
     },
     {
       "id": "openbmb/MiniCPM5-15B-A2.5B",
@@ -128,96 +133,36 @@
       "rank": 9,
       "status": "continuing",
       "first_seen": "2026-12-04",
-      "appearances_7d": 6,
-      "rank_change": 1,
-      "likes_change": 120
-    },
-    {
-      "id": "google/medgemma-2-E4B-it",
-      "url": "https://huggingface.co/google/medgemma-2-E4B-it",
-      "rank": 10,
-      "status": "continuing",
-      "first_seen": "2026-12-05",
-      "appearances_7d": 5,
-      "rank_change": 1,
-      "likes_change": 122
-    },
-    {
-      "id": "black-forest-labs/flung-8b",
-      "url": "https://huggingface.co/black-forest-labs/flung-8b",
-      "rank": 11,
-      "status": "continuing",
-      "first_seen": "2026-12-06",
-      "appearances_7d": 4,
-      "rank_change": 1,
-      "likes_change": 97
-    },
-    {
-      "id": "GensPI/Vidu-S3",
-      "url": "https://huggingface.co/GensPI/Vidu-S3",
-      "rank": 12,
-      "status": "continuing",
-      "first_seen": "2026-12-08",
-      "appearances_7d": 2,
-      "rank_change": 7,
-      "likes_change": 185
-    },
-    {
-      "id": "sliderforthewin/Looped-Qwen4-35B-A3B",
-      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
-      "rank": 13,
-      "status": "continuing",
-      "first_seen": "2026-12-06",
-      "appearances_7d": 4,
+      "appearances_7d": 7,
       "rank_change": 0,
-      "likes_change": 79
+      "likes_change": 99
     },
     {
-      "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-      "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
-      "rank": 14,
-      "status": "continuing",
-      "first_seen": "2026-12-05",
-      "appearances_7d": 5,
-      "rank_change": 1,
-      "likes_change": 194
-    },
-    {
-      "id": "Qwen/Qwen4-35B-A3B-FP8",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-      "rank": 15,
-      "status": "continuing",
-      "first_seen": "2026-12-05",
-      "appearances_7d": 5,
-      "rank_change": -1,
-      "likes_change": 123
-    },
-    {
-      "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
-      "rank": 16,
-      "status": "continuing",
-      "first_seen": "2026-12-08",
-      "appearances_7d": 2,
-      "rank_change": 4,
-      "likes_change": 172
-    },
-    {
-      "id": "google/medgemma-2-26B-A4B-it",
-      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
-      "rank": 17,
-      "status": "reentry",
-      "first_seen": "2026-12-05",
-      "appearances_7d": 4,
+      "id": "ideogram-ai/Ideogram-4.6-dev",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "rank": 10,
+      "status": "new",
+      "first_seen": "2026-12-10",
+      "appearances_7d": 1,
       "rank_change": null,
       "likes_change": null
     },
     {
-      "id": "CohereLabs/cohere-transcribe-2.0-nano",
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
-      "rank": 18,
+      "id": "google/medgemma-2-26B-A4B-it",
+      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+      "rank": 11,
+      "status": "continuing",
+      "first_seen": "2026-12-05",
+      "appearances_7d": 5,
+      "rank_change": 6,
+      "likes_change": 131
+    },
+    {
+      "id": "Nanbeige/Nanbeige4.3-3B",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "rank": 12,
       "status": "new",
-      "first_seen": "2026-12-09",
+      "first_seen": "2026-12-10",
       "appearances_7d": 1,
       "rank_change": null,
       "likes_change": null
@@ -225,22 +170,82 @@
     {
       "id": "strata-engine/Qwen4-35B-A3B-Strata",
       "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
-      "rank": 19,
-      "status": "reentry",
+      "rank": 13,
+      "status": "continuing",
       "first_seen": "2026-12-06",
-      "appearances_7d": 2,
-      "rank_change": null,
-      "likes_change": null
+      "appearances_7d": 3,
+      "rank_change": 6,
+      "likes_change": 128
+    },
+    {
+      "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "rank": 14,
+      "status": "continuing",
+      "first_seen": "2026-12-05",
+      "appearances_7d": 6,
+      "rank_change": 0,
+      "likes_change": 209
     },
     {
       "id": "Lightricks/LTX-2.5",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
-      "rank": 20,
+      "rank": 15,
       "status": "continuing",
       "first_seen": "2026-11-03",
+      "appearances_7d": 7,
+      "rank_change": 5,
+      "likes_change": 193
+    },
+    {
+      "id": "google/medgemma-2-E4B-it",
+      "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+      "rank": 16,
+      "status": "continuing",
+      "first_seen": "2026-12-05",
       "appearances_7d": 6,
-      "rank_change": -2,
-      "likes_change": 191
+      "rank_change": -6,
+      "likes_change": 123
+    },
+    {
+      "id": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "rank": 17,
+      "status": "continuing",
+      "first_seen": "2026-11-21",
+      "appearances_7d": 7,
+      "rank_change": -9,
+      "likes_change": -42
+    },
+    {
+      "id": "GensPI/Vidu-S3",
+      "url": "https://huggingface.co/GensPI/Vidu-S3",
+      "rank": 18,
+      "status": "continuing",
+      "first_seen": "2026-12-08",
+      "appearances_7d": 3,
+      "rank_change": -6,
+      "likes_change": 109
+    },
+    {
+      "id": "black-forest-labs/flung-8b",
+      "url": "https://huggingface.co/black-forest-labs/flung-8b",
+      "rank": 19,
+      "status": "continuing",
+      "first_seen": "2026-12-06",
+      "appearances_7d": 5,
+      "rank_change": -8,
+      "likes_change": 91
+    },
+    {
+      "id": "jesdga/Qwen4-35B-A3B-Basalt",
+      "url": "https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt",
+      "rank": 20,
+      "status": "new",
+      "first_seen": "2026-12-10",
+      "appearances_7d": 1,
+      "rank_change": null,
+      "likes_change": null
     }
   ]
 }

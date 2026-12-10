@@ -2,17 +2,37 @@
   "title": "GitHub Cuda Languages Daily Trending",
   "description": "Daily Trending of Cuda Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 09 Dec 2026 14:06:39 GMT",
+  "pubDate": "Thu, 10 Dec 2026 16:18:31 GMT",
   "items": [
     {
-      "title": "karpathy / llm.c",
-      "url": "https://github.com/karpathy/llm.c",
-      "description": "LLM training in simple, raw C/CUDA",
+      "title": "NVIDIA / cudf-spark-jni",
+      "url": "https://github.com/NVIDIA/cudf-spark-jni",
+      "description": "NVIDIA cuDF plugin JNI For Apache Spark",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 31658,
-      "forks": 3852,
-      "added_stars": "59 stars this week"
+      "stars": 65,
+      "forks": 101,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "NVIDIA / cub",
+      "url": "https://github.com/NVIDIA/cub",
+      "description": "[ARCHIVED] Cooperative primitives for CUDA C++. See https://github.com/NVIDIA/cccl",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": 1842,
+      "forks": 465,
+      "added_stars": "1 star this week"
+    },
+    {
+      "title": "flashinfer-ai / flashinfer",
+      "url": "https://github.com/flashinfer-ai/flashinfer",
+      "description": "FlashInfer: Kernel Library for LLM Serving",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": 7089,
+      "forks": 1930,
+      "added_stars": "37 stars this week"
     },
     {
       "title": "NVIDIA / cuCollections",
@@ -30,9 +50,29 @@
       "description": "CUDA Kernel Benchmarking Library",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 956,
+      "stars": 957,
       "forks": 139,
       "added_stars": "0 stars this week"
+    },
+    {
+      "title": "deepseek-ai / DeepGEMM",
+      "url": "https://github.com/deepseek-ai/DeepGEMM",
+      "description": "DeepGEMM: clean and efficient BLAS kernel library on GPU",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": 9269,
+      "forks": 1598,
+      "added_stars": "16 stars this week"
+    },
+    {
+      "title": "karpathy / llm.c",
+      "url": "https://github.com/karpathy/llm.c",
+      "description": "LLM training in simple, raw C/CUDA",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": 31670,
+      "forks": 3853,
+      "added_stars": "61 stars this week"
     },
     {
       "title": "NVIDIA / nccl-tests",
@@ -42,67 +82,7 @@
       "languageColor": "#3A4E3A",
       "stars": 1718,
       "forks": 415,
-      "added_stars": "6 stars this week"
-    },
-    {
-      "title": "flashinfer-ai / flashinfer",
-      "url": "https://github.com/flashinfer-ai/flashinfer",
-      "description": "FlashInfer: Kernel Library for LLM Serving",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": 7087,
-      "forks": 1924,
-      "added_stars": "36 stars this week"
-    },
-    {
-      "title": "NVIDIA / cudf-spark-jni",
-      "url": "https://github.com/NVIDIA/cudf-spark-jni",
-      "description": "NVIDIA cuDF plugin JNI For Apache Spark",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": 66,
-      "forks": 101,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "NVIDIA / cub",
-      "url": "https://github.com/NVIDIA/cub",
-      "description": "[ARCHIVED] Cooperative primitives for CUDA C++. See https://github.com/NVIDIA/cccl",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": 1843,
-      "forks": 465,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "deepseek-ai / DeepGEMM",
-      "url": "https://github.com/deepseek-ai/DeepGEMM",
-      "description": "DeepGEMM: clean and efficient BLAS kernel library on GPU",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": 9270,
-      "forks": 1590,
-      "added_stars": "19 stars this week"
-    },
-    {
-      "title": "deepseek-ai / DeepEP",
-      "url": "https://github.com/deepseek-ai/DeepEP",
-      "description": "DeepEP: an efficient expert-parallel communication library",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": 10506,
-      "forks": 1587,
-      "added_stars": "17 stars this week"
-    },
-    {
-      "title": "NVIDIA / cuopt",
-      "url": "https://github.com/NVIDIA/cuopt",
-      "description": "GPU accelerated decision optimization",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": 1147,
-      "forks": 270,
-      "added_stars": "7 stars this week"
+      "added_stars": "4 stars this week"
     },
     {
       "title": "NVlabs / instant-ngp",
@@ -112,7 +92,7 @@
       "languageColor": "#3A4E3A",
       "stars": 17624,
       "forks": 2067,
-      "added_stars": "12 stars this week"
+      "added_stars": "13 stars this week"
     }
   ]
 }

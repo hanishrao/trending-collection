@@ -2,67 +2,27 @@
   "title": "GitHub Zig Languages Daily Trending",
   "description": "Daily Trending of Zig Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 09 Dec 2026 14:05:11 GMT",
+  "pubDate": "Thu, 10 Dec 2026 16:16:08 GMT",
   "items": [
-    {
-      "title": "ashhart / TensorFold",
-      "url": "https://github.com/ashhart/TensorFold",
-      "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 2673,
-      "forks": 567,
-      "added_stars": "12 stars today"
-    },
-    {
-      "title": "ghostty-org / ghostty",
-      "url": "https://github.com/ghostty-org/ghostty",
-      "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 65090,
-      "forks": 4044,
-      "added_stars": "52 stars today"
-    },
-    {
-      "title": "zml / zml",
-      "url": "https://github.com/zml/zml",
-      "description": "Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 4530,
-      "forks": 226,
-      "added_stars": "3 stars today"
-    },
-    {
-      "title": "justrach / codegraff",
-      "url": "https://github.com/justrach/codegraff",
-      "description": "graff — a fast agentic coding harness in Zig: multi-provider, MCP, workflows, DGM evolution loop, TS/Python SDKs",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 418,
-      "forks": 36,
-      "added_stars": "14 stars today"
-    },
-    {
-      "title": "tigerbeetle / tigerbeetle",
-      "url": "https://github.com/tigerbeetle/tigerbeetle",
-      "description": "The financial transactions database designed for mission critical safety and performance.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 17679,
-      "forks": 952,
-      "added_stars": "21 stars today"
-    },
     {
       "title": "lightpanda-io / browser",
       "url": "https://github.com/lightpanda-io/browser",
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 43000,
-      "forks": 2182,
-      "added_stars": "37 stars today"
+      "stars": 43099,
+      "forks": 2189,
+      "added_stars": "90 stars today"
+    },
+    {
+      "title": "ashhart / TensorFold",
+      "url": "https://github.com/ashhart/TensorFold",
+      "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": 2699,
+      "forks": 570,
+      "added_stars": "24 stars today"
     },
     {
       "title": "vercel-labs / fx",
@@ -70,39 +30,59 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 4254,
-      "forks": 494,
-      "added_stars": "9 stars today"
+      "stars": 4282,
+      "forks": 496,
+      "added_stars": "31 stars today"
     },
     {
-      "title": "blackboardsh / electrobun",
-      "url": "https://github.com/blackboardsh/electrobun",
-      "description": "Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.",
+      "title": "ghostty-org / ghostty",
+      "url": "https://github.com/ghostty-org/ghostty",
+      "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 13145,
-      "forks": 390,
+      "stars": 65130,
+      "forks": 4043,
+      "added_stars": "44 stars today"
+    },
+    {
+      "title": "justrach / codegraff",
+      "url": "https://github.com/justrach/codegraff",
+      "description": "graff — a fast agentic coding harness in Zig: multi-provider, MCP, workflows, DGM evolution loop, TS/Python SDKs",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": 435,
+      "forks": 37,
+      "added_stars": "17 stars today"
+    },
+    {
+      "title": "vercel-labs / native",
+      "url": "https://github.com/vercel-labs/native",
+      "description": "Toolkit for building native desktop apps",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": 7879,
+      "forks": 336,
       "added_stars": "1 star today"
     },
     {
-      "title": "ziglang / zig",
-      "url": "https://github.com/ziglang/zig",
-      "description": "Moved to Codeberg",
+      "title": "roc-lang / roc",
+      "url": "https://github.com/roc-lang/roc",
+      "description": "A fast, friendly, functional language.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 43644,
-      "forks": 3110,
-      "added_stars": "29 stars today"
+      "stars": 6349,
+      "forks": 437,
+      "added_stars": "3 stars today"
     },
     {
-      "title": "judofyr / spice",
-      "url": "https://github.com/judofyr/spice",
-      "description": "Fine-grained parallelism with sub-nanosecond overhead in Zig",
+      "title": "ddalcu / mlx-serve",
+      "url": "https://github.com/ddalcu/mlx-serve",
+      "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 985,
-      "forks": 26,
-      "added_stars": "2 stars today"
+      "stars": 2815,
+      "forks": 322,
+      "added_stars": "10 stars today"
     }
   ]
 }

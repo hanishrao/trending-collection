@@ -4,26 +4,16 @@
   <title>GitHub C# Languages Daily Trending</title>
   <description>Daily Trending of C# Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Wed, 09 Dec 2026 14:08:18 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 16:20:53 GMT</pubDate>
   <item>
-    <title>Gamer92000 / echo-dot-assist</title>
-    <link>https://github.com/Gamer92000/echo-dot-assist</link>
-    <description>Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon&#x27;s mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.</description>
+    <title>luka-dev / mib2q-carplay-rgi</title>
+    <link>https://github.com/luka-dev/mib2q-carplay-rgi</link>
+    <description>Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more</description>
   </item>
   <item>
-    <title>FareedKhan-dev / kimi-k3-in-c</title>
-    <link>https://github.com/FareedKhan-dev/kimi-k3-in-c</link>
-    <description>A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.</description>
-  </item>
-  <item>
-    <title>JustVugg / colibri</title>
-    <link>https://github.com/JustVugg/colibri</link>
-    <description>A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.</description>
-  </item>
-  <item>
-    <title>lvgl / lvgl</title>
-    <link>https://github.com/lvgl/lvgl</link>
-    <description>A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. Use it directly in C, or go declarative with LVGL XML for AI integration, Figma import, live preview, and UI updates without reflashing.</description>
+    <title>madler / zlib</title>
+    <link>https://github.com/madler/zlib</link>
+    <description>A massively spiffy yet delicately unobtrusive compression library.</description>
   </item>
   <item>
     <title>dikeckaan / mu300-linux</title>
@@ -31,19 +21,14 @@
     <description>Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings</description>
   </item>
   <item>
-    <title>pgvector / pgvector</title>
-    <link>https://github.com/pgvector/pgvector</link>
-    <description>Open-source vector similarity search for Postgres</description>
+    <title>bmdhacks / malisx2</title>
+    <link>https://github.com/bmdhacks/malisx2</link>
+    <description>Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel driver, built for the ARMSX2 PS2 emulator</description>
   </item>
   <item>
-    <title>openwrt / openwrt</title>
-    <link>https://github.com/openwrt/openwrt</link>
-    <description>This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.</description>
-  </item>
-  <item>
-    <title>microsoft / mimalloc</title>
-    <link>https://github.com/microsoft/mimalloc</link>
-    <description>mimalloc is a compact general purpose allocator with excellent performance.</description>
+    <title>zephyrproject-rtos / zephyr</title>
+    <link>https://github.com/zephyrproject-rtos/zephyr</link>
+    <description>Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.</description>
   </item>
   <item>
     <title>effekseer / Effekseer</title>
@@ -51,39 +36,54 @@
     <description></description>
   </item>
   <item>
-    <title>meta / zstd</title>
-    <link>https://github.com/meta/zstd</link>
-    <description>Zstandard - Fast real-time compression algorithm</description>
+    <title>valinet / ExplorerPatcher</title>
+    <link>https://github.com/valinet/ExplorerPatcher</link>
+    <description>This project aims to enhance the working environment on Windows</description>
   </item>
   <item>
-    <title>armory3d / armory</title>
-    <link>https://github.com/armory3d/armory</link>
-    <description>3D Graphics Creation Tools</description>
+    <title>NVIDIA-RTX / Streamline</title>
+    <link>https://github.com/NVIDIA-RTX/Streamline</link>
+    <description>Streamline Integration Framework</description>
   </item>
   <item>
-    <title>ExpressLRS / ExpressLRS</title>
-    <link>https://github.com/ExpressLRS/ExpressLRS</link>
-    <description>High Performance Open Source Radio Control Link</description>
-  </item>
-  <item>
-    <title>luka-dev / mib2q-carplay-rgi</title>
-    <link>https://github.com/luka-dev/mib2q-carplay-rgi</link>
-    <description>Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spatial Audio and more</description>
-  </item>
-  <item>
-    <title>DeusData / codebase-memory-mcp</title>
-    <link>https://github.com/DeusData/codebase-memory-mcp</link>
-    <description>Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.</description>
-  </item>
-  <item>
-    <title>php / php-src</title>
-    <link>https://github.com/php/php-src</link>
-    <description>The PHP Interpreter</description>
+    <title>antirez / ds4</title>
+    <link>https://github.com/antirez/ds4</link>
+    <description>DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</description>
   </item>
   <item>
     <title>facebookincubator / muse-gadget-sdk</title>
     <link>https://github.com/facebookincubator/muse-gadget-sdk</link>
     <description>Open source SDK to build Muse gadgets</description>
+  </item>
+  <item>
+    <title>micropython / micropython</title>
+    <link>https://github.com/micropython/micropython</link>
+    <description>MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems</description>
+  </item>
+  <item>
+    <title>LiberNT / LiberNT</title>
+    <link>https://github.com/LiberNT/LiberNT</link>
+    <description>A free Windows-compatible Operating System</description>
+  </item>
+  <item>
+    <title>Klipper3d / klipper</title>
+    <link>https://github.com/Klipper3d/klipper</link>
+    <description>Klipper is a 3d-printer firmware</description>
+  </item>
+  <item>
+    <title>apache / nuttx</title>
+    <link>https://github.com/apache/nuttx</link>
+    <description>Apache NuttX is a mature, real-time embedded operating system (RTOS)</description>
+  </item>
+  <item>
+    <title>pgvector / pgvector</title>
+    <link>https://github.com/pgvector/pgvector</link>
+    <description>Open-source vector similarity search for Postgres</description>
+  </item>
+  <item>
+    <title>containers / bubblewrap</title>
+    <link>https://github.com/containers/bubblewrap</link>
+    <description>Low-level unprivileged sandboxing tool used by Flatpak and similar projects</description>
   </item>
 </channel>
 </rss>

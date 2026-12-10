@@ -2,7 +2,7 @@
   "title": "GitHub Vim-script Languages Daily Trending",
   "description": "Daily Trending of Vim-script Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 09 Dec 2026 14:06:39 GMT",
+  "pubDate": "Thu, 10 Dec 2026 16:18:31 GMT",
   "items": [
     {
       "title": "neovim / neovim",
@@ -10,9 +10,9 @@
       "description": "Vim-fork focused on extensibility and usability",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 104420,
-      "forks": 7351,
-      "added_stars": "436 stars this week"
+      "stars": 104366,
+      "forks": 7345,
+      "added_stars": "413 stars this week"
     },
     {
       "title": "kristijanhusak / vim-dadbod-ui",
@@ -20,9 +20,9 @@
       "description": "Simple UI for https://github.com/tpope/vim-dadbod",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 2058,
+      "stars": 2060,
       "forks": 141,
-      "added_stars": "0 stars this week"
+      "added_stars": "1 star this week"
     },
     {
       "title": "junegunn / vim-plug",
@@ -32,7 +32,57 @@
       "languageColor": "#199f4b",
       "stars": 35793,
       "forks": 1928,
-      "added_stars": "9 stars this week"
+      "added_stars": "12 stars this week"
+    },
+    {
+      "title": "vim-airline / vim-airline-themes",
+      "url": "https://github.com/vim-airline/vim-airline-themes",
+      "description": "A collection of themes for vim-airline",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 2070,
+      "forks": 348,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "andymass / vim-matchup",
+      "url": "https://github.com/andymass/vim-matchup",
+      "description": "vim match-up: even better % 👊 navigate and highlight matching words 👊 modern matchit and matchparen. Supports both vim and neovim + tree-sitter.",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 1938,
+      "forks": 91,
+      "added_stars": "1 star this week"
+    },
+    {
+      "title": "vim / vim",
+      "url": "https://github.com/vim/vim",
+      "description": "The official Vim repository",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 41356,
+      "forks": 6251,
+      "added_stars": "84 stars this week"
+    },
+    {
+      "title": "VundleVim / Vundle.vim",
+      "url": "https://github.com/VundleVim/Vundle.vim",
+      "description": "Vundle, the plug-in manager for Vim",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 23893,
+      "forks": 2525,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "github / copilot.vim",
+      "url": "https://github.com/github/copilot.vim",
+      "description": "Neovim plugin for GitHub Copilot",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 11725,
+      "forks": 853,
+      "added_stars": "5 stars this week"
     },
     {
       "title": "preservim / nerdcommenter",
@@ -45,56 +95,6 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "vim / vim",
-      "url": "https://github.com/vim/vim",
-      "description": "The official Vim repository",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 41436,
-      "forks": 6249,
-      "added_stars": "102 stars this week"
-    },
-    {
-      "title": "vim-airline / vim-airline-themes",
-      "url": "https://github.com/vim-airline/vim-airline-themes",
-      "description": "A collection of themes for vim-airline",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 2070,
-      "forks": 348,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "github / copilot.vim",
-      "url": "https://github.com/github/copilot.vim",
-      "description": "Neovim plugin for GitHub Copilot",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 11726,
-      "forks": 853,
-      "added_stars": "6 stars this week"
-    },
-    {
-      "title": "vim-syntastic / syntastic",
-      "url": "https://github.com/vim-syntastic/syntastic",
-      "description": "Syntax checking hacks for vim",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 11200,
-      "forks": 1113,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "VundleVim / Vundle.vim",
-      "url": "https://github.com/VundleVim/Vundle.vim",
-      "description": "Vundle, the plug-in manager for Vim",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 23896,
-      "forks": 2526,
-      "added_stars": "0 stars this week"
-    },
-    {
       "title": "vim-test / vim-test",
       "url": "https://github.com/vim-test/vim-test",
       "description": "Run your tests at the speed of thought",
@@ -102,17 +102,17 @@
       "languageColor": "#199f4b",
       "stars": 3167,
       "forks": 410,
-      "added_stars": "1 star this week"
+      "added_stars": "0 stars this week"
     },
     {
-      "title": "tpope / vim-commentary",
-      "url": "https://github.com/tpope/vim-commentary",
-      "description": "commentary.vim: comment stuff out",
+      "title": "rust-lang / rust.vim",
+      "url": "https://github.com/rust-lang/rust.vim",
+      "description": "Vim configuration for Rust.",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 6172,
-      "forks": 211,
-      "added_stars": "1 star this week"
+      "stars": 4222,
+      "forks": 328,
+      "added_stars": "7 stars this week"
     },
     {
       "title": "tpope / vim-sleuth",
@@ -125,24 +125,14 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "rust-lang / rust.vim",
-      "url": "https://github.com/rust-lang/rust.vim",
-      "description": "Vim configuration for Rust.",
+      "title": "tpope / vim-commentary",
+      "url": "https://github.com/tpope/vim-commentary",
+      "description": "commentary.vim: comment stuff out",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 4221,
-      "forks": 328,
-      "added_stars": "7 stars this week"
-    },
-    {
-      "title": "andymass / vim-matchup",
-      "url": "https://github.com/andymass/vim-matchup",
-      "description": "vim match-up: even better % 👊 navigate and highlight matching words 👊 modern matchit and matchparen. Supports both vim and neovim + tree-sitter.",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 1938,
-      "forks": 91,
-      "added_stars": "1 star this week"
+      "stars": 6172,
+      "forks": 211,
+      "added_stars": "2 stars this week"
     }
   ]
 }

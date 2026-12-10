@@ -4,7 +4,7 @@
   <title>GitHub Lua Languages Daily Trending</title>
   <description>Daily Trending of Lua Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Wed, 09 Dec 2026 14:06:39 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 16:18:31 GMT</pubDate>
   <item>
     <title>Flowseal / zapret-discord-youtube</title>
     <link>https://github.com/Flowseal/zapret-discord-youtube</link>
@@ -21,6 +21,11 @@
     <description>🏙 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and Fish.</description>
   </item>
   <item>
+    <title>folke / trouble.nvim</title>
+    <link>https://github.com/folke/trouble.nvim</link>
+    <description>🚦 A pretty diagnostics, references, telescope results, quickfix and location list to help you solve all the trouble your code is causing.</description>
+  </item>
+  <item>
     <title>stevearc / conform.nvim</title>
     <link>https://github.com/stevearc/conform.nvim</link>
     <description>Lightweight yet powerful formatter plugin for Neovim</description>
@@ -31,54 +36,14 @@
     <description>Neovim file explorer: edit your filesystem like a buffer</description>
   </item>
   <item>
-    <title>lewis6991 / gitsigns.nvim</title>
-    <link>https://github.com/lewis6991/gitsigns.nvim</link>
-    <description>Git integration for buffers</description>
-  </item>
-  <item>
-    <title>folke / trouble.nvim</title>
-    <link>https://github.com/folke/trouble.nvim</link>
-    <description>🚦 A pretty diagnostics, references, telescope results, quickfix and location list to help you solve all the trouble your code is causing.</description>
-  </item>
-  <item>
     <title>PathOfBuildingCommunity / PathOfBuilding-PoE2</title>
     <link>https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2</link>
     <description></description>
   </item>
   <item>
-    <title>angusdevgo / Seep-Reverse-Lab</title>
-    <link>https://github.com/angusdevgo/Seep-Reverse-Lab</link>
-    <description>Agent-Native multi-platform reverse engineering and CWE-602 client-side authorization audit workbench.</description>
-  </item>
-  <item>
-    <title>iDvel / rime-ice</title>
-    <link>https://github.com/iDvel/rime-ice</link>
-    <description>Rime 配置：雾凇拼音 | 长期维护的简体词库</description>
-  </item>
-  <item>
-    <title>amzxyz / rime-wanxiang</title>
-    <link>https://github.com/amzxyz/rime-wanxiang</link>
-    <description>「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。</description>
-  </item>
-  <item>
-    <title>MeanderingProgrammer / render-markdown.nvim</title>
-    <link>https://github.com/MeanderingProgrammer/render-markdown.nvim</link>
-    <description>Improve viewing Markdown in Neovim</description>
-  </item>
-  <item>
-    <title>folke / lazy.nvim</title>
-    <link>https://github.com/folke/lazy.nvim</link>
-    <description>💤 A modern plugin manager for Neovim</description>
-  </item>
-  <item>
-    <title>id577 / FS25_AdvancedDamageSystem</title>
-    <link>https://github.com/id577/FS25_AdvancedDamageSystem</link>
-    <description>Advanced Damage System mod for Farming Simulator 25</description>
-  </item>
-  <item>
-    <title>neovim / nvim-lspconfig</title>
-    <link>https://github.com/neovim/nvim-lspconfig</link>
-    <description>Quickstart configs for Nvim LSP</description>
+    <title>lewis6991 / gitsigns.nvim</title>
+    <link>https://github.com/lewis6991/gitsigns.nvim</link>
+    <description>Git integration for buffers</description>
   </item>
   <item>
     <title>folke / snacks.nvim</title>
@@ -86,9 +51,14 @@
     <description>🍿 A collection of QoL plugins for Neovim</description>
   </item>
   <item>
-    <title>aimeoa / hanshuang-codex</title>
-    <link>https://github.com/aimeoa/hanshuang-codex</link>
-    <description>针对GPT 6.0,workbuddyV4.1flash的破甲实验项目</description>
+    <title>MeanderingProgrammer / render-markdown.nvim</title>
+    <link>https://github.com/MeanderingProgrammer/render-markdown.nvim</link>
+    <description>Improve viewing Markdown in Neovim</description>
+  </item>
+  <item>
+    <title>NeogitOrg / neogit</title>
+    <link>https://github.com/NeogitOrg/neogit</link>
+    <description>An interactive and powerful Git interface for Neovim, inspired by Magit</description>
   </item>
   <item>
     <title>koreader / koreader</title>
@@ -96,14 +66,34 @@
     <description>An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices</description>
   </item>
   <item>
+    <title>id577 / FS25_AdvancedDamageSystem</title>
+    <link>https://github.com/id577/FS25_AdvancedDamageSystem</link>
+    <description>Advanced Damage System mod for Farming Simulator 25</description>
+  </item>
+  <item>
+    <title>iDvel / rime-ice</title>
+    <link>https://github.com/iDvel/rime-ice</link>
+    <description>Rime 配置：雾凇拼音 | 长期维护的简体词库</description>
+  </item>
+  <item>
+    <title>folke / lazy.nvim</title>
+    <link>https://github.com/folke/lazy.nvim</link>
+    <description>💤 A modern plugin manager for Neovim</description>
+  </item>
+  <item>
+    <title>amzxyz / rime-wanxiang</title>
+    <link>https://github.com/amzxyz/rime-wanxiang</link>
+    <description>「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。</description>
+  </item>
+  <item>
     <title>stevearc / overseer.nvim</title>
     <link>https://github.com/stevearc/overseer.nvim</link>
     <description>A task runner and job management plugin for Neovim</description>
   </item>
   <item>
-    <title>stevearc / aerial.nvim</title>
-    <link>https://github.com/stevearc/aerial.nvim</link>
-    <description>Neovim plugin for a code outline window</description>
+    <title>navarasu / onedark.nvim</title>
+    <link>https://github.com/navarasu/onedark.nvim</link>
+    <description>One Dark &amp; Light themes for Neovim, VS Code, Sublime Text and terminals. One Dark Classic: 6 styles, each with a light version (Ghostty, kitty, Alacritty, WezTerm, iTerm2, Windows Terminal).</description>
   </item>
   <item>
     <title>obsidian-nvim / obsidian.nvim</title>
@@ -111,9 +101,24 @@
     <description>Obsidian 🤝 Neovim (actively maintained version)</description>
   </item>
   <item>
-    <title>navarasu / onedark.nvim</title>
-    <link>https://github.com/navarasu/onedark.nvim</link>
-    <description>One Dark &amp; Light themes for Neovim, VS Code, Sublime Text and terminals. One Dark Classic: 6 styles, each with a light version (Ghostty, kitty, Alacritty, WezTerm, iTerm2, Windows Terminal).</description>
+    <title>goolord / alpha-nvim</title>
+    <link>https://github.com/goolord/alpha-nvim</link>
+    <description>a lua powered greeter like vim-startify / dashboard-nvim</description>
+  </item>
+  <item>
+    <title>stevearc / aerial.nvim</title>
+    <link>https://github.com/stevearc/aerial.nvim</link>
+    <description>Neovim plugin for a code outline window</description>
+  </item>
+  <item>
+    <title>saghen / blink.lib</title>
+    <link>https://github.com/saghen/blink.lib</link>
+    <description>Shared library for blink.* neovim plugins</description>
+  </item>
+  <item>
+    <title>b0o / SchemaStore.nvim</title>
+    <link>https://github.com/b0o/SchemaStore.nvim</link>
+    <description>🛍 JSON schemas for Neovim</description>
   </item>
 </channel>
 </rss>

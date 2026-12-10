@@ -2,7 +2,7 @@
   "title": "GitHub C Languages Daily Trending",
   "description": "Daily Trending of C Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 09 Dec 2026 14:08:18 GMT",
+  "pubDate": "Thu, 10 Dec 2026 16:20:53 GMT",
   "items": [
     {
       "title": "nginx / nginx",
@@ -10,9 +10,19 @@
       "description": "The official NGINX Open Source repository.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 34448,
-      "forks": 8577,
-      "added_stars": "2,488 stars this month"
+      "stars": 34458,
+      "forks": 8582,
+      "added_stars": "2,487 stars this month"
+    },
+    {
+      "title": "madler / zlib",
+      "url": "https://github.com/madler/zlib",
+      "description": "A massively spiffy yet delicately unobtrusive compression library.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 7364,
+      "forks": 2946,
+      "added_stars": "161 stars this month"
     },
     {
       "title": "Gamer92000 / echo-dot-assist",
@@ -20,9 +30,9 @@
       "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 1891,
-      "forks": 169,
-      "added_stars": "995 stars this month"
+      "stars": 1929,
+      "forks": 173,
+      "added_stars": "1,004 stars this month"
     },
     {
       "title": "bol-van / zapret2",
@@ -30,9 +40,9 @@
       "description": "anti-dpi software",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 6708,
+      "stars": 6736,
       "forks": 323,
-      "added_stars": "775 stars this month"
+      "added_stars": "792 stars this month"
     },
     {
       "title": "obsproject / obs-studio",
@@ -40,49 +50,9 @@
       "description": "OBS Studio - Free and open source software for live streaming and screen recording",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 80768,
-      "forks": 11543,
-      "added_stars": "2,411 stars this month"
-    },
-    {
-      "title": "nothings / stb",
-      "url": "https://github.com/nothings/stb",
-      "description": "stb single-file public domain libraries for C/C++",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 35195,
-      "forks": 8132,
-      "added_stars": "340 stars this month"
-    },
-    {
-      "title": "redis / redis",
-      "url": "https://github.com/redis/redis",
-      "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 78068,
-      "forks": 24997,
-      "added_stars": "1,729 stars this month"
-    },
-    {
-      "title": "curl / curl",
-      "url": "https://github.com/curl/curl",
-      "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 43868,
-      "forks": 7586,
-      "added_stars": "647 stars this month"
-    },
-    {
-      "title": "openssl / openssl",
-      "url": "https://github.com/openssl/openssl",
-      "description": "General purpose TLS and crypto library",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 31676,
-      "forks": 11702,
-      "added_stars": "355 stars this month"
+      "stars": 80749,
+      "forks": 11555,
+      "added_stars": "2,421 stars this month"
     },
     {
       "title": "Genymobile / scrcpy",
@@ -90,9 +60,39 @@
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 156954,
-      "forks": 14381,
-      "added_stars": "2,802 stars this month"
+      "stars": 157043,
+      "forks": 14387,
+      "added_stars": "2,808 stars this month"
+    },
+    {
+      "title": "curl / curl",
+      "url": "https://github.com/curl/curl",
+      "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 43878,
+      "forks": 7587,
+      "added_stars": "647 stars this month"
+    },
+    {
+      "title": "nothings / stb",
+      "url": "https://github.com/nothings/stb",
+      "description": "stb single-file public domain libraries for C/C++",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 35206,
+      "forks": 8133,
+      "added_stars": "342 stars this month"
+    },
+    {
+      "title": "openssl / openssl",
+      "url": "https://github.com/openssl/openssl",
+      "description": "General purpose TLS and crypto library",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 31684,
+      "forks": 11705,
+      "added_stars": "343 stars this month"
     },
     {
       "title": "meta / zstd",
@@ -100,9 +100,9 @@
       "description": "Zstandard - Fast real-time compression algorithm",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 28553,
-      "forks": 2748,
-      "added_stars": "386 stars this month"
+      "stars": 28560,
+      "forks": 2751,
+      "added_stars": "399 stars this month"
     },
     {
       "title": "openssh / openssh-portable",
@@ -110,19 +110,19 @@
       "description": "Portable OpenSSH",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 4226,
-      "forks": 2258,
-      "added_stars": "130 stars this month"
+      "stars": 4230,
+      "forks": 2259,
+      "added_stars": "138 stars this month"
     },
     {
-      "title": "microsoft / PowerToys",
-      "url": "https://github.com/microsoft/PowerToys",
-      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+      "title": "redis / redis",
+      "url": "https://github.com/redis/redis",
+      "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 141996,
-      "forks": 8797,
-      "added_stars": "1,538 stars this month"
+      "stars": 77992,
+      "forks": 24996,
+      "added_stars": "1,717 stars this month"
     },
     {
       "title": "valkey-io / valkey",
@@ -130,29 +130,9 @@
       "description": "A flexible distributed key-value database that is optimized for caching and other realtime workloads.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 28081,
+      "stars": 28094,
       "forks": 1550,
-      "added_stars": "481 stars this month"
-    },
-    {
-      "title": "V4bel / dirtyfrag",
-      "url": "https://github.com/V4bel/dirtyfrag",
-      "description": "",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 5391,
-      "forks": 841,
-      "added_stars": "161 stars this month"
-    },
-    {
-      "title": "nmap / nmap",
-      "url": "https://github.com/nmap/nmap",
-      "description": "Nmap - the Network Mapper. Github mirror of official SVN repository.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 14223,
-      "forks": 3026,
-      "added_stars": "279 stars this month"
+      "added_stars": "494 stars this month"
     },
     {
       "title": "openwrt / openwrt",
@@ -160,9 +140,49 @@
       "description": "This repository is a mirror of https://git.openwrt.org/openwrt/openwrt.git It is for reference only and is not active for check-ins. We will continue to accept Pull Requests here. They will be merged via staging trees then into openwrt.git.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 29564,
-      "forks": 13638,
-      "added_stars": "455 stars this month"
+      "stars": 29583,
+      "forks": 13647,
+      "added_stars": "460 stars this month"
+    },
+    {
+      "title": "libsdl-org / SDL",
+      "url": "https://github.com/libsdl-org/SDL",
+      "description": "Simple DirectMedia Layer",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 17179,
+      "forks": 3215,
+      "added_stars": "256 stars this month"
+    },
+    {
+      "title": "V4bel / dirtyfrag",
+      "url": "https://github.com/V4bel/dirtyfrag",
+      "description": "",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 5396,
+      "forks": 843,
+      "added_stars": "158 stars this month"
+    },
+    {
+      "title": "microsoft / PowerToys",
+      "url": "https://github.com/microsoft/PowerToys",
+      "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 142050,
+      "forks": 8798,
+      "added_stars": "1,555 stars this month"
+    },
+    {
+      "title": "meshcore-dev / MeshCore",
+      "url": "https://github.com/meshcore-dev/MeshCore",
+      "description": "A new lightweight, hybrid routing mesh protocol for packet radios",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 4257,
+      "forks": 1730,
+      "added_stars": "232 stars this month"
     }
   ]
 }

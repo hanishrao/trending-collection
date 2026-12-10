@@ -2,7 +2,7 @@
   "title": "GitHub Hcl Languages Daily Trending",
   "description": "Daily Trending of Hcl Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 09 Dec 2026 14:06:39 GMT",
+  "pubDate": "Thu, 10 Dec 2026 16:18:31 GMT",
   "items": [
     {
       "title": "terraform-google-modules / terraform-google-kubernetes-engine",
@@ -11,8 +11,18 @@
       "language": "HCL",
       "languageColor": "#844FBA",
       "stars": 1287,
-      "forks": 1295,
+      "forks": 1298,
       "added_stars": "1 star this week"
+    },
+    {
+      "title": "terraform-aws-modules / terraform-aws-vpc",
+      "url": "https://github.com/terraform-aws-modules/terraform-aws-vpc",
+      "description": "Terraform module to create AWS VPC resources 🇺🇦",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 3290,
+      "forks": 4620,
+      "added_stars": "3 stars this week"
     },
     {
       "title": "GoogleCloudPlatform / cloud-foundation-fabric",
@@ -21,28 +31,8 @@
       "language": "HCL",
       "languageColor": "#844FBA",
       "stars": 2161,
-      "forks": 1293,
-      "added_stars": "6 stars this week"
-    },
-    {
-      "title": "terraform-aws-modules / terraform-aws-vpc",
-      "url": "https://github.com/terraform-aws-modules/terraform-aws-vpc",
-      "description": "Terraform module to create AWS VPC resources 🇺🇦",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 3288,
-      "forks": 4619,
-      "added_stars": "3 stars this week"
-    },
-    {
-      "title": "ministryofjustice / cloud-platform-environments",
-      "url": "https://github.com/ministryofjustice/cloud-platform-environments",
-      "description": "Environment configuration for the Cloud Platform",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 88,
-      "forks": 39,
-      "added_stars": "1 star this week"
+      "forks": 1294,
+      "added_stars": "7 stars this week"
     },
     {
       "title": "terraform-aws-modules / terraform-aws-eks",
@@ -50,8 +40,8 @@
       "description": "Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 5021,
-      "forks": 4417,
+      "stars": 5024,
+      "forks": 4418,
       "added_stars": "5 stars this week"
     },
     {
@@ -75,13 +65,23 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "cloudposse / terraform-aws-iam-s3-user",
-      "url": "https://github.com/cloudposse/terraform-aws-iam-s3-user",
-      "description": "Terraform module to provision a basic IAM user with permissions to access S3 resources, e.g. to give the user read/write/delete access to the objects in an S3 bucket",
+      "title": "RaJiska / terraform-aws-fck-nat",
+      "url": "https://github.com/RaJiska/terraform-aws-fck-nat",
+      "description": "Terraform module for fck-nat",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 58,
-      "forks": 42,
+      "stars": 176,
+      "forks": 82,
+      "added_stars": "1 star this week"
+    },
+    {
+      "title": "cloudposse / terraform-aws-security-group",
+      "url": "https://github.com/cloudposse/terraform-aws-security-group",
+      "description": "Terraform module to provision an AWS Security Group",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 39,
+      "forks": 38,
       "added_stars": "0 stars this week"
     }
   ]

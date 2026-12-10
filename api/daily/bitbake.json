@@ -2,7 +2,7 @@
   "title": "GitHub Bitbake Languages Daily Trending",
   "description": "Daily Trending of Bitbake Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 09 Dec 2026 14:05:11 GMT",
+  "pubDate": "Thu, 10 Dec 2026 16:16:08 GMT",
   "items": [
     {
       "title": "qualcomm-linux / meta-qcom",
@@ -11,8 +11,18 @@
       "language": "BitBake",
       "languageColor": "#00bce4",
       "stars": 181,
-      "forks": 415,
+      "forks": 416,
       "added_stars": "0 stars today"
+    },
+    {
+      "title": "openembedded / meta-openembedded",
+      "url": "https://github.com/openembedded/meta-openembedded",
+      "description": "",
+      "language": "BitBake",
+      "languageColor": "#00bce4",
+      "stars": 508,
+      "forks": 866,
+      "added_stars": "1 star today"
     },
     {
       "title": "openbmc / openbmc",
@@ -20,9 +30,9 @@
       "description": "OpenBMC Distribution",
       "language": "BitBake",
       "languageColor": "#00bce4",
-      "stars": 2636,
+      "stars": 2637,
       "forks": 1208,
-      "added_stars": "0 stars today"
+      "added_stars": "2 stars today"
     },
     {
       "title": "sbabic / meta-swupdate",
@@ -32,56 +42,6 @@
       "languageColor": "#00bce4",
       "stars": 186,
       "forks": 130,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "priv-kweihmann / meta-sca",
-      "url": "https://github.com/priv-kweihmann/meta-sca",
-      "description": "Layer for static code analysis and security hardening",
-      "language": "BitBake",
-      "languageColor": "#00bce4",
-      "stars": 110,
-      "forks": 38,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "openembedded / meta-openembedded",
-      "url": "https://github.com/openembedded/meta-openembedded",
-      "description": "",
-      "language": "BitBake",
-      "languageColor": "#00bce4",
-      "stars": 507,
-      "forks": 865,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "OE4T / meta-tegra",
-      "url": "https://github.com/OE4T/meta-tegra",
-      "description": "BSP layer for NVIDIA Jetson platforms, based on L4T",
-      "language": "BitBake",
-      "languageColor": "#00bce4",
-      "stars": 588,
-      "forks": 330,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "Freescale / meta-freescale",
-      "url": "https://github.com/Freescale/meta-freescale",
-      "description": "Layer containing NXP hardware support metadata",
-      "language": "BitBake",
-      "languageColor": "#00bce4",
-      "stars": 219,
-      "forks": 306,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "openembedded / openembedded-core",
-      "url": "https://github.com/openembedded/openembedded-core",
-      "description": "The official Git repository is at https://git.openembedded.org/openembedded-core/.",
-      "language": "BitBake",
-      "languageColor": "#00bce4",
-      "stars": 473,
-      "forks": 595,
       "added_stars": "0 stars today"
     },
     {
@@ -95,16 +55,6 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "nxp-imx / meta-imx",
-      "url": "https://github.com/nxp-imx/meta-imx",
-      "description": "i.MX Yocto Project i.MX BSP Layer",
-      "language": "BitBake",
-      "languageColor": "#00bce4",
-      "stars": 130,
-      "forks": 121,
-      "added_stars": "0 stars today"
-    },
-    {
       "title": "mendersoftware / meta-mender",
       "url": "https://github.com/mendersoftware/meta-mender",
       "description": "Yocto Project meta layer for the Mender client",
@@ -115,6 +65,66 @@
       "added_stars": "0 stars today"
     },
     {
+      "title": "Freescale / meta-freescale",
+      "url": "https://github.com/Freescale/meta-freescale",
+      "description": "Layer containing NXP hardware support metadata",
+      "language": "BitBake",
+      "languageColor": "#00bce4",
+      "stars": 219,
+      "forks": 306,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "rauc / meta-rauc",
+      "url": "https://github.com/rauc/meta-rauc",
+      "description": "Yocto/Open Embedded meta layer for RAUC, the embedded Linux update framework",
+      "language": "BitBake",
+      "languageColor": "#00bce4",
+      "stars": 231,
+      "forks": 115,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "nxp-imx / meta-imx",
+      "url": "https://github.com/nxp-imx/meta-imx",
+      "description": "i.MX Yocto Project i.MX BSP Layer",
+      "language": "BitBake",
+      "languageColor": "#00bce4",
+      "stars": 130,
+      "forks": 121,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "OE4T / meta-tegra",
+      "url": "https://github.com/OE4T/meta-tegra",
+      "description": "BSP layer for NVIDIA Jetson platforms, based on L4T",
+      "language": "BitBake",
+      "languageColor": "#00bce4",
+      "stars": 588,
+      "forks": 330,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "priv-kweihmann / meta-sca",
+      "url": "https://github.com/priv-kweihmann/meta-sca",
+      "description": "Layer for static code analysis and security hardening",
+      "language": "BitBake",
+      "languageColor": "#00bce4",
+      "stars": 110,
+      "forks": 38,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "Freescale / meta-freescale-3rdparty",
+      "url": "https://github.com/Freescale/meta-freescale-3rdparty",
+      "description": "OpenEmbedded/Yocto BSP layer for Freescale's ARM based platforms",
+      "language": "BitBake",
+      "languageColor": "#00bce4",
+      "stars": 119,
+      "forks": 535,
+      "added_stars": "0 stars today"
+    },
+    {
       "title": "ros / meta-ros",
       "url": "https://github.com/ros/meta-ros",
       "description": "OpenEmbedded Layers for ROS 1 and ROS 2",
@@ -122,6 +132,16 @@
       "languageColor": "#00bce4",
       "stars": 491,
       "forks": 288,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "openembedded / openembedded-core",
+      "url": "https://github.com/openembedded/openembedded-core",
+      "description": "The official Git repository is at https://git.openembedded.org/openembedded-core/.",
+      "language": "BitBake",
+      "languageColor": "#00bce4",
+      "stars": 473,
+      "forks": 595,
       "added_stars": "0 stars today"
     }
   ]

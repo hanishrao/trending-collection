@@ -4,11 +4,16 @@
   <title>GitHub Hcl Languages Daily Trending</title>
   <description>Daily Trending of Hcl Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Wed, 09 Dec 2026 14:05:11 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 16:16:08 GMT</pubDate>
   <item>
     <title>GoogleCloudPlatform / cloud-foundation-fabric</title>
     <link>https://github.com/GoogleCloudPlatform/cloud-foundation-fabric</link>
     <description>End-to-end modular samples and landing zones toolkit for Terraform on GCP.</description>
+  </item>
+  <item>
+    <title>terraform-aws-modules / terraform-aws-vpc</title>
+    <link>https://github.com/terraform-aws-modules/terraform-aws-vpc</link>
+    <description>Terraform module to create AWS VPC resources 🇺🇦</description>
   </item>
   <item>
     <title>terraform-aws-modules / terraform-aws-eks</title>
@@ -21,9 +26,14 @@
     <description>Environment configuration for the Cloud Platform</description>
   </item>
   <item>
-    <title>terraform-aws-modules / terraform-aws-vpc</title>
-    <link>https://github.com/terraform-aws-modules/terraform-aws-vpc</link>
-    <description>Terraform module to create AWS VPC resources 🇺🇦</description>
+    <title>chainguard-images / images</title>
+    <link>https://github.com/chainguard-images/images</link>
+    <description>Public Chainguard Images</description>
+  </item>
+  <item>
+    <title>terraform-aws-modules / terraform-aws-elasticache</title>
+    <link>https://github.com/terraform-aws-modules/terraform-aws-elasticache</link>
+    <description>Terraform module to create AWS ElastiCache resources 🇺🇦</description>
   </item>
   <item>
     <title>cloudposse / terraform-aws-ecs-container-definition</title>
@@ -31,29 +41,19 @@
     <description>Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource</description>
   </item>
   <item>
-    <title>piyushsachdeva / Terraform-Full-Course-Aws</title>
-    <link>https://github.com/piyushsachdeva/Terraform-Full-Course-Aws</link>
-    <description></description>
+    <title>terraform-google-modules / terraform-google-iam</title>
+    <link>https://github.com/terraform-google-modules/terraform-google-iam</link>
+    <description>Manages multiple IAM roles for resources on Google Cloud</description>
   </item>
   <item>
-    <title>cloudposse / terraform-aws-security-group</title>
-    <link>https://github.com/cloudposse/terraform-aws-security-group</link>
-    <description>Terraform module to provision an AWS Security Group</description>
+    <title>terraform-google-modules / terraform-google-cloud-storage</title>
+    <link>https://github.com/terraform-google-modules/terraform-google-cloud-storage</link>
+    <description>Creates one or more Cloud Storage buckets and assigns basic permissions on them to arbitrary users</description>
   </item>
   <item>
-    <title>chainguard-images / images</title>
-    <link>https://github.com/chainguard-images/images</link>
-    <description>Public Chainguard Images</description>
-  </item>
-  <item>
-    <title>LinkedInLearning / learning-terraform-3087701</title>
-    <link>https://github.com/LinkedInLearning/learning-terraform-3087701</link>
-    <description>This repo is for the Linkedin Learning course: Learning Terraform</description>
-  </item>
-  <item>
-    <title>terraform-google-modules / terraform-google-lb-http</title>
-    <link>https://github.com/terraform-google-modules/terraform-google-lb-http</link>
-    <description>Creates a global HTTP load balancer for Compute Engine by using forwarding rules</description>
+    <title>terraform-google-modules / terraform-google-network</title>
+    <link>https://github.com/terraform-google-modules/terraform-google-network</link>
+    <description>Sets up a new VPC network on Google Cloud</description>
   </item>
 </channel>
 </rss>

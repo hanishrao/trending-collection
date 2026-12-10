@@ -4,16 +4,11 @@
   <title>GitHub Hcl Languages Daily Trending</title>
   <description>Daily Trending of Hcl Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Wed, 09 Dec 2026 14:06:39 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 16:18:31 GMT</pubDate>
   <item>
     <title>terraform-google-modules / terraform-google-kubernetes-engine</title>
     <link>https://github.com/terraform-google-modules/terraform-google-kubernetes-engine</link>
     <description>Configures opinionated GKE clusters</description>
-  </item>
-  <item>
-    <title>GoogleCloudPlatform / cloud-foundation-fabric</title>
-    <link>https://github.com/GoogleCloudPlatform/cloud-foundation-fabric</link>
-    <description>End-to-end modular samples and landing zones toolkit for Terraform on GCP.</description>
   </item>
   <item>
     <title>terraform-aws-modules / terraform-aws-vpc</title>
@@ -21,9 +16,9 @@
     <description>Terraform module to create AWS VPC resources 🇺🇦</description>
   </item>
   <item>
-    <title>ministryofjustice / cloud-platform-environments</title>
-    <link>https://github.com/ministryofjustice/cloud-platform-environments</link>
-    <description>Environment configuration for the Cloud Platform</description>
+    <title>GoogleCloudPlatform / cloud-foundation-fabric</title>
+    <link>https://github.com/GoogleCloudPlatform/cloud-foundation-fabric</link>
+    <description>End-to-end modular samples and landing zones toolkit for Terraform on GCP.</description>
   </item>
   <item>
     <title>terraform-aws-modules / terraform-aws-eks</title>
@@ -41,9 +36,14 @@
     <description>Terraform module to convert local and remote YAML configuration templates into Terraform lists and maps</description>
   </item>
   <item>
-    <title>cloudposse / terraform-aws-iam-s3-user</title>
-    <link>https://github.com/cloudposse/terraform-aws-iam-s3-user</link>
-    <description>Terraform module to provision a basic IAM user with permissions to access S3 resources, e.g. to give the user read/write/delete access to the objects in an S3 bucket</description>
+    <title>RaJiska / terraform-aws-fck-nat</title>
+    <link>https://github.com/RaJiska/terraform-aws-fck-nat</link>
+    <description>Terraform module for fck-nat</description>
+  </item>
+  <item>
+    <title>cloudposse / terraform-aws-security-group</title>
+    <link>https://github.com/cloudposse/terraform-aws-security-group</link>
+    <description>Terraform module to provision an AWS Security Group</description>
   </item>
 </channel>
 </rss>

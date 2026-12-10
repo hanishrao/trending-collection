@@ -4,7 +4,12 @@
   <title>GitHub Go Languages Daily Trending</title>
   <description>Daily Trending of Go Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Wed, 09 Dec 2026 14:08:18 GMT</pubDate>
+  <pubDate>Thu, 10 Dec 2026 16:20:53 GMT</pubDate>
+  <item>
+    <title>BaaRai / ARTEX</title>
+    <link>https://github.com/BaaRai/ARTEX</link>
+    <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
+  </item>
   <item>
     <title>jiwoochris / artex-global</title>
     <link>https://github.com/jiwoochris/artex-global</link>
@@ -26,24 +31,19 @@
     <description>why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.</description>
   </item>
   <item>
-    <title>tailscale / tailscale</title>
-    <link>https://github.com/tailscale/tailscale</link>
-    <description>The easiest, most secure way to use WireGuard and 2FA.</description>
-  </item>
-  <item>
     <title>multica-ai / multica</title>
     <link>https://github.com/multica-ai/multica</link>
     <description>The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.</description>
   </item>
   <item>
-    <title>opensandbox-group / OpenSandbox</title>
-    <link>https://github.com/opensandbox-group/OpenSandbox</link>
-    <description>Secure, Fast, and Extensible Sandbox runtime for AI agents.</description>
+    <title>tailscale / tailscale</title>
+    <link>https://github.com/tailscale/tailscale</link>
+    <description>The easiest, most secure way to use WireGuard and 2FA.</description>
   </item>
   <item>
-    <title>BaaRai / ARTEX</title>
-    <link>https://github.com/BaaRai/ARTEX</link>
-    <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
+    <title>alibaba / open-code-review</title>
+    <link>https://github.com/alibaba/open-code-review</link>
+    <description>Secure, fast, efficient, battle-tested at Alibaba&#x27;s scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
   </item>
   <item>
     <title>google-gemini / gemini-api-cli</title>
@@ -51,14 +51,9 @@
     <description>An (experimental) CLI for the Gemini API</description>
   </item>
   <item>
-    <title>agent-substrate / substrate</title>
-    <link>https://github.com/agent-substrate/substrate</link>
-    <description>Agent Substrate: the core system</description>
-  </item>
-  <item>
-    <title>docker / compose</title>
-    <link>https://github.com/docker/compose</link>
-    <description>Define and run multi-container applications with Docker</description>
+    <title>opensandbox-group / OpenSandbox</title>
+    <link>https://github.com/opensandbox-group/OpenSandbox</link>
+    <description>Secure, Fast, and Extensible Sandbox runtime for AI agents.</description>
   </item>
   <item>
     <title>getarcaneapp / arcane</title>
@@ -66,9 +61,24 @@
     <description>Modern Docker Management, Designed for Everyone</description>
   </item>
   <item>
+    <title>docker / compose</title>
+    <link>https://github.com/docker/compose</link>
+    <description>Define and run multi-container applications with Docker</description>
+  </item>
+  <item>
     <title>tailscale / tailcat</title>
     <link>https://github.com/tailscale/tailcat</link>
     <description>like netcat, but over Tailscale&#x27;s data plane, without Tailscale&#x27;s control plane</description>
+  </item>
+  <item>
+    <title>agent-substrate / substrate</title>
+    <link>https://github.com/agent-substrate/substrate</link>
+    <description>Agent Substrate: the core system</description>
+  </item>
+  <item>
+    <title>GopeedLab / gopeed</title>
+    <link>https://github.com/GopeedLab/gopeed</link>
+    <description>A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.</description>
   </item>
   <item>
     <title>netdata / netdata</title>
@@ -76,14 +86,24 @@
     <description>Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations</description>
   </item>
   <item>
+    <title>goharbor / harbor</title>
+    <link>https://github.com/goharbor/harbor</link>
+    <description>Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.</description>
+  </item>
+  <item>
+    <title>juanfont / headscale</title>
+    <link>https://github.com/juanfont/headscale</link>
+    <description>An open source, self-hosted implementation of the Tailscale control server</description>
+  </item>
+  <item>
+    <title>google / agentmesh</title>
+    <link>https://github.com/google/agentmesh</link>
+    <description>Agent Mesh</description>
+  </item>
+  <item>
     <title>RuoJi6 / ARTEX</title>
     <link>https://github.com/RuoJi6/ARTEX</link>
     <description>Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.</description>
-  </item>
-  <item>
-    <title>gitleaks / gitleaks</title>
-    <link>https://github.com/gitleaks/gitleaks</link>
-    <description>Find secrets with Gitleaks 🔑</description>
   </item>
   <item>
     <title>tinygo-org / tinygo</title>
@@ -91,29 +111,9 @@
     <description>Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.</description>
   </item>
   <item>
-    <title>goharbor / harbor</title>
-    <link>https://github.com/goharbor/harbor</link>
-    <description>Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.</description>
-  </item>
-  <item>
-    <title>kagent-dev / kagent</title>
-    <link>https://github.com/kagent-dev/kagent</link>
-    <description>Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord</description>
-  </item>
-  <item>
     <title>avelino / awesome-go</title>
     <link>https://github.com/avelino/awesome-go</link>
     <description>A curated list of awesome Go frameworks, libraries and software</description>
-  </item>
-  <item>
-    <title>moby / moby</title>
-    <link>https://github.com/moby/moby</link>
-    <description>The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems</description>
-  </item>
-  <item>
-    <title>meshery / meshery</title>
-    <link>https://github.com/meshery/meshery</link>
-    <description>Meshery, the cloud native manager</description>
   </item>
 </channel>
 </rss>

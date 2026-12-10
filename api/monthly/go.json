@@ -2,17 +2,27 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 09 Dec 2026 14:08:18 GMT",
+  "pubDate": "Thu, 10 Dec 2026 16:20:53 GMT",
   "items": [
+    {
+      "title": "BaaRai / ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 36250,
+      "forks": 13144,
+      "added_stars": "33,995 stars this month"
+    },
     {
       "title": "jiwoochris / artex-global",
       "url": "https://github.com/jiwoochris/artex-global",
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 6177,
-      "forks": 4481,
-      "added_stars": "3,273 stars this month"
+      "stars": 6227,
+      "forks": 4509,
+      "added_stars": "3,257 stars this month"
     },
     {
       "title": "cli / cli",
@@ -20,9 +30,9 @@
       "description": "GitHub’s official command line tool",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 47633,
-      "forks": 9486,
-      "added_stars": "863 stars this month"
+      "stars": 47638,
+      "forks": 9484,
+      "added_stars": "879 stars this month"
     },
     {
       "title": "grafana / grafana",
@@ -30,9 +40,9 @@
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 78569,
-      "forks": 15114,
-      "added_stars": "1,059 stars this month"
+      "stars": 78578,
+      "forks": 15115,
+      "added_stars": "1,064 stars this month"
     },
     {
       "title": "JuliusBrussee / caveman",
@@ -40,19 +50,9 @@
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 125762,
-      "forks": 7382,
-      "added_stars": "7,845 stars this month"
-    },
-    {
-      "title": "tailscale / tailscale",
-      "url": "https://github.com/tailscale/tailscale",
-      "description": "The easiest, most secure way to use WireGuard and 2FA.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 40626,
-      "forks": 3671,
-      "added_stars": "1,892 stars this month"
+      "stars": 125987,
+      "forks": 7401,
+      "added_stars": "7,755 stars this month"
     },
     {
       "title": "multica-ai / multica",
@@ -60,29 +60,29 @@
       "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 59820,
-      "forks": 7857,
-      "added_stars": "4,515 stars this month"
+      "stars": 60010,
+      "forks": 7878,
+      "added_stars": "4,653 stars this month"
     },
     {
-      "title": "opensandbox-group / OpenSandbox",
-      "url": "https://github.com/opensandbox-group/OpenSandbox",
-      "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
+      "title": "tailscale / tailscale",
+      "url": "https://github.com/tailscale/tailscale",
+      "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 18279,
-      "forks": 1801,
-      "added_stars": "1,638 stars this month"
+      "stars": 40696,
+      "forks": 3677,
+      "added_stars": "1,923 stars this month"
     },
     {
-      "title": "BaaRai / ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "title": "alibaba / open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 35357,
-      "forks": 12776,
-      "added_stars": "33,428 stars this month"
+      "stars": 59167,
+      "forks": 4678,
+      "added_stars": "9,724 stars this month"
     },
     {
       "title": "google-gemini / gemini-api-cli",
@@ -90,29 +90,19 @@
       "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 5034,
-      "forks": 355,
-      "added_stars": "4,549 stars this month"
+      "stars": 5088,
+      "forks": 360,
+      "added_stars": "4,585 stars this month"
     },
     {
-      "title": "agent-substrate / substrate",
-      "url": "https://github.com/agent-substrate/substrate",
-      "description": "Agent Substrate: the core system",
+      "title": "opensandbox-group / OpenSandbox",
+      "url": "https://github.com/opensandbox-group/OpenSandbox",
+      "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 8885,
-      "forks": 1003,
-      "added_stars": "2,691 stars this month"
-    },
-    {
-      "title": "docker / compose",
-      "url": "https://github.com/docker/compose",
-      "description": "Define and run multi-container applications with Docker",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 39329,
-      "forks": 6012,
-      "added_stars": "1,851 stars this month"
+      "stars": 18325,
+      "forks": 1807,
+      "added_stars": "1,520 stars this month"
     },
     {
       "title": "getarcaneapp / arcane",
@@ -120,9 +110,19 @@
       "description": "Modern Docker Management, Designed for Everyone",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 10934,
-      "forks": 526,
-      "added_stars": "2,745 stars this month"
+      "stars": 10963,
+      "forks": 528,
+      "added_stars": "2,748 stars this month"
+    },
+    {
+      "title": "docker / compose",
+      "url": "https://github.com/docker/compose",
+      "description": "Define and run multi-container applications with Docker",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 39247,
+      "forks": 6012,
+      "added_stars": "1,848 stars this month"
     },
     {
       "title": "tailscale / tailcat",
@@ -130,9 +130,29 @@
       "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 12371,
-      "forks": 596,
-      "added_stars": "3,604 stars this month"
+      "stars": 12408,
+      "forks": 598,
+      "added_stars": "3,658 stars this month"
+    },
+    {
+      "title": "agent-substrate / substrate",
+      "url": "https://github.com/agent-substrate/substrate",
+      "description": "Agent Substrate: the core system",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 8924,
+      "forks": 1008,
+      "added_stars": "2,646 stars this month"
+    },
+    {
+      "title": "GopeedLab / gopeed",
+      "url": "https://github.com/GopeedLab/gopeed",
+      "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 29581,
+      "forks": 1948,
+      "added_stars": "2,077 stars this month"
     },
     {
       "title": "netdata / netdata",
@@ -140,39 +160,9 @@
       "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 81847,
-      "forks": 6767,
-      "added_stars": "632 stars this month"
-    },
-    {
-      "title": "RuoJi6 / ARTEX",
-      "url": "https://github.com/RuoJi6/ARTEX",
-      "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3481,
-      "forks": 2030,
-      "added_stars": "2,049 stars this month"
-    },
-    {
-      "title": "gitleaks / gitleaks",
-      "url": "https://github.com/gitleaks/gitleaks",
-      "description": "Find secrets with Gitleaks 🔑",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 31681,
-      "forks": 2469,
-      "added_stars": "940 stars this month"
-    },
-    {
-      "title": "tinygo-org / tinygo",
-      "url": "https://github.com/tinygo-org/tinygo",
-      "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 18207,
-      "forks": 1151,
-      "added_stars": "325 stars this month"
+      "stars": 81852,
+      "forks": 6769,
+      "added_stars": "625 stars this month"
     },
     {
       "title": "goharbor / harbor",
@@ -180,19 +170,49 @@
       "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 30150,
+      "stars": 30149,
       "forks": 5511,
-      "added_stars": "508 stars this month"
+      "added_stars": "510 stars this month"
     },
     {
-      "title": "kagent-dev / kagent",
-      "url": "https://github.com/kagent-dev/kagent",
-      "description": "Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord",
+      "title": "juanfont / headscale",
+      "url": "https://github.com/juanfont/headscale",
+      "description": "An open source, self-hosted implementation of the Tailscale control server",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 4677,
-      "forks": 969,
-      "added_stars": "479 stars this month"
+      "stars": 46748,
+      "forks": 2721,
+      "added_stars": "1,271 stars this month"
+    },
+    {
+      "title": "google / agentmesh",
+      "url": "https://github.com/google/agentmesh",
+      "description": "Agent Mesh",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1916,
+      "forks": 263,
+      "added_stars": "736 stars this month"
+    },
+    {
+      "title": "RuoJi6 / ARTEX",
+      "url": "https://github.com/RuoJi6/ARTEX",
+      "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3591,
+      "forks": 2096,
+      "added_stars": "2,033 stars this month"
+    },
+    {
+      "title": "tinygo-org / tinygo",
+      "url": "https://github.com/tinygo-org/tinygo",
+      "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 18211,
+      "forks": 1152,
+      "added_stars": "328 stars this month"
     },
     {
       "title": "avelino / awesome-go",
@@ -200,29 +220,9 @@
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 198604,
-      "forks": 13920,
-      "added_stars": "6,149 stars this month"
-    },
-    {
-      "title": "moby / moby",
-      "url": "https://github.com/moby/moby",
-      "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 72390,
-      "forks": 19326,
-      "added_stars": "228 stars this month"
-    },
-    {
-      "title": "meshery / meshery",
-      "url": "https://github.com/meshery/meshery",
-      "description": "Meshery, the cloud native manager",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 12455,
-      "forks": 4417,
-      "added_stars": "349 stars this month"
+      "stars": 198791,
+      "forks": 13914,
+      "added_stars": "6,181 stars this month"
     }
   ]
 }
