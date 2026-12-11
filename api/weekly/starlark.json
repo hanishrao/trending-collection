@@ -2,18 +2,8 @@
   "title": "GitHub Starlark Languages Daily Trending",
   "description": "Daily Trending of Starlark Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 10 Dec 2026 16:18:31 GMT",
+  "pubDate": "Fri, 11 Dec 2026 17:32:33 GMT",
   "items": [
-    {
-      "title": "tronbyt / apps",
-      "url": "https://github.com/tronbyt/apps",
-      "description": "Hard Fork of Tidbyt Community Repo",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 71,
-      "forks": 180,
-      "added_stars": "2 stars this week"
-    },
     {
       "title": "bazelbuild / bazel-central-registry",
       "url": "https://github.com/bazelbuild/bazel-central-registry",
@@ -25,14 +15,24 @@
       "added_stars": "0 stars this week"
     },
     {
+      "title": "tronbyt / apps",
+      "url": "https://github.com/tronbyt/apps",
+      "description": "Hard Fork of Tidbyt Community Repo",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 71,
+      "forks": 180,
+      "added_stars": "2 stars this week"
+    },
+    {
       "title": "googleapis / googleapis",
       "url": "https://github.com/googleapis/googleapis",
       "description": "Public interface definitions of Google APIs.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 8859,
+      "stars": 8862,
       "forks": 2642,
-      "added_stars": "11 stars this week"
+      "added_stars": "12 stars this week"
     },
     {
       "title": "uber / hermetic_cc_toolchain",
@@ -45,16 +45,6 @@
       "added_stars": "1 star this week"
     },
     {
-      "title": "bazelbuild / rules_cc",
-      "url": "https://github.com/bazelbuild/rules_cc",
-      "description": "C++ Rules for Bazel",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 253,
-      "forks": 216,
-      "added_stars": "2 stars this week"
-    },
-    {
       "title": "tilt-dev / tilt-extensions",
       "url": "https://github.com/tilt-dev/tilt-extensions",
       "description": "Extensions for Tilt",
@@ -62,6 +52,36 @@
       "languageColor": "#76d275",
       "stars": 244,
       "forks": 196,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "cncf / xds",
+      "url": "https://github.com/cncf/xds",
+      "description": "xDS API Working Group",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 273,
+      "forks": 86,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "bazelbuild / rules_cc",
+      "url": "https://github.com/bazelbuild/rules_cc",
+      "description": "C++ Rules for Bazel",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 253,
+      "forks": 217,
+      "added_stars": "1 star this week"
+    },
+    {
+      "title": "openconfig / gnoi",
+      "url": "https://github.com/openconfig/gnoi",
+      "description": "gRPC Network Operations Interface (gNOI) defines a set of gRPC-based microservices for executing operational commands on network devices.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 196,
+      "forks": 92,
       "added_stars": "0 stars this week"
     },
     {
@@ -75,13 +95,13 @@
       "added_stars": "1 star this week"
     },
     {
-      "title": "cncf / xds",
-      "url": "https://github.com/cncf/xds",
-      "description": "xDS API Working Group",
+      "title": "grpc / grpc-proto",
+      "url": "https://github.com/grpc/grpc-proto",
+      "description": "gRPC-defined protobufs for peripheral services such as health checking, load balancing, etc.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 273,
-      "forks": 86,
+      "stars": 296,
+      "forks": 116,
       "added_stars": "0 stars this week"
     },
     {
@@ -95,43 +115,13 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "openconfig / gnoi",
-      "url": "https://github.com/openconfig/gnoi",
-      "description": "gRPC Network Operations Interface (gNOI) defines a set of gRPC-based microservices for executing operational commands on network devices.",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 196,
-      "forks": 92,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "bazel-contrib / rules_python",
-      "url": "https://github.com/bazel-contrib/rules_python",
-      "description": "Bazel Python Rules",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 695,
-      "forks": 746,
-      "added_stars": "1 star this week"
-    },
-    {
       "title": "bazelbuild / rules_rust",
       "url": "https://github.com/bazelbuild/rules_rust",
       "description": "Rust rules for Bazel",
       "language": "Starlark",
       "languageColor": "#76d275",
       "stars": 858,
-      "forks": 703,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "grpc / grpc-proto",
-      "url": "https://github.com/grpc/grpc-proto",
-      "description": "gRPC-defined protobufs for peripheral services such as health checking, load balancing, etc.",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 296,
-      "forks": 115,
+      "forks": 704,
       "added_stars": "0 stars this week"
     }
   ]

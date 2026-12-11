@@ -4,21 +4,16 @@
   <title>GitHub Swift Languages Daily Trending</title>
   <description>Daily Trending of Swift Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Thu, 10 Dec 2026 16:20:53 GMT</pubDate>
-  <item>
-    <title>apple / container</title>
-    <link>https://github.com/apple/container</link>
-    <description>A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.</description>
-  </item>
-  <item>
-    <title>FrizzleM / SideInstaller</title>
-    <link>https://github.com/FrizzleM/SideInstaller</link>
-    <description>An an app that installs Sidestore on iOS 27, fully on-device</description>
-  </item>
+  <pubDate>Fri, 11 Dec 2026 17:34:55 GMT</pubDate>
   <item>
     <title>swiftlang / swift</title>
     <link>https://github.com/swiftlang/swift</link>
     <description>The Swift Programming Language</description>
+  </item>
+  <item>
+    <title>apple / container</title>
+    <link>https://github.com/apple/container</link>
+    <description>A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.</description>
   </item>
   <item>
     <title>jaywcjlove / awesome-mac</title>
@@ -31,6 +26,11 @@
     <description>A small, fast WebKit browser for macOS, by Office Commun.</description>
   </item>
   <item>
+    <title>FrizzleM / SideInstaller</title>
+    <link>https://github.com/FrizzleM/SideInstaller</link>
+    <description>An an app that installs Sidestore on iOS 27, fully on-device</description>
+  </item>
+  <item>
     <title>exelban / stats</title>
     <link>https://github.com/exelban/stats</link>
     <description>macOS system monitor in your menu bar</description>
@@ -41,9 +41,9 @@
     <description>iOS 27 MobileGestalt editor</description>
   </item>
   <item>
-    <title>fxgl / steamac</title>
-    <link>https://github.com/fxgl/steamac</link>
-    <description>Valve&#x27;s official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound</description>
+    <title>TelegramMessenger / Telegram-iOS</title>
+    <link>https://github.com/TelegramMessenger/Telegram-iOS</link>
+    <description>Telegram-iOS</description>
   </item>
   <item>
     <title>LiveContainer / LiveContainer</title>
@@ -51,34 +51,14 @@
     <description>Run iOS apps without actually installing them!</description>
   </item>
   <item>
+    <title>fxgl / steamac</title>
+    <link>https://github.com/fxgl/steamac</link>
+    <description>Valve&#x27;s official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound</description>
+  </item>
+  <item>
     <title>slopus / happy</title>
     <link>https://github.com/slopus/happy</link>
     <description>Orchestrate Claude, Codex and Grok in one app. Open-source (MIT), reuses the subscriptions you already pay for.</description>
-  </item>
-  <item>
-    <title>TelegramMessenger / Telegram-iOS</title>
-    <link>https://github.com/TelegramMessenger/Telegram-iOS</link>
-    <description>Telegram-iOS</description>
-  </item>
-  <item>
-    <title>momenbasel / PureMac</title>
-    <link>https://github.com/momenbasel/PureMac</link>
-    <description>Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.</description>
-  </item>
-  <item>
-    <title>maxgoedjen / secretive</title>
-    <link>https://github.com/maxgoedjen/secretive</link>
-    <description>Protect your SSH keys with your Mac&#x27;s Secure Enclave</description>
-  </item>
-  <item>
-    <title>suversal / WrapPin</title>
-    <link>https://github.com/suversal/WrapPin</link>
-    <description>iOS 27+ 本机虚拟定位与步行路线测试工具</description>
-  </item>
-  <item>
-    <title>claration / feather</title>
-    <link>https://github.com/claration/feather</link>
-    <description>Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.</description>
   </item>
   <item>
     <title>osaurus-ai / osaurus</title>
@@ -86,9 +66,34 @@
     <description>Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.</description>
   </item>
   <item>
+    <title>suversal / WrapPin</title>
+    <link>https://github.com/suversal/WrapPin</link>
+    <description>iOS 27+ 本机虚拟定位与步行路线测试工具</description>
+  </item>
+  <item>
+    <title>maxgoedjen / secretive</title>
+    <link>https://github.com/maxgoedjen/secretive</link>
+    <description>Protect your SSH keys with your Mac&#x27;s Secure Enclave</description>
+  </item>
+  <item>
+    <title>momenbasel / PureMac</title>
+    <link>https://github.com/momenbasel/PureMac</link>
+    <description>Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode/Homebrew/system cache cleanup. MIT licensed.</description>
+  </item>
+  <item>
     <title>Aidoku / Aidoku</title>
     <link>https://github.com/Aidoku/Aidoku</link>
     <description>Manga reading app for iOS, iPadOS, and macOS</description>
+  </item>
+  <item>
+    <title>claration / feather</title>
+    <link>https://github.com/claration/feather</link>
+    <description>Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.</description>
+  </item>
+  <item>
+    <title>frankea / Whisky</title>
+    <link>https://github.com/frankea/Whisky</link>
+    <description>Active community fork of the archived whisky-app/whisky — a modern Wine wrapper for macOS built with SwiftUI</description>
   </item>
 </channel>
 </rss>

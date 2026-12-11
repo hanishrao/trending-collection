@@ -2,7 +2,7 @@
   "title": "GitHub Scala Languages Daily Trending",
   "description": "Daily Trending of Scala Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 10 Dec 2026 16:18:31 GMT",
+  "pubDate": "Fri, 11 Dec 2026 17:32:33 GMT",
   "items": [
     {
       "title": "apache / spark",
@@ -10,9 +10,9 @@
       "description": "Apache Spark - A unified analytics engine for large-scale data processing",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 44757,
-      "forks": 29556,
-      "added_stars": "83 stars this week"
+      "stars": 44764,
+      "forks": 29555,
+      "added_stars": "84 stars this week"
     },
     {
       "title": "lichess-org / lila",
@@ -20,9 +20,9 @@
       "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 19109,
+      "stars": 19112,
       "forks": 2839,
-      "added_stars": "51 stars this week"
+      "added_stars": "48 stars this week"
     },
     {
       "title": "llm4s / llm4s",
@@ -30,9 +30,29 @@
       "description": "Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and MCP",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 290,
-      "forks": 166,
+      "stars": 291,
+      "forks": 171,
       "added_stars": "7 stars this week"
+    },
+    {
+      "title": "delta-io / delta",
+      "url": "https://github.com/delta-io/delta",
+      "description": "An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 9103,
+      "forks": 2237,
+      "added_stars": "9 stars this week"
+    },
+    {
+      "title": "apache / kyuubi",
+      "url": "https://github.com/apache/kyuubi",
+      "description": "Apache Kyuubi is a distributed and multi-tenant gateway to provide serverless SQL on data warehouses and lakehouses.",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 2381,
+      "forks": 1047,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "JohnSnowLabs / spark-nlp",
@@ -45,16 +65,6 @@
       "added_stars": "6 stars this week"
     },
     {
-      "title": "delta-io / delta",
-      "url": "https://github.com/delta-io/delta",
-      "description": "An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 9099,
-      "forks": 2237,
-      "added_stars": "9 stars this week"
-    },
-    {
       "title": "wvlet / wvlet",
       "url": "https://github.com/wvlet/wvlet",
       "description": "Wvlet: a flow-style query language that compiles to SQL for DuckDB, Trino, Snowflake, and Hive. Easy for humans and AI agents to read and edit.",
@@ -62,7 +72,7 @@
       "languageColor": "#c22d40",
       "stars": 165,
       "forks": 14,
-      "added_stars": "2 stars this week"
+      "added_stars": "1 star this week"
     },
     {
       "title": "ucb-bar / berkeley-hardfloat",
@@ -72,26 +82,36 @@
       "languageColor": "#c22d40",
       "stars": 401,
       "forks": 109,
+      "added_stars": "1 star this week"
+    },
+    {
+      "title": "OpenXiangShan / XiangShan",
+      "url": "https://github.com/OpenXiangShan/XiangShan",
+      "description": "Open-source high-performance RISC-V processor",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 7465,
+      "forks": 998,
+      "added_stars": "16 stars this week"
+    },
+    {
+      "title": "NVIDIA / cudf-spark",
+      "url": "https://github.com/NVIDIA/cudf-spark",
+      "description": "NVIDIA cuDF for Apache Spark plugin - accelerate Apache Spark with GPUs",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 1023,
+      "forks": 350,
       "added_stars": "2 stars this week"
     },
     {
-      "title": "scala-native / scala-native",
-      "url": "https://github.com/scala-native/scala-native",
-      "description": "Your favorite language gets closer to bare metal.",
+      "title": "canton-network / splice",
+      "url": "https://github.com/canton-network/splice",
+      "description": "Splice repository",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 4716,
-      "forks": 412,
-      "added_stars": "3 stars this week"
-    },
-    {
-      "title": "starlake-ai / qod",
-      "url": "https://github.com/starlake-ai/qod",
-      "description": "Production-grade SQL gateway in front of DuckDB Quack + DuckLake + Iceberg. Multi-tenant pools, pluggable auth (DB/JWT/OIDC), table-level ACLs, role-aware routing, and a live admin console",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 163,
-      "forks": 17,
+      "stars": 127,
+      "forks": 140,
       "added_stars": "2 stars this week"
     },
     {
@@ -105,34 +125,24 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "digital-asset / canton",
-      "url": "https://github.com/digital-asset/canton",
-      "description": "Global Workflow Composition that is Scalable, Secure, and GDPR-compliant",
+      "title": "starlake-ai / qod",
+      "url": "https://github.com/starlake-ai/qod",
+      "description": "Production-grade SQL gateway in front of DuckDB Quack + DuckLake + Iceberg. Multi-tenant pools, pluggable auth (DB/JWT/OIDC), table-level ACLs, role-aware routing, and a live admin console",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 161,
-      "forks": 68,
-      "added_stars": "4 stars this week"
+      "stars": 163,
+      "forks": 17,
+      "added_stars": "2 stars this week"
     },
     {
-      "title": "joernio / joern",
-      "url": "https://github.com/joernio/joern",
-      "description": "Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc",
+      "title": "zio / zio",
+      "url": "https://github.com/zio/zio",
+      "description": "ZIO — A type-safe, composable library for async and concurrent programming in Scala",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 3703,
-      "forks": 480,
-      "added_stars": "18 stars this week"
-    },
-    {
-      "title": "NotProtonNot / NotProton",
-      "url": "https://github.com/NotProtonNot/NotProton",
-      "description": "Steam Play for macOS",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 2969,
-      "forks": 172,
-      "added_stars": "60 stars this week"
+      "stars": 4442,
+      "forks": 1601,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "microsoft / SynapseML",
@@ -145,44 +155,44 @@
       "added_stars": "2 stars this week"
     },
     {
-      "title": "apache / kyuubi",
-      "url": "https://github.com/apache/kyuubi",
-      "description": "Apache Kyuubi is a distributed and multi-tenant gateway to provide serverless SQL on data warehouses and lakehouses.",
+      "title": "joernio / joern",
+      "url": "https://github.com/joernio/joern",
+      "description": "Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 2382,
-      "forks": 1045,
-      "added_stars": "0 stars this week"
+      "stars": 3707,
+      "forks": 480,
+      "added_stars": "16 stars this week"
     },
     {
-      "title": "chipsalliance / chisel",
-      "url": "https://github.com/chipsalliance/chisel",
-      "description": "Chisel: A Modern Hardware Design Language",
+      "title": "scalameta / metals",
+      "url": "https://github.com/scalameta/metals",
+      "description": "Scala language server with rich IDE features 🚀",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 4851,
-      "forks": 669,
-      "added_stars": "5 stars this week"
-    },
-    {
-      "title": "com-lihaoyi / mill",
-      "url": "https://github.com/com-lihaoyi/mill",
-      "description": "A better build tool for Java, Scala and Kotlin: Simpler than Maven, easier than Gradle, with 3-7x faster dev workflows than other JVM build tools",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 2810,
-      "forks": 451,
+      "stars": 2350,
+      "forks": 461,
       "added_stars": "1 star this week"
     },
     {
-      "title": "canton-network / splice",
-      "url": "https://github.com/canton-network/splice",
-      "description": "Splice repository",
+      "title": "apache / gluten",
+      "url": "https://github.com/apache/gluten",
+      "description": "Gluten is a middle layer responsible for offloading JVM-based SQL engines' execution to native engines.",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 127,
-      "forks": 140,
-      "added_stars": "2 stars this week"
+      "stars": 1637,
+      "forks": 694,
+      "added_stars": "3 stars this week"
+    },
+    {
+      "title": "guardian / grid",
+      "url": "https://github.com/guardian/grid",
+      "description": "The Guardian’s image management system",
+      "language": "Scala",
+      "languageColor": "#c22d40",
+      "stars": 1460,
+      "forks": 122,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "apache / carbondata",
@@ -195,44 +205,34 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "zio / zio",
-      "url": "https://github.com/zio/zio",
-      "description": "ZIO — A type-safe, composable library for async and concurrent programming in Scala",
+      "title": "chipsalliance / chisel",
+      "url": "https://github.com/chipsalliance/chisel",
+      "description": "Chisel: A Modern Hardware Design Language",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 4441,
-      "forks": 1601,
-      "added_stars": "0 stars this week"
+      "stars": 4852,
+      "forks": 669,
+      "added_stars": "5 stars this week"
     },
     {
-      "title": "OpenXiangShan / XiangShan",
-      "url": "https://github.com/OpenXiangShan/XiangShan",
-      "description": "Open-source high-performance RISC-V processor",
+      "title": "ucb-bar / chipyard",
+      "url": "https://github.com/ucb-bar/chipyard",
+      "description": "An Agile RISC-V SoC Design Framework with in-order cores, out-of-order cores, accelerators, and more",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 7462,
-      "forks": 999,
-      "added_stars": "16 stars this week"
+      "stars": 2487,
+      "forks": 957,
+      "added_stars": "6 stars this week"
     },
     {
-      "title": "apache / datafusion-comet",
-      "url": "https://github.com/apache/datafusion-comet",
-      "description": "Apache DataFusion Comet Spark Accelerator",
+      "title": "akka / akka-core",
+      "url": "https://github.com/akka/akka-core",
+      "description": "A platform to build and run apps that are elastic, agile, and resilient. SDK, libraries, and hosted environments.",
       "language": "Scala",
       "languageColor": "#c22d40",
-      "stars": 1333,
-      "forks": 430,
-      "added_stars": "2 stars this week"
-    },
-    {
-      "title": "twitter / the-algorithm",
-      "url": "https://github.com/twitter/the-algorithm",
-      "description": "Source code for the X Recommendation Algorithm",
-      "language": "Scala",
-      "languageColor": "#c22d40",
-      "stars": 74136,
-      "forks": 13212,
-      "added_stars": "29 stars this week"
+      "stars": 13297,
+      "forks": 3526,
+      "added_stars": "5 stars this week"
     }
   ]
 }
