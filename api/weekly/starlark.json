@@ -2,27 +2,17 @@
   "title": "GitHub Starlark Languages Daily Trending",
   "description": "Daily Trending of Starlark Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 11 Dec 2026 17:32:33 GMT",
+  "pubDate": "Sat, 12 Dec 2026 16:24:24 GMT",
   "items": [
-    {
-      "title": "bazelbuild / bazel-central-registry",
-      "url": "https://github.com/bazelbuild/bazel-central-registry",
-      "description": "The central registry of Bazel modules for the Bzlmod external dependency system.",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 404,
-      "forks": 1003,
-      "added_stars": "0 stars this week"
-    },
     {
       "title": "tronbyt / apps",
       "url": "https://github.com/tronbyt/apps",
       "description": "Hard Fork of Tidbyt Community Repo",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 71,
-      "forks": 180,
-      "added_stars": "2 stars this week"
+      "stars": 72,
+      "forks": 181,
+      "added_stars": "3 stars this week"
     },
     {
       "title": "googleapis / googleapis",
@@ -32,7 +22,17 @@
       "languageColor": "#76d275",
       "stars": 8862,
       "forks": 2642,
-      "added_stars": "12 stars this week"
+      "added_stars": "11 stars this week"
+    },
+    {
+      "title": "bazelbuild / bazel-central-registry",
+      "url": "https://github.com/bazelbuild/bazel-central-registry",
+      "description": "The central registry of Bazel modules for the Bzlmod external dependency system.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 404,
+      "forks": 1005,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "uber / hermetic_cc_toolchain",
@@ -40,7 +40,7 @@
       "description": "Bazel C/C++ toolchain for cross-compiling C/C++ programs",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 408,
+      "stars": 406,
       "forks": 95,
       "added_stars": "1 star this week"
     },
@@ -75,6 +75,16 @@
       "added_stars": "1 star this week"
     },
     {
+      "title": "bazelbuild / rules_swift",
+      "url": "https://github.com/bazelbuild/rules_swift",
+      "description": "Bazel rules to build Swift on Apple and Linux platforms",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 357,
+      "forks": 186,
+      "added_stars": "0 stars this week"
+    },
+    {
       "title": "openconfig / gnoi",
       "url": "https://github.com/openconfig/gnoi",
       "description": "gRPC Network Operations Interface (gNOI) defines a set of gRPC-based microservices for executing operational commands on network devices.",
@@ -85,14 +95,14 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "bazelbuild / rules_swift",
-      "url": "https://github.com/bazelbuild/rules_swift",
-      "description": "Bazel rules to build Swift on Apple and Linux platforms",
+      "title": "bazelbuild / rules_rust",
+      "url": "https://github.com/bazelbuild/rules_rust",
+      "description": "Rust rules for Bazel",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 357,
-      "forks": 186,
-      "added_stars": "1 star this week"
+      "stars": 858,
+      "forks": 705,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "grpc / grpc-proto",
@@ -112,16 +122,6 @@
       "languageColor": "#76d275",
       "stars": 487,
       "forks": 360,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "bazelbuild / rules_rust",
-      "url": "https://github.com/bazelbuild/rules_rust",
-      "description": "Rust rules for Bazel",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 858,
-      "forks": 704,
       "added_stars": "0 stars this week"
     }
   ]

@@ -2,7 +2,7 @@
   "title": "GitHub Nix Languages Daily Trending",
   "description": "Daily Trending of Nix Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 11 Dec 2026 17:34:55 GMT",
+  "pubDate": "Sat, 12 Dec 2026 16:26:33 GMT",
   "items": [
     {
       "title": "NixOS / nixpkgs",
@@ -10,9 +10,9 @@
       "description": "Nix Packages collection & NixOS",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 27138,
-      "forks": 21039,
-      "added_stars": "379 stars this month"
+      "stars": 27142,
+      "forks": 21057,
+      "added_stars": "373 stars this month"
     },
     {
       "title": "nix-community / home-manager",
@@ -21,8 +21,18 @@
       "language": "Nix",
       "languageColor": "#7e7eff",
       "stars": 10619,
-      "forks": 2540,
-      "added_stars": "122 stars this month"
+      "forks": 2542,
+      "added_stars": "126 stars this month"
+    },
+    {
+      "title": "nix-community / nixos-apple-silicon",
+      "url": "https://github.com/nix-community/nixos-apple-silicon",
+      "description": "Resources to install NixOS bare metal on Apple Silicon Macs [maintainers=@tpwrules,@flokli,@yuyuyureka]",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 1743,
+      "forks": 179,
+      "added_stars": "30 stars this month"
     },
     {
       "title": "Mic92 / sops-nix",
@@ -30,9 +40,9 @@
       "description": "Atomic secret provisioning for NixOS based on sops",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 3338,
-      "forks": 249,
-      "added_stars": "80 stars this month"
+      "stars": 3340,
+      "forks": 250,
+      "added_stars": "77 stars this month"
     },
     {
       "title": "nix-darwin / nix-darwin",
@@ -40,19 +50,9 @@
       "description": "Manage your macOS using Nix",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 6136,
-      "forks": 683,
+      "stars": 6141,
+      "forks": 686,
       "added_stars": "81 stars this month"
-    },
-    {
-      "title": "NixOS / nixos-hardware",
-      "url": "https://github.com/NixOS/nixos-hardware",
-      "description": "A collection of NixOS modules covering hardware quirks.",
-      "language": "Nix",
-      "languageColor": "#7e7eff",
-      "stars": 3383,
-      "forks": 1016,
-      "added_stars": "27 stars this month"
     },
     {
       "title": "nix-community / disko",
@@ -60,9 +60,29 @@
       "description": "Declarative disk partitioning and formatting using nix [maintainers=@lassulus @Enzime @iFreilicht @Mic92 @phaer]",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 3482,
+      "stars": 3485,
       "forks": 349,
-      "added_stars": "58 stars this month"
+      "added_stars": "55 stars this month"
+    },
+    {
+      "title": "numtide / llm-agents.nix",
+      "url": "https://github.com/numtide/llm-agents.nix",
+      "description": "Nix packages for AI coding agents and development tools. Automatically updated daily.",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 2401,
+      "forks": 359,
+      "added_stars": "131 stars this month"
+    },
+    {
+      "title": "NixOS / nixos-hardware",
+      "url": "https://github.com/NixOS/nixos-hardware",
+      "description": "A collection of NixOS modules covering hardware quirks.",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 3382,
+      "forks": 1017,
+      "added_stars": "27 stars this month"
     },
     {
       "title": "supabase / postgres",
@@ -75,32 +95,12 @@
       "added_stars": "8 stars this month"
     },
     {
-      "title": "numtide / llm-agents.nix",
-      "url": "https://github.com/numtide/llm-agents.nix",
-      "description": "Nix packages for AI coding agents and development tools. Automatically updated daily.",
-      "language": "Nix",
-      "languageColor": "#7e7eff",
-      "stars": 2396,
-      "forks": 357,
-      "added_stars": "129 stars this month"
-    },
-    {
-      "title": "graham33 / nixos-dgx-spark",
-      "url": "https://github.com/graham33/nixos-dgx-spark",
-      "description": "Use Nix and NixOS on your DGX Spark!",
-      "language": "Nix",
-      "languageColor": "#7e7eff",
-      "stars": 230,
-      "forks": 16,
-      "added_stars": "6 stars this month"
-    },
-    {
       "title": "microvm-nix / microvm.nix",
       "url": "https://github.com/microvm-nix/microvm.nix",
       "description": "NixOS MicroVMs",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 3148,
+      "stars": 3150,
       "forks": 251,
       "added_stars": "69 stars this month"
     }

@@ -2,8 +2,18 @@
   "title": "GitHub Emacs-lisp Languages Daily Trending",
   "description": "Daily Trending of Emacs-lisp Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 11 Dec 2026 17:32:33 GMT",
+  "pubDate": "Sat, 12 Dec 2026 16:24:24 GMT",
   "items": [
+    {
+      "title": "google / styleguide",
+      "url": "https://github.com/google/styleguide",
+      "description": "Style guides for Google-originated open-source projects",
+      "language": "Emacs Lisp",
+      "languageColor": "#c065db",
+      "stars": 39940,
+      "forks": 12910,
+      "added_stars": "49 stars this week"
+    },
     {
       "title": "melpa / melpa",
       "url": "https://github.com/melpa/melpa",
@@ -15,24 +25,14 @@
       "added_stars": "2 stars this week"
     },
     {
-      "title": "google / styleguide",
-      "url": "https://github.com/google/styleguide",
-      "description": "Style guides for Google-originated open-source projects",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": 39937,
-      "forks": 12912,
-      "added_stars": "44 stars this week"
-    },
-    {
       "title": "google-coral / coralnpu",
       "url": "https://github.com/google-coral/coralnpu",
       "description": "A machine learning accelerator core designed for energy-efficient AI at the edge.",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": 2750,
+      "stars": 2751,
       "forks": 392,
-      "added_stars": "14 stars this week"
+      "added_stars": "13 stars this week"
     },
     {
       "title": "xenodium / agent-shell",
@@ -40,19 +40,9 @@
       "description": "Brings your favorite AI agents to Emacs, keeping you at home: familiar buffers and bindings, no terminal emulation. Powered by ACP.",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": 2144,
+      "stars": 2147,
       "forks": 278,
-      "added_stars": "14 stars this week"
-    },
-    {
-      "title": "doomemacs / core",
-      "url": "https://github.com/doomemacs/core",
-      "description": "An Emacs framework for the stubborn martian hacker",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": 22858,
-      "forks": 3135,
-      "added_stars": "15 stars this week"
+      "added_stars": "12 stars this week"
     },
     {
       "title": "magit / magit",
@@ -60,9 +50,29 @@
       "description": "It's Magit! A Git Porcelain inside Emacs.",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": 7267,
-      "forks": 881,
-      "added_stars": "5 stars this week"
+      "stars": 7268,
+      "forks": 882,
+      "added_stars": "4 stars this week"
+    },
+    {
+      "title": "doomemacs / core",
+      "url": "https://github.com/doomemacs/core",
+      "description": "An Emacs framework for the stubborn martian hacker",
+      "language": "Emacs Lisp",
+      "languageColor": "#c065db",
+      "stars": 22863,
+      "forks": 3136,
+      "added_stars": "14 stars this week"
+    },
+    {
+      "title": "emacs-lsp / lsp-mode",
+      "url": "https://github.com/emacs-lsp/lsp-mode",
+      "description": "Emacs client/library for the Language Server Protocol",
+      "language": "Emacs Lisp",
+      "languageColor": "#c065db",
+      "stars": 5143,
+      "forks": 988,
+      "added_stars": "7 stars this week"
     }
   ]
 }

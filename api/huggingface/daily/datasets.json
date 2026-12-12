@@ -1,7 +1,7 @@
 {
   "title": "Hugging Face Trending Datasets",
   "source": "https://huggingface.co/datasets?sort=trending",
-  "updated_at": "2026-12-11T17:27:47.859356+00:00",
+  "updated_at": "2026-12-12T16:20:03.921263+00:00",
   "ranking": "huggingface_trending_score",
   "download_window_days": 30,
   "items": [
@@ -9,10 +9,10 @@
       "rank": 1,
       "id": "Vyber07/cyber-security",
       "url": "https://huggingface.co/datasets/Vyber07/cyber-security",
-      "downloads_30d": 149041,
-      "downloads_all_time": 174442,
-      "likes": 3114,
-      "trending_score": 264,
+      "downloads_30d": 160401,
+      "downloads_all_time": 187565,
+      "likes": 3206,
+      "trending_score": 263,
       "created_at": "2026-05-30T16:41:46.000Z",
       "last_modified": "2026-08-31T17:57:10.000Z",
       "licenses": [
@@ -56,12 +56,12 @@
       "rank": 2,
       "id": "google/physical-engineerings-last-exam",
       "url": "https://huggingface.co/datasets/google/physical-engineerings-last-exam",
-      "downloads_30d": 948924,
-      "downloads_all_time": 954876,
-      "likes": 541,
-      "trending_score": 112,
+      "downloads_30d": 944098,
+      "downloads_all_time": 986112,
+      "likes": 591,
+      "trending_score": 108,
       "created_at": "2026-10-18T08:54:22.000Z",
-      "last_modified": "2026-11-25T01:51:01.000Z",
+      "last_modified": "2026-12-11T20:11:33.000Z",
       "licenses": [
         "cc-by-4.0"
       ],
@@ -100,46 +100,12 @@
     },
     {
       "rank": 3,
-      "id": "commoncrawl/atlantic-cc-v1.0",
-      "url": "https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0",
-      "downloads_30d": 60616,
-      "downloads_all_time": 60617,
-      "likes": 396,
-      "trending_score": 93,
-      "created_at": "2026-11-04T10:01:17.000Z",
-      "last_modified": "2026-12-11T10:29:23.000Z",
-      "licenses": [
-        "other"
-      ],
-      "tags": [
-        "task_categories:text-generation",
-        "license:other",
-        "size_categories:10B<n<100B",
-        "format:parquet",
-        "modality:tabular",
-        "modality:text",
-        "library:datasets",
-        "library:dask",
-        "library:polars",
-        "library:mlcroissant",
-        "arxiv:2612.02061",
-        "region:us",
-        "common-crawl",
-        "pretraining",
-        "web-text"
-      ],
-      "task_categories": [
-        "text-generation"
-      ]
-    },
-    {
-      "rank": 4,
       "id": "r3nzsec/air-ds-2026-001-artex-mizan-chain",
       "url": "https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain",
-      "downloads_30d": 4895,
-      "downloads_all_time": 4895,
-      "likes": 319,
-      "trending_score": 81,
+      "downloads_30d": 7767,
+      "downloads_all_time": 7767,
+      "likes": 351,
+      "trending_score": 85,
       "created_at": "2026-12-07T12:44:44.000Z",
       "last_modified": "2026-12-08T07:32:50.000Z",
       "licenses": [
@@ -162,12 +128,12 @@
       "task_categories": []
     },
     {
-      "rank": 5,
+      "rank": 4,
       "id": "harness-hub/UltraTerminal",
       "url": "https://huggingface.co/datasets/harness-hub/UltraTerminal",
-      "downloads_30d": 26541,
-      "downloads_all_time": 26541,
-      "likes": 473,
+      "downloads_30d": 29337,
+      "downloads_all_time": 29337,
+      "likes": 508,
       "trending_score": 72,
       "created_at": "2026-11-27T05:34:24.000Z",
       "last_modified": "2026-12-08T15:27:58.000Z",
@@ -202,33 +168,47 @@
       "task_categories": []
     },
     {
-      "rank": 6,
-      "id": "nvidia/simready-assets",
-      "url": "https://huggingface.co/datasets/nvidia/simready-assets",
-      "downloads_30d": 2585472,
-      "downloads_all_time": 4088325,
-      "likes": 2259,
-      "trending_score": 63,
-      "created_at": "2026-06-29T15:38:26.000Z",
-      "last_modified": "2026-12-11T01:12:44.000Z",
+      "rank": 5,
+      "id": "commoncrawl/atlantic-cc-v1.0",
+      "url": "https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0",
+      "downloads_30d": 78632,
+      "downloads_all_time": 78634,
+      "likes": 440,
+      "trending_score": 66,
+      "created_at": "2026-11-04T10:01:17.000Z",
+      "last_modified": "2026-12-11T10:29:23.000Z",
       "licenses": [
-        "cc-by-4.0"
+        "other"
       ],
       "tags": [
-        "license:cc-by-4.0",
+        "task_categories:text-generation",
+        "license:other",
+        "size_categories:10B<n<100B",
+        "format:parquet",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:2612.02061",
         "region:us",
-        "simready"
+        "common-crawl",
+        "pretraining",
+        "web-text"
       ],
-      "task_categories": []
+      "task_categories": [
+        "text-generation"
+      ]
     },
     {
-      "rank": 7,
+      "rank": 6,
       "id": "RPGForgeAI/librivox-character-voices",
       "url": "https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices",
-      "downloads_30d": 5802,
-      "downloads_all_time": 5802,
-      "likes": 358,
-      "trending_score": 58,
+      "downloads_30d": 6532,
+      "downloads_all_time": 6532,
+      "likes": 400,
+      "trending_score": 53,
       "created_at": "2026-12-03T06:24:22.000Z",
       "last_modified": "2026-12-03T19:19:47.000Z",
       "licenses": [
@@ -261,13 +241,33 @@
       ]
     },
     {
+      "rank": 7,
+      "id": "nvidia/simready-assets",
+      "url": "https://huggingface.co/datasets/nvidia/simready-assets",
+      "downloads_30d": 2588787,
+      "downloads_all_time": 4125540,
+      "likes": 2289,
+      "trending_score": 51,
+      "created_at": "2026-06-29T15:38:26.000Z",
+      "last_modified": "2026-12-11T21:46:20.000Z",
+      "licenses": [
+        "cc-by-4.0"
+      ],
+      "tags": [
+        "license:cc-by-4.0",
+        "region:us",
+        "simready"
+      ],
+      "task_categories": []
+    },
+    {
       "rank": 8,
       "id": "LumineResearch/Lumine2-data",
       "url": "https://huggingface.co/datasets/LumineResearch/Lumine2-data",
-      "downloads_30d": 46330,
-      "downloads_all_time": 46330,
-      "likes": 451,
-      "trending_score": 40,
+      "downloads_30d": 49548,
+      "downloads_all_time": 49548,
+      "likes": 480,
+      "trending_score": 37,
       "created_at": "2026-11-30T20:36:00.000Z",
       "last_modified": "2026-12-02T05:58:21.000Z",
       "licenses": [
@@ -296,10 +296,10 @@
       "rank": 9,
       "id": "liumindmind/Fable-Kawaii-3D-ThreeJS",
       "url": "https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS",
-      "downloads_30d": 38347,
-      "downloads_all_time": 38347,
-      "likes": 421,
-      "trending_score": 35,
+      "downloads_30d": 39366,
+      "downloads_all_time": 39366,
+      "likes": 444,
+      "trending_score": 32,
       "created_at": "2026-11-29T01:52:26.000Z",
       "last_modified": "2026-11-30T13:38:25.000Z",
       "licenses": [
@@ -341,10 +341,10 @@
       "rank": 10,
       "id": "ArnieRamesh/CounterStrike-Dataset",
       "url": "https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset",
-      "downloads_30d": 47798,
-      "downloads_all_time": 47826,
-      "likes": 419,
-      "trending_score": 33,
+      "downloads_30d": 50878,
+      "downloads_all_time": 50907,
+      "likes": 449,
+      "trending_score": 29,
       "created_at": "2026-11-07T10:49:32.000Z",
       "last_modified": "2026-12-03T09:04:53.000Z",
       "licenses": [
@@ -388,10 +388,10 @@
       "rank": 11,
       "id": "AmphionLive/EmiliaDuplex",
       "url": "https://huggingface.co/datasets/AmphionLive/EmiliaDuplex",
-      "downloads_30d": 37385,
-      "downloads_all_time": 37385,
-      "likes": 209,
-      "trending_score": 27,
+      "downloads_30d": 59868,
+      "downloads_all_time": 59868,
+      "likes": 236,
+      "trending_score": 28,
       "created_at": "2026-12-07T16:13:06.000Z",
       "last_modified": "2026-12-11T03:02:52.000Z",
       "licenses": [
@@ -432,10 +432,10 @@
       "rank": 12,
       "id": "weightspacelabs/theta-embeddings",
       "url": "https://huggingface.co/datasets/weightspacelabs/theta-embeddings",
-      "downloads_30d": 796,
-      "downloads_all_time": 796,
-      "likes": 191,
-      "trending_score": 26,
+      "downloads_30d": 886,
+      "downloads_all_time": 886,
+      "likes": 235,
+      "trending_score": 27,
       "created_at": "2026-12-03T18:41:53.000Z",
       "last_modified": "2026-12-03T18:41:54.000Z",
       "licenses": [
@@ -467,10 +467,10 @@
       "rank": 13,
       "id": "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
       "url": "https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
-      "downloads_30d": 4373,
-      "downloads_all_time": 17547,
-      "likes": 861,
-      "trending_score": 22,
+      "downloads_30d": 4370,
+      "downloads_all_time": 17700,
+      "likes": 896,
+      "trending_score": 24,
       "created_at": "2026-09-02T12:52:47.000Z",
       "last_modified": "2026-10-10T12:16:08.000Z",
       "licenses": [
@@ -522,56 +522,12 @@
     },
     {
       "rank": 14,
-      "id": "nvidia/USDCraft-Daily-10K",
-      "url": "https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K",
-      "downloads_30d": 201966,
-      "downloads_all_time": 201966,
-      "likes": 365,
-      "trending_score": 21,
-      "created_at": "2026-11-27T03:54:57.000Z",
-      "last_modified": "2026-12-11T09:32:29.000Z",
-      "licenses": [
-        "apache-2.0"
-      ],
-      "tags": [
-        "task_categories:robotics",
-        "license:apache-2.0",
-        "size_categories:1K<n<10K",
-        "format:csv",
-        "modality:3d",
-        "modality:image",
-        "modality:tabular",
-        "modality:text",
-        "library:datasets",
-        "library:pandas",
-        "library:polars",
-        "library:mlcroissant",
-        "arxiv:2612.03411",
-        "region:us",
-        "usd",
-        "openusd",
-        "isaac-sim",
-        "physx",
-        "simulation",
-        "deformable-objects",
-        "cloth",
-        "soft-body",
-        "3d",
-        "synthetic",
-        "simready"
-      ],
-      "task_categories": [
-        "robotics"
-      ]
-    },
-    {
-      "rank": 15,
       "id": "harness-hub/UltraCyber",
       "url": "https://huggingface.co/datasets/harness-hub/UltraCyber",
-      "downloads_30d": 2654,
-      "downloads_all_time": 2654,
-      "likes": 246,
-      "trending_score": 19,
+      "downloads_30d": 3115,
+      "downloads_all_time": 3115,
+      "likes": 276,
+      "trending_score": 22,
       "created_at": "2026-12-02T10:20:14.000Z",
       "last_modified": "2026-12-08T07:41:03.000Z",
       "licenses": [
@@ -600,12 +556,40 @@
       "task_categories": []
     },
     {
+      "rank": 15,
+      "id": "AxiomicLabs/DCLM-X",
+      "url": "https://huggingface.co/datasets/AxiomicLabs/DCLM-X",
+      "downloads_30d": 1409,
+      "downloads_all_time": 1409,
+      "likes": 132,
+      "trending_score": 18,
+      "created_at": "2026-12-05T04:06:10.000Z",
+      "last_modified": "2026-12-06T00:57:39.000Z",
+      "licenses": [
+        "other"
+      ],
+      "tags": [
+        "language:en",
+        "license:other",
+        "size_categories:10M<n<100M",
+        "format:parquet",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "task_categories": []
+    },
+    {
       "rank": 16,
       "id": "actava/verticalexploit",
       "url": "https://huggingface.co/datasets/actava/verticalexploit",
-      "downloads_30d": 4240,
-      "downloads_all_time": 4240,
-      "likes": 222,
+      "downloads_30d": 5532,
+      "downloads_all_time": 5532,
+      "likes": 258,
       "trending_score": 17,
       "created_at": "2026-11-24T07:22:01.000Z",
       "last_modified": "2026-12-08T06:08:51.000Z",
@@ -645,9 +629,9 @@
       "rank": 17,
       "id": "markov-ai/cad-1000-hours",
       "url": "https://huggingface.co/datasets/markov-ai/cad-1000-hours",
-      "downloads_30d": 79320,
-      "downloads_all_time": 482898,
-      "likes": 798,
+      "downloads_30d": 82437,
+      "downloads_all_time": 490006,
+      "likes": 827,
       "trending_score": 16,
       "created_at": "2026-08-21T10:31:39.000Z",
       "last_modified": "2026-11-08T20:06:37.000Z",
@@ -664,21 +648,66 @@
     },
     {
       "rank": 18,
-      "id": "AxiomicLabs/DCLM-X",
-      "url": "https://huggingface.co/datasets/AxiomicLabs/DCLM-X",
-      "downloads_30d": 1245,
-      "downloads_all_time": 1245,
-      "likes": 102,
+      "id": "nvidia/USDCraft-Daily-10K",
+      "url": "https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K",
+      "downloads_30d": 229842,
+      "downloads_all_time": 229842,
+      "likes": 389,
       "trending_score": 16,
-      "created_at": "2026-12-05T04:06:10.000Z",
-      "last_modified": "2026-12-06T00:57:39.000Z",
+      "created_at": "2026-11-27T03:54:57.000Z",
+      "last_modified": "2026-12-11T09:32:29.000Z",
       "licenses": [
-        "other"
+        "apache-2.0"
       ],
       "tags": [
+        "task_categories:robotics",
+        "license:apache-2.0",
+        "size_categories:1K<n<10K",
+        "format:csv",
+        "modality:3d",
+        "modality:image",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:2612.03411",
+        "region:us",
+        "usd",
+        "openusd",
+        "isaac-sim",
+        "physx",
+        "simulation",
+        "deformable-objects",
+        "cloth",
+        "soft-body",
+        "3d",
+        "synthetic",
+        "simready"
+      ],
+      "task_categories": [
+        "robotics"
+      ]
+    },
+    {
+      "rank": 19,
+      "id": "HuggingFaceFW/fineweb",
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb",
+      "downloads_30d": 462877,
+      "downloads_all_time": 11100833,
+      "likes": 3707,
+      "trending_score": 14,
+      "created_at": "2024-04-18T14:33:13.000Z",
+      "last_modified": "2025-07-11T20:16:53.000Z",
+      "licenses": [
+        "odc-by"
+      ],
+      "tags": [
+        "task_categories:text-generation",
         "language:en",
-        "license:other",
-        "size_categories:10M<n<100M",
+        "license:odc-by",
+        "size_categories:10B<n<100B",
         "format:parquet",
         "modality:tabular",
         "modality:text",
@@ -686,18 +715,24 @@
         "library:dask",
         "library:polars",
         "library:mlcroissant",
+        "arxiv:2306.01116",
+        "arxiv:2109.07445",
+        "arxiv:2406.17557",
+        "doi:10.57967/hf/2493",
         "region:us"
       ],
-      "task_categories": []
+      "task_categories": [
+        "text-generation"
+      ]
     },
     {
-      "rank": 19,
+      "rank": 20,
       "id": "TheAgenticDataCompany/open-yap-1k",
       "url": "https://huggingface.co/datasets/TheAgenticDataCompany/open-yap-1k",
-      "downloads_30d": 9007,
-      "downloads_all_time": 22914,
-      "likes": 557,
-      "trending_score": 15,
+      "downloads_30d": 8964,
+      "downloads_all_time": 23112,
+      "likes": 589,
+      "trending_score": 14,
       "created_at": "2026-09-02T09:13:14.000Z",
       "last_modified": "2026-12-05T06:58:12.000Z",
       "licenses": [
@@ -727,41 +762,6 @@
         "audio-to-audio",
         "automatic-speech-recognition",
         "text-to-speech"
-      ]
-    },
-    {
-      "rank": 20,
-      "id": "HuggingFaceFW/fineweb",
-      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb",
-      "downloads_30d": 460778,
-      "downloads_all_time": 11086784,
-      "likes": 3680,
-      "trending_score": 14,
-      "created_at": "2024-04-18T14:33:13.000Z",
-      "last_modified": "2025-07-11T20:16:53.000Z",
-      "licenses": [
-        "odc-by"
-      ],
-      "tags": [
-        "task_categories:text-generation",
-        "language:en",
-        "license:odc-by",
-        "size_categories:10B<n<100B",
-        "format:parquet",
-        "modality:tabular",
-        "modality:text",
-        "library:datasets",
-        "library:dask",
-        "library:polars",
-        "library:mlcroissant",
-        "arxiv:2306.01116",
-        "arxiv:2109.07445",
-        "arxiv:2406.17557",
-        "doi:10.57967/hf/2493",
-        "region:us"
-      ],
-      "task_categories": [
-        "text-generation"
       ]
     }
   ]

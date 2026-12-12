@@ -5,7 +5,7 @@ Discover GitHub repositories, Hugging Face models and datasets worth exploring.
 
 [GitHub](#github) · [Models](#models) · [Datasets](#datasets) · [Analytics](#analytics) · [Archives](#archives) · [API & RSS](#api)
 
-**3,523 GitHub days archived since 2015** · **6 featured languages** · **Daily collection**
+**3,524 GitHub days archived since 2015** · **6 featured languages** · **Daily collection**
 
 Hugging Face history begins with the first saved snapshot. Each source’s collection date appears below.
 
@@ -13,22 +13,22 @@ Hugging Face history begins with the first saved snapshot. Each source’s colle
 
 | Explore | Source freshness | Start here |
 |---|---|---|
-| GitHub | Latest archive: 2026-12-11 | Browse tools and libraries across six featured languages |
-| Hugging Face models | 2026-12-11 17:27 UTC | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| Hugging Face datasets | 2026-12-11 17:27 UTC | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) |
+| GitHub | Latest archive: 2026-12-12 | Browse tools and libraries across six featured languages |
+| Hugging Face models | 2026-12-12 16:20 UTC | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
+| Hugging Face datasets | 2026-12-12 16:20 UTC | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) |
 
 <a id="github"></a>
 
 ## 🔥 Today's Trending · GitHub trending
 
-Archive date: **2026-12-11**. One pick per featured language; expand for the top three.
+Archive date: **2026-12-12**. One pick per featured language; expand for the top three.
 
 | Repository | Language | What it does |
 |---|---|---|
 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE… |
 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust | A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 |
 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | Free, local plugin that keeps tool output out of your coding agent&#x27;s context window. Sandbox and SQLite FTS5… |
-| [weave-os/router](https://github.com/weave-os/router) | Go | Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just… |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Commu… |
 | [xtool-org/xtool](https://github.com/xtool-org/xtool) | Swift | Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS. |
 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts,… |
 
@@ -38,67 +38,67 @@ Archive date: **2026-12-11**. One pick per featured language; expand for the top
 | Repository | Language | What it does |
 |---|---|---|
 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE… |
-| [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | Python | 数字生命卡兹克开源的 AI Skills 合集 &#124; agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-write… |
-| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Python | Hindsight: Agent Memory That Learns |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | The agent that grows with you |
+| [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | Python | Salesforce&#x27;s curated collection of agent skills for building applications. Optimized for Agentforce Vibes, co… |
 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust | A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 |
-| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Rust | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs a… |
-| [ruvnet/RuView](https://github.com/ruvnet/RuView) | Rust | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presenc… |
+| [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | Minecraft 26.3 rewritten in Rust. |
+| [harry0703/MangoDisk](https://github.com/harry0703/MangoDisk) | Rust | Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninst… |
 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | Free, local plugin that keeps tool output out of your coding agent&#x27;s context window. Sandbox and SQLite FTS5… |
 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | JavaScript | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | JavaScript | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
+| [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Commu… |
 | [weave-os/router](https://github.com/weave-os/router) | Go | Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just… |
-| [sundowndev/phoneinfoga](https://github.com/sundowndev/phoneinfoga) | Go | Information gathering framework for phone numbers |
-| [yetone/magpie](https://github.com/yetone/magpie) | Go | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in… |
+| [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX) | Go | Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source… |
 | [xtool-org/xtool](https://github.com/xtool-org/xtool) | Swift | Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS. |
-| [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller) | Swift | An an app that installs Sidestore on iOS 27, fully on-device |
-| [nikitabobko/AeroSpace](https://github.com/nikitabobko/AeroSpace) | Swift | AeroSpace is an i3-like tiling window manager for macOS |
+| [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) | Swift | Run a virtual iPhone on an Apple Silicon Mac. |
+| [coteditor/CotEditor](https://github.com/coteditor/CotEditor) | Swift | Lightweight Plain Text Editor for macOS |
 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts,… |
-| [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | TypeScript | MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | TypeScript | Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own e… |
+| [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | TypeScript | The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into e… |
+| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 &#124; Cross-platform adult content client for images… |
 
 </details>
 
-[Full GitHub day](./2026/2026-12-11.md)
+[Full GitHub day](./2026/2026-12-12.md)
 
 <a id="models"></a>
 
 ## 🤗 Hugging Face models
 
-Collected 2026-12-11 17:27 UTC · Top 20 by Hugging Face trending rank.
+Collected 2026-12-12 16:20 UTC · Top 20 by Hugging Face trending rank.
 
 | Model | Task | Parameters | Downloads · 30d | Likes |
 |---|---|---|---|---|
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | image-text-to-text | 56.8B | 244,580 | 8,398 |
-| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) | image-text-to-text | — | 24,144,575 | 3,365 |
-| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) | image-text-to-text | — | 7,178,563 | 2,901 |
-| [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) | image-text-to-text | — | 2,793,716 | 1,661 |
-| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | image-text-to-text | 3.3B | 36,815 | 3,131 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | image-text-to-text | 56.8B | 269,386 | 8,799 |
+| [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) | image-text-to-text | — | 3,618,347 | 1,887 |
+| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) | image-text-to-text | — | 26,277,564 | 3,536 |
+| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) | image-text-to-text | — | 8,804,525 | 3,207 |
+| [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) | image-to-image | 9.3B | 5,285 | 883 |
 
 <details>
 <summary>Explore all 20 models</summary>
 
 | Model | Task | Parameters | Downloads · 30d | Likes |
 |---|---|---|---|---|
-| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | image-text-to-text | 56.8B | 244,580 | 8,398 |
-| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) | image-text-to-text | — | 24,144,575 | 3,365 |
-| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) | image-text-to-text | — | 7,178,563 | 2,901 |
-| [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) | image-text-to-text | — | 2,793,716 | 1,661 |
-| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | image-text-to-text | 3.3B | 36,815 | 3,131 |
-| [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) | image-to-image | 9.3B | 3,749 | 767 |
-| [CohereLabs/cohere-transcribe-2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) | automatic-speech-recognition | 2.1B | 18,559 | 825 |
-| [Nanbeige/Nanbeige4.3-3B](https://huggingface.co/Nanbeige/Nanbeige4.3-3B) | text-generation | 4.2B | 5,992 | 729 |
-| [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | text-generation | 1.1T | 43,114 | 3,017 |
-| [strata-engine/Qwen4-35B-A3B-Strata](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata) | text-generation | — | 1,458,348 | 875 |
-| [ideogram-ai/Ideogram-4.6-dev-Comfy](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy) | image-to-image | — | 116,145 | 537 |
-| [GensPI/Vidu-S3](https://huggingface.co/GensPI/Vidu-S3) | image-to-video | — | 0 | 562 |
-| [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | image-to-video | — | 3,148,309 | 15,189 |
-| [orcarouter/Qwen4-35B-A3B-abliterated-GGUF](https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF) | text-generation | — | 349,429 | 1,442 |
-| [black-forest-labs/flung-8b](https://huggingface.co/black-forest-labs/flung-8b) | text-generation | 9B | 4,878 | 560 |
-| [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF) | image-text-to-text | — | 4,166,320 | 839 |
-| [jesdga/Qwen4-35B-A3B-Basalt](https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt) | — | — | 3,333,707 | 629 |
-| [sliderforthewin/Looped-Qwen4-35B-A3B](https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B) | — | — | 0 | 505 |
-| [Qwen/Qwen4-35B-A3B-FP8](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) | image-text-to-text | 56.8B | 173,175 | 943 |
-| [openbmb/MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) | text-generation | 15B | 35,308 | 1,242 |
+| [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | image-text-to-text | 56.8B | 269,386 | 8,799 |
+| [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) | image-text-to-text | — | 3,618,347 | 1,887 |
+| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) | image-text-to-text | — | 26,277,564 | 3,536 |
+| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) | image-text-to-text | — | 8,804,525 | 3,207 |
+| [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) | image-to-image | 9.3B | 5,285 | 883 |
+| [CohereLabs/cohere-transcribe-2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) | automatic-speech-recognition | 2.1B | 23,495 | 898 |
+| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | image-text-to-text | 3.3B | 38,963 | 3,185 |
+| [Nanbeige/Nanbeige4.3-3B](https://huggingface.co/Nanbeige/Nanbeige4.3-3B) | text-generation | 4.2B | 8,899 | 1,183 |
+| [ideogram-ai/Ideogram-4.6-dev-Comfy](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy) | image-to-image | — | 226,219 | 684 |
+| [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | text-generation | 1.1T | 48,112 | 3,075 |
+| [GensPI/Vidu-S3](https://huggingface.co/GensPI/Vidu-S3) | image-to-video | — | 0 | 605 |
+| [strata-engine/Qwen4-35B-A3B-Strata](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata) | text-generation | — | 1,617,272 | 927 |
+| [ACE-Music/ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) | text-to-audio | — | 1,251 | 362 |
+| [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | image-to-video | — | 3,191,351 | 15,311 |
+| [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF) | image-text-to-text | — | 4,930,537 | 959 |
+| [sergiogmn/Qwen4-35B-A3B-Cyber-GGUF](https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF) | image-text-to-text | — | 681,873 | 429 |
+| [orcarouter/Qwen4-35B-A3B-abliterated-GGUF](https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF) | text-generation | — | 410,785 | 1,547 |
+| [CohereLabs/cohere-transcribe-2.0-nano](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano) | automatic-speech-recognition | 456M | 18,006 | 475 |
+| [google/magenta-realtime-3](https://huggingface.co/google/magenta-realtime-3) | audio-to-audio | — | 12,992 | 391 |
+| [ukisai/Swift-Qwen4-35B-A3B](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B) | image-text-to-text | 56.8B | 829 | 252 |
 
 </details>
 
@@ -108,70 +108,70 @@ Collected 2026-12-11 17:27 UTC · Top 20 by Hugging Face trending rank.
 | Model | License | Library | Last updated |
 |---|---|---|---|
 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | apache-2.0 | transformers | 2026-12-08 06:25 UTC |
-| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) | apache-2.0 | — | 2026-12-09 11:43 UTC |
-| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) | apache-2.0 | gguf | 2026-12-11 13:44 UTC |
 | [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) | apache-2.0 | gguf | 2026-12-08 09:39 UTC |
-| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | mit | transformers | 2026-12-01 10:09 UTC |
+| [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) | apache-2.0 | — | 2026-12-09 11:43 UTC |
+| [AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF) | apache-2.0 | gguf | 2026-12-11 22:44 UTC |
 | [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) | other | diffusers | 2026-12-09 18:25 UTC |
 | [CohereLabs/cohere-transcribe-2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) | apache-2.0 | transformers | 2026-12-11 13:35 UTC |
+| [baidu/Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) | mit | transformers | 2026-12-01 10:09 UTC |
 | [Nanbeige/Nanbeige4.3-3B](https://huggingface.co/Nanbeige/Nanbeige4.3-3B) | apache-2.0 | transformers | 2026-12-11 05:36 UTC |
-| [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | other | transformers | 2026-12-04 03:30 UTC |
-| [strata-engine/Qwen4-35B-A3B-Strata](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata) | apache-2.0 | — | 2026-12-10 09:05 UTC |
 | [ideogram-ai/Ideogram-4.6-dev-Comfy](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy) | other | diffusion-single-file | 2026-12-09 18:20 UTC |
+| [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | other | transformers | 2026-12-04 03:30 UTC |
 | [GensPI/Vidu-S3](https://huggingface.co/GensPI/Vidu-S3) | other | vidu-s3 | 2026-12-10 12:51 UTC |
+| [strata-engine/Qwen4-35B-A3B-Strata](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata) | apache-2.0 | — | 2026-12-10 09:05 UTC |
+| [ACE-Music/ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) | other | ace-music | 2026-12-12 09:15 UTC |
 | [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | other | diffusion-single-file | 2026-11-26 10:57 UTC |
-| [orcarouter/Qwen4-35B-A3B-abliterated-GGUF](https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF) | apache-2.0 | gguf | 2026-12-09 05:04 UTC |
-| [black-forest-labs/flung-8b](https://huggingface.co/black-forest-labs/flung-8b) | cc-by-nc-4.0 | transformers | 2026-12-04 10:24 UTC |
 | [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF) | apache-2.0 | gguf | 2026-12-11 14:42 UTC |
-| [jesdga/Qwen4-35B-A3B-Basalt](https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt) | apache-2.0 | basalt | 2026-12-09 03:27 UTC |
-| [sliderforthewin/Looped-Qwen4-35B-A3B](https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B) | mit | safetensors | 2026-12-07 22:54 UTC |
-| [Qwen/Qwen4-35B-A3B-FP8](https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8) | apache-2.0 | transformers | 2026-12-08 06:26 UTC |
-| [openbmb/MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) | apache-2.0 | transformers | 2026-12-03 14:02 UTC |
+| [sergiogmn/Qwen4-35B-A3B-Cyber-GGUF](https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF) | apache-2.0 | — | 2026-12-11 09:16 UTC |
+| [orcarouter/Qwen4-35B-A3B-abliterated-GGUF](https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF) | apache-2.0 | gguf | 2026-12-09 05:04 UTC |
+| [CohereLabs/cohere-transcribe-2.0-nano](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano) | apache-2.0 | transformers | 2026-12-11 13:35 UTC |
+| [google/magenta-realtime-3](https://huggingface.co/google/magenta-realtime-3) | cc-by-4.0 | magenta-realtime-3 | 2026-12-07 17:06 UTC |
+| [ukisai/Swift-Qwen4-35B-A3B](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B) | apache-2.0 | transformers | 2026-12-11 19:23 UTC |
 
 </details>
 
-**In this sample:** image-text-to-text: 7 · text-generation: 6 · Unknown: 2 · image-to-image: 2.
+**In this sample:** image-text-to-text: 8 · text-generation: 4 · automatic-speech-recognition: 2 · image-to-image: 2.
 Each model has one task label. Counts describe this collected ranking, not the whole Hub.
 
 <a id="datasets"></a>
 
 ## 🤗 Hugging Face datasets
 
-Collected 2026-12-11 17:27 UTC · Top 20 by Hugging Face trending rank.
+Collected 2026-12-12 16:20 UTC · Top 20 by Hugging Face trending rank.
 
 | Dataset | Category | Downloads · 30d | Likes | License |
 |---|---|---|---|---|
-| [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | text-generation, question-answering | 149,041 | 3,114 | apache-2.0 |
-| [google/physical-engineerings-last-exam](https://huggingface.co/datasets/google/physical-engineerings-last-exam) | text-generation, question-answering | 948,924 | 541 | cc-by-4.0 |
-| [commoncrawl/atlantic-cc-v1.0](https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0) | text-generation | 60,616 | 396 | other |
-| [r3nzsec/air-ds-2026-001-artex-mizan-chain](https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain) | — | 4,895 | 319 | cc-by-nc-4.0 |
-| [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal) | — | 26,541 | 473 | other |
+| [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | text-generation, question-answering | 160,401 | 3,206 | apache-2.0 |
+| [google/physical-engineerings-last-exam](https://huggingface.co/datasets/google/physical-engineerings-last-exam) | text-generation, question-answering | 944,098 | 591 | cc-by-4.0 |
+| [r3nzsec/air-ds-2026-001-artex-mizan-chain](https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain) | — | 7,767 | 351 | cc-by-nc-4.0 |
+| [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal) | — | 29,337 | 508 | other |
+| [commoncrawl/atlantic-cc-v1.0](https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0) | text-generation | 78,632 | 440 | other |
 
 <details>
 <summary>Explore all 20 datasets</summary>
 
 | Dataset | Category | Downloads · 30d | Likes | License |
 |---|---|---|---|---|
-| [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | text-generation, question-answering | 149,041 | 3,114 | apache-2.0 |
-| [google/physical-engineerings-last-exam](https://huggingface.co/datasets/google/physical-engineerings-last-exam) | text-generation, question-answering | 948,924 | 541 | cc-by-4.0 |
-| [commoncrawl/atlantic-cc-v1.0](https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0) | text-generation | 60,616 | 396 | other |
-| [r3nzsec/air-ds-2026-001-artex-mizan-chain](https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain) | — | 4,895 | 319 | cc-by-nc-4.0 |
-| [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal) | — | 26,541 | 473 | other |
-| [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | — | 2,585,472 | 2,259 | cc-by-4.0 |
-| [RPGForgeAI/librivox-character-voices](https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices) | text-to-speech | 5,802 | 358 | cc0-1.0, cc-by-4.0 |
-| [LumineResearch/Lumine2-data](https://huggingface.co/datasets/LumineResearch/Lumine2-data) | — | 46,330 | 451 | cc-by-4.0 |
-| [liumindmind/Fable-Kawaii-3D-ThreeJS](https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS) | text-generation | 38,347 | 421 | mit |
-| [ArnieRamesh/CounterStrike-Dataset](https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset) | reinforcement-learning, image-segm… | 47,798 | 419 | cc-by-nc-4.0 |
-| [AmphionLive/EmiliaDuplex](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex) | audio-to-audio, question-answering | 37,385 | 209 | apache-2.0 |
-| [weightspacelabs/theta-embeddings](https://huggingface.co/datasets/weightspacelabs/theta-embeddings) | feature-extraction | 796 | 191 | mit |
-| [MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x](https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x) | text-generation, question-answering | 4,373 | 861 | apache-2.0 |
-| [nvidia/USDCraft-Daily-10K](https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K) | robotics | 201,966 | 365 | apache-2.0 |
-| [harness-hub/UltraCyber](https://huggingface.co/datasets/harness-hub/UltraCyber) | — | 2,654 | 246 | mit |
-| [actava/verticalexploit](https://huggingface.co/datasets/actava/verticalexploit) | other | 4,240 | 222 | other |
-| [markov-ai/cad-1000-hours](https://huggingface.co/datasets/markov-ai/cad-1000-hours) | — | 79,320 | 798 | cc-by-nc-4.0 |
-| [AxiomicLabs/DCLM-X](https://huggingface.co/datasets/AxiomicLabs/DCLM-X) | — | 1,245 | 102 | other |
-| [TheAgenticDataCompany/open-yap-1k](https://huggingface.co/datasets/TheAgenticDataCompany/open-yap-1k) | audio-to-audio, automatic-speech-r… | 9,007 | 557 | cc-by-4.0 |
-| [HuggingFaceFW/fineweb](https://huggingface.co/datasets/HuggingFaceFW/fineweb) | text-generation | 460,778 | 3,680 | odc-by |
+| [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | text-generation, question-answering | 160,401 | 3,206 | apache-2.0 |
+| [google/physical-engineerings-last-exam](https://huggingface.co/datasets/google/physical-engineerings-last-exam) | text-generation, question-answering | 944,098 | 591 | cc-by-4.0 |
+| [r3nzsec/air-ds-2026-001-artex-mizan-chain](https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain) | — | 7,767 | 351 | cc-by-nc-4.0 |
+| [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal) | — | 29,337 | 508 | other |
+| [commoncrawl/atlantic-cc-v1.0](https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0) | text-generation | 78,632 | 440 | other |
+| [RPGForgeAI/librivox-character-voices](https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices) | text-to-speech | 6,532 | 400 | cc0-1.0, cc-by-4.0 |
+| [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | — | 2,588,787 | 2,289 | cc-by-4.0 |
+| [LumineResearch/Lumine2-data](https://huggingface.co/datasets/LumineResearch/Lumine2-data) | — | 49,548 | 480 | cc-by-4.0 |
+| [liumindmind/Fable-Kawaii-3D-ThreeJS](https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS) | text-generation | 39,366 | 444 | mit |
+| [ArnieRamesh/CounterStrike-Dataset](https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset) | reinforcement-learning, image-segm… | 50,878 | 449 | cc-by-nc-4.0 |
+| [AmphionLive/EmiliaDuplex](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex) | audio-to-audio, question-answering | 59,868 | 236 | apache-2.0 |
+| [weightspacelabs/theta-embeddings](https://huggingface.co/datasets/weightspacelabs/theta-embeddings) | feature-extraction | 886 | 235 | mit |
+| [MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x](https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x) | text-generation, question-answering | 4,370 | 896 | apache-2.0 |
+| [harness-hub/UltraCyber](https://huggingface.co/datasets/harness-hub/UltraCyber) | — | 3,115 | 276 | mit |
+| [AxiomicLabs/DCLM-X](https://huggingface.co/datasets/AxiomicLabs/DCLM-X) | — | 1,409 | 132 | other |
+| [actava/verticalexploit](https://huggingface.co/datasets/actava/verticalexploit) | other | 5,532 | 258 | other |
+| [markov-ai/cad-1000-hours](https://huggingface.co/datasets/markov-ai/cad-1000-hours) | — | 82,437 | 827 | cc-by-nc-4.0 |
+| [nvidia/USDCraft-Daily-10K](https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K) | robotics | 229,842 | 389 | apache-2.0 |
+| [HuggingFaceFW/fineweb](https://huggingface.co/datasets/HuggingFaceFW/fineweb) | text-generation | 462,877 | 3,707 | odc-by |
+| [TheAgenticDataCompany/open-yap-1k](https://huggingface.co/datasets/TheAgenticDataCompany/open-yap-1k) | audio-to-audio, automatic-speech-r… | 8,964 | 589 | cc-by-4.0 |
 
 </details>
 
@@ -186,17 +186,17 @@ Hugging Face movement is measured within our tracked top 20, separately for mode
 
 ### Models
 
-Comparing 2026-12-11 with 2026-12-10 (1-day interval). Coverage: 7/7 days observed.
+Comparing 2026-12-12 with 2026-12-11 (1-day interval). Coverage: 7/7 days observed.
 
-**1 new to tracking** · **2 re-entries**
+**4 new to tracking** · **1 re-entries**
 
 | Rising entry | Rank change | Likes change |
 |---|---|---|
-| [GensPI/Vidu-S3](https://huggingface.co/GensPI/Vidu-S3) | ↑ 6 | +64 |
-| [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) | ↑ 4 | +242 |
-| [Nanbeige/Nanbeige4.3-3B](https://huggingface.co/Nanbeige/Nanbeige4.3-3B) | ↑ 4 | +170 |
-| [black-forest-labs/flung-8b](https://huggingface.co/black-forest-labs/flung-8b) | ↑ 4 | +40 |
-| [strata-engine/Qwen4-35B-A3B-Strata](https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata) | ↑ 3 | +77 |
+| [ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF) | ↑ 2 | +226 |
+| [ideogram-ai/Ideogram-4.6-dev-Comfy](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy) | ↑ 2 | +147 |
+| [ideogram-ai/Ideogram-4.6-dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) | ↑ 1 | +116 |
+| [CohereLabs/cohere-transcribe-2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0) | ↑ 1 | +73 |
+| [GensPI/Vidu-S3](https://huggingface.co/GensPI/Vidu-S3) | ↑ 1 | +43 |
 
 <details>
 <summary>Repeat appearances in the last seven days</summary>
@@ -216,13 +216,13 @@ Comparing 2026-12-11 with 2026-12-10 (1-day interval). Coverage: 7/7 days observ
 
 | Snapshot date | Leader |
 |---|---|
+| 2026-12-12 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
 | 2026-12-11 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
 | 2026-12-10 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
 | 2026-12-09 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
 | 2026-12-08 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
 | 2026-12-07 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
 | 2026-12-06 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
-| 2026-12-05 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) |
 
 </details>
 
@@ -231,24 +231,27 @@ Comparing 2026-12-11 with 2026-12-10 (1-day interval). Coverage: 7/7 days observ
 
 | Entry | Status | First observed |
 |---|---|---|
-| [ideogram-ai/Ideogram-4.6-dev-Comfy](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy) | new | 2026-12-11 |
-| [SC117/Qwen4-35B-A3B-abliterated-UD-GGUF](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF) | reentry | 2026-12-08 |
-| [sliderforthewin/Looped-Qwen4-35B-A3B](https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B) | reentry | 2026-12-06 |
+| [ACE-Music/ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash) | new | 2026-12-12 |
+| [sergiogmn/Qwen4-35B-A3B-Cyber-GGUF](https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF) | new | 2026-12-12 |
+| [CohereLabs/cohere-transcribe-2.0-nano](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano) | reentry | 2026-12-09 |
+| [google/magenta-realtime-3](https://huggingface.co/google/magenta-realtime-3) | new | 2026-12-12 |
+| [ukisai/Swift-Qwen4-35B-A3B](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B) | new | 2026-12-12 |
 
 </details>
 
 ### Datasets
 
-Comparing 2026-12-11 with 2026-12-10 (1-day interval). Coverage: 7/7 days observed.
+Comparing 2026-12-12 with 2026-12-11 (1-day interval). Coverage: 7/7 days observed.
 
-**1 new to tracking** · **1 re-entries**
+**0 new to tracking** · **0 re-entries**
 
 | Rising entry | Rank change | Likes change |
 |---|---|---|
-| [harness-hub/UltraCyber](https://huggingface.co/datasets/harness-hub/UltraCyber) | ↑ 4 | +41 |
-| [AmphionLive/EmiliaDuplex](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex) | ↑ 3 | +34 |
-| [r3nzsec/air-ds-2026-001-artex-mizan-chain](https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain) | ↑ 2 | +54 |
-| [weightspacelabs/theta-embeddings](https://huggingface.co/datasets/weightspacelabs/theta-embeddings) | ↑ 1 | +31 |
+| [AxiomicLabs/DCLM-X](https://huggingface.co/datasets/AxiomicLabs/DCLM-X) | ↑ 3 | +30 |
+| [r3nzsec/air-ds-2026-001-artex-mizan-chain](https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain) | ↑ 1 | +32 |
+| [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal) | ↑ 1 | +35 |
+| [RPGForgeAI/librivox-character-voices](https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices) | ↑ 1 | +42 |
+| [harness-hub/UltraCyber](https://huggingface.co/datasets/harness-hub/UltraCyber) | ↑ 1 | +30 |
 
 <details>
 <summary>Repeat appearances in the last seven days</summary>
@@ -257,9 +260,9 @@ Comparing 2026-12-11 with 2026-12-10 (1-day interval). Coverage: 7/7 days observ
 |---|---|---|
 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | 7 | 2026-11-03 |
 | [google/physical-engineerings-last-exam](https://huggingface.co/datasets/google/physical-engineerings-last-exam) | 7 | 2026-11-13 |
-| [commoncrawl/atlantic-cc-v1.0](https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0) | 7 | 2026-12-05 |
 | [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal) | 7 | 2026-12-01 |
-| [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | 7 | 2026-11-03 |
+| [commoncrawl/atlantic-cc-v1.0](https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0) | 7 | 2026-12-05 |
+| [RPGForgeAI/librivox-character-voices](https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices) | 7 | 2026-12-05 |
 
 </details>
 
@@ -268,23 +271,13 @@ Comparing 2026-12-11 with 2026-12-10 (1-day interval). Coverage: 7/7 days observ
 
 | Snapshot date | Leader |
 |---|---|
+| 2026-12-12 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) |
 | 2026-12-11 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) |
 | 2026-12-10 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) |
 | 2026-12-09 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) |
 | 2026-12-08 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) |
 | 2026-12-07 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) |
 | 2026-12-06 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) |
-| 2026-12-05 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) |
-
-</details>
-
-<details>
-<summary>New entries and returning entries</summary>
-
-| Entry | Status | First observed |
-|---|---|---|
-| [AxiomicLabs/DCLM-X](https://huggingface.co/datasets/AxiomicLabs/DCLM-X) | new | 2026-12-11 |
-| [TheAgenticDataCompany/open-yap-1k](https://huggingface.co/datasets/TheAgenticDataCompany/open-yap-1k) | reentry | 2026-11-03 |
 
 </details>
 
@@ -294,11 +287,11 @@ First observed in our tracked GitHub archive during the last 30 days; these are 
 
 | Repository | Language | First observed |
 |---|---|---|
-| [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | Python | 2026-12-11 |
-| [google-research/harness2](https://github.com/google-research/harness2) | Python | 2026-12-11 |
-| [usemoss/moss](https://github.com/usemoss/moss) | Python | 2026-12-11 |
-| [yetone/magpie](https://github.com/yetone/magpie) | Go | 2026-12-11 |
-| [HelixDB/helix-foundry](https://github.com/HelixDB/helix-foundry) | Go | 2026-12-11 |
+| [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | 2026-12-12 |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Rust | 2026-12-12 |
+| [bohr109/cs329z-learning-notes](https://github.com/bohr109/cs329z-learning-notes) | JavaScript | 2026-12-12 |
+| [piotrmocko/mzd-v74-tweaks](https://github.com/piotrmocko/mzd-v74-tweaks) | JavaScript | 2026-12-12 |
+| [wpsec/ARTEX-Pro](https://github.com/wpsec/ARTEX-Pro) | Go | 2026-12-12 |
 
 <a id="archives"></a>
 
@@ -309,13 +302,13 @@ First observed in our tracked GitHub archive during the last 30 days; these are 
 
 | Date | Python | Rust | JavaScript | Go | Swift | TypeScript |
 |---|---|---|---|---|---|---|
+| [2026-12-12](./2026/2026-12-12.md) | [LangBot](https://github.com/langbot-app/LangBot) | [gpui](https://github.com/zed-industries/gpui) | [context-mode](https://github.com/mksglu/context-mode) | [ARTEX](https://github.com/BaaRai/ARTEX) | [xtool](https://github.com/xtool-org/xtool) | [worldmonitor](https://github.com/koala73/worldmonitor) |
 | [2026-12-11](./2026/2026-12-11.md) | [LangBot](https://github.com/langbot-app/LangBot) | [gpui](https://github.com/zed-industries/gpui) | [context-mode](https://github.com/mksglu/context-mode) | [router](https://github.com/weave-os/router) | [xtool](https://github.com/xtool-org/xtool) | [worldmonitor](https://github.com/koala73/worldmonitor) |
 | [2026-12-10](./2026/2026-12-10.md) | [LangBot](https://github.com/langbot-app/LangBot) | [magnitude](https://github.com/magnitudedev/magnitude) | [context-mode](https://github.com/mksglu/context-mode) | [loki](https://github.com/grafana/loki) | [cmux](https://github.com/manaflow-ai/cmux) | [worldmonitor](https://github.com/koala73/worldmonitor) |
 | [2026-12-09](./2026/2026-12-09.md) | [Decepticon](https://github.com/BitterSecurity/Decepticon) | [magnitude](https://github.com/magnitudedev/magnitude) | [context-mode](https://github.com/mksglu/context-mode) | [rancher](https://github.com/rancher/rancher) | [xtool](https://github.com/xtool-org/xtool) | [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | [2026-12-08](./2026/2026-12-08.md) | [icm-architect](https://github.com/RinDig/icm-architect) | [magnitude](https://github.com/magnitudedev/magnitude) | [prettier](https://github.com/prettier/prettier) | [helm](https://github.com/helm/helm) | [PureMac](https://github.com/momenbasel/PureMac) | [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | [2026-12-07](./2026/2026-12-07.md) | [openworker](https://github.com/andrewyng/openworker) | [fframes](https://github.com/dmtrKovalenko/fframes) | [eslint](https://github.com/eslint/eslint) | [gopeed](https://github.com/GopeedLab/gopeed) | [Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) | [infisical](https://github.com/Infisical/infisical) |
 | [2026-12-06](./2026/2026-12-06.md) | [omlx](https://github.com/jundot/omlx) | [fframes](https://github.com/dmtrKovalenko/fframes) | [context-mode](https://github.com/mksglu/context-mode) | [open-code-review](https://github.com/alibaba/open-code-review) | [Locus](https://github.com/ChrisMack32/Locus) | [infisical](https://github.com/Infisical/infisical) |
-| [2026-12-05](./2026/2026-12-05.md) | [openworker](https://github.com/andrewyng/openworker) | [harper](https://github.com/Automattic/harper) | [agent-skills](https://github.com/addyosmani/agent-skills) | [artex-global](https://github.com/jiwoochris/artex-global) | [MeloX](https://github.com/youshen2/MeloX) | [openui](https://github.com/thesysdev/openui) |
 
 </details>
 

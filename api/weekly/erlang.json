@@ -2,8 +2,18 @@
   "title": "GitHub Erlang Languages Daily Trending",
   "description": "Daily Trending of Erlang Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 11 Dec 2026 17:32:33 GMT",
+  "pubDate": "Sat, 12 Dec 2026 16:24:24 GMT",
   "items": [
+    {
+      "title": "emqx / emqx",
+      "url": "https://github.com/emqx/emqx",
+      "description": "The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles",
+      "language": "Erlang",
+      "languageColor": "#B83998",
+      "stars": 17009,
+      "forks": 2599,
+      "added_stars": "27 stars this week"
+    },
     {
       "title": "apache / couchdb",
       "url": "https://github.com/apache/couchdb",
@@ -12,17 +22,7 @@
       "languageColor": "#B83998",
       "stars": 7025,
       "forks": 1095,
-      "added_stars": "6 stars this week"
-    },
-    {
-      "title": "emqx / emqx",
-      "url": "https://github.com/emqx/emqx",
-      "description": "The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehicles",
-      "language": "Erlang",
-      "languageColor": "#B83998",
-      "stars": 17004,
-      "forks": 2599,
-      "added_stars": "25 stars this week"
+      "added_stars": "5 stars this week"
     },
     {
       "title": "erlang / otp",
@@ -30,19 +30,9 @@
       "description": "Erlang/OTP",
       "language": "Erlang",
       "languageColor": "#B83998",
-      "stars": 12382,
-      "forks": 3241,
+      "stars": 12347,
+      "forks": 3223,
       "added_stars": "16 stars this week"
-    },
-    {
-      "title": "WhatsApp / erlfmt",
-      "url": "https://github.com/WhatsApp/erlfmt",
-      "description": "An automated code formatter for Erlang",
-      "language": "Erlang",
-      "languageColor": "#B83998",
-      "stars": 470,
-      "forks": 72,
-      "added_stars": "2 stars this week"
     },
     {
       "title": "processone / ejabberd",
@@ -50,49 +40,19 @@
       "description": "Robust, Ubiquitous and Massively Scalable Messaging Platform (XMPP, MQTT, SIP Server)",
       "language": "Erlang",
       "languageColor": "#B83998",
-      "stars": 6762,
+      "stars": 6761,
       "forks": 1552,
-      "added_stars": "4 stars this week"
+      "added_stars": "5 stars this week"
     },
     {
-      "title": "eproxus / meck",
-      "url": "https://github.com/eproxus/meck",
-      "description": "A mocking library for Erlang",
+      "title": "erlang / rebar3",
+      "url": "https://github.com/erlang/rebar3",
+      "description": "Erlang build tool that makes it easy to compile and test Erlang applications and releases.",
       "language": "Erlang",
       "languageColor": "#B83998",
-      "stars": 840,
-      "forks": 234,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "blt / port_compiler",
-      "url": "https://github.com/blt/port_compiler",
-      "description": "A rebar3 port compiler",
-      "language": "Erlang",
-      "languageColor": "#B83998",
-      "stars": 70,
-      "forks": 41,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "ninenines / cowlib",
-      "url": "https://github.com/ninenines/cowlib",
-      "description": "Support library for manipulating Web protocols.",
-      "language": "Erlang",
-      "languageColor": "#B83998",
-      "stars": 298,
-      "forks": 201,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "ninenines / ranch",
-      "url": "https://github.com/ninenines/ranch",
-      "description": "Socket acceptor pool for TCP protocols.",
-      "language": "Erlang",
-      "languageColor": "#B83998",
-      "stars": 1243,
-      "forks": 337,
-      "added_stars": "0 stars this week"
+      "stars": 1824,
+      "forks": 535,
+      "added_stars": "1 star this week"
     }
   ]
 }
