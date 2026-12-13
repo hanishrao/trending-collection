@@ -4,7 +4,12 @@
   <title>GitHub Go Languages Daily Trending</title>
   <description>Daily Trending of Go Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Sat, 12 Dec 2026 16:24:24 GMT</pubDate>
+  <pubDate>Sun, 13 Dec 2026 15:23:39 GMT</pubDate>
+  <item>
+    <title>rancher / rancher</title>
+    <link>https://github.com/rancher/rancher</link>
+    <description>Complete container management platform</description>
+  </item>
   <item>
     <title>fluxcd / flux2</title>
     <link>https://github.com/fluxcd/flux2</link>
@@ -14,11 +19,6 @@
     <title>GopeedLab / gopeed</title>
     <link>https://github.com/GopeedLab/gopeed</link>
     <description>A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.</description>
-  </item>
-  <item>
-    <title>rancher / rancher</title>
-    <link>https://github.com/rancher/rancher</link>
-    <description>Complete container management platform</description>
   </item>
   <item>
     <title>avelino / awesome-go</title>
@@ -31,14 +31,14 @@
     <description>The Prometheus monitoring system and time series database.</description>
   </item>
   <item>
-    <title>istio / istio</title>
-    <link>https://github.com/istio/istio</link>
-    <description>Connect, secure, control, and observe services.</description>
-  </item>
-  <item>
     <title>grafana / loki</title>
     <link>https://github.com/grafana/loki</link>
     <description>Like Prometheus, but for logs.</description>
+  </item>
+  <item>
+    <title>istio / istio</title>
+    <link>https://github.com/istio/istio</link>
+    <description>Connect, secure, control, and observe services.</description>
   </item>
   <item>
     <title>helm / helm</title>
@@ -46,9 +46,9 @@
     <description>The Kubernetes Package Manager</description>
   </item>
   <item>
-    <title>Asymptote-Labs / agent-beacon</title>
-    <link>https://github.com/Asymptote-Labs/agent-beacon</link>
-    <description>The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu</description>
+    <title>d2lang / d2</title>
+    <link>https://github.com/d2lang/d2</link>
+    <description>D2 is a modern diagram scripting language that turns text to diagrams.</description>
   </item>
   <item>
     <title>goharbor / harbor</title>
@@ -56,9 +56,9 @@
     <description>Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.</description>
   </item>
   <item>
-    <title>d2lang / d2</title>
-    <link>https://github.com/d2lang/d2</link>
-    <description>D2 is a modern diagram scripting language that turns text to diagrams.</description>
+    <title>Asymptote-Labs / agent-beacon</title>
+    <link>https://github.com/Asymptote-Labs/agent-beacon</link>
+    <description>The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu</description>
   </item>
   <item>
     <title>ollama / ollama</title>
@@ -66,24 +66,14 @@
     <description>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</description>
   </item>
   <item>
-    <title>CarterPerez-dev / Cybersecurity-Projects</title>
-    <link>https://github.com/CarterPerez-dev/Cybersecurity-Projects</link>
-    <description>Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇</description>
+    <title>grafana / grafana</title>
+    <link>https://github.com/grafana/grafana</link>
+    <description>The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.</description>
   </item>
   <item>
-    <title>RuoJi6 / ARTEX</title>
-    <link>https://github.com/RuoJi6/ARTEX</link>
-    <description>Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.</description>
-  </item>
-  <item>
-    <title>k3s-io / k3s</title>
-    <link>https://github.com/k3s-io/k3s</link>
-    <description>Lightweight Kubernetes</description>
-  </item>
-  <item>
-    <title>syncthing / syncthing</title>
-    <link>https://github.com/syncthing/syncthing</link>
-    <description>Open Source Continuous File Synchronization</description>
+    <title>pocket-id / pocket-id</title>
+    <link>https://github.com/pocket-id/pocket-id</link>
+    <description>The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.</description>
   </item>
   <item>
     <title>Armur-Ai / Pentest-Swarm-AI</title>
@@ -91,9 +81,19 @@
     <description>Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.</description>
   </item>
   <item>
-    <title>derailed / k9s</title>
-    <link>https://github.com/derailed/k9s</link>
-    <description>🐶 Kubernetes CLI To Manage Your Clusters In Style!</description>
+    <title>k3s-io / k3s</title>
+    <link>https://github.com/k3s-io/k3s</link>
+    <description>Lightweight Kubernetes</description>
+  </item>
+  <item>
+    <title>mostlygeek / llama-swap</title>
+    <link>https://github.com/mostlygeek/llama-swap</link>
+    <description>Reliable model swapping for any local AI server. Chosen by thousands of users. Batteries included. If we don&#x27;t have it, you probably don&#x27;t need it.</description>
+  </item>
+  <item>
+    <title>syncthing / syncthing</title>
+    <link>https://github.com/syncthing/syncthing</link>
+    <description>Open Source Continuous File Synchronization</description>
   </item>
   <item>
     <title>egoist / mygo</title>
@@ -101,9 +101,14 @@
     <description>Develop desktop apps with native UI or web frontend in Go</description>
   </item>
   <item>
-    <title>mostlygeek / llama-swap</title>
-    <link>https://github.com/mostlygeek/llama-swap</link>
-    <description>Reliable model swapping for any local AI server. Chosen by thousands of users. Batteries included. If we don&#x27;t have it, you probably don&#x27;t need it.</description>
+    <title>TecharoHQ / anubis</title>
+    <link>https://github.com/TecharoHQ/anubis</link>
+    <description>Weighs the soul of incoming HTTP requests to stop AI crawlers</description>
+  </item>
+  <item>
+    <title>charmbracelet / crush</title>
+    <link>https://github.com/charmbracelet/crush</link>
+    <description>Glamourous agentic coding for all 💘</description>
   </item>
 </channel>
 </rss>

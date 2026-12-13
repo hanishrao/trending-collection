@@ -4,7 +4,7 @@
   <title>GitHub Scala Languages Daily Trending</title>
   <description>Daily Trending of Scala Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Sat, 12 Dec 2026 16:26:33 GMT</pubDate>
+  <pubDate>Sun, 13 Dec 2026 15:26:53 GMT</pubDate>
   <item>
     <title>apache / spark</title>
     <link>https://github.com/apache/spark</link>
@@ -14,6 +14,11 @@
     <title>lichess-org / lila</title>
     <link>https://github.com/lichess-org/lila</link>
     <description>♞ lichess.org: the forever free, adless and open source chess server ♞</description>
+  </item>
+  <item>
+    <title>NVIDIA / cudf-spark</title>
+    <link>https://github.com/NVIDIA/cudf-spark</link>
+    <description>NVIDIA cuDF for Apache Spark plugin - accelerate Apache Spark with GPUs</description>
   </item>
   <item>
     <title>JohnSnowLabs / spark-nlp</title>
@@ -31,14 +36,14 @@
     <description>Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and MCP</description>
   </item>
   <item>
-    <title>twitter / the-algorithm</title>
-    <link>https://github.com/twitter/the-algorithm</link>
-    <description>Source code for the X Recommendation Algorithm</description>
-  </item>
-  <item>
     <title>apache / carbondata</title>
     <link>https://github.com/apache/carbondata</link>
     <description>High performance data store solution</description>
+  </item>
+  <item>
+    <title>twitter / the-algorithm</title>
+    <link>https://github.com/twitter/the-algorithm</link>
+    <description>Source code for the X Recommendation Algorithm</description>
   </item>
   <item>
     <title>scala-native / scala-native</title>
@@ -51,19 +56,14 @@
     <description>Berkeley&#x27;s Spatial Array Generator</description>
   </item>
   <item>
-    <title>delta-io / delta</title>
-    <link>https://github.com/delta-io/delta</link>
-    <description>An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs</description>
-  </item>
-  <item>
-    <title>TheHive-Project / TheHive</title>
-    <link>https://github.com/TheHive-Project/TheHive</link>
-    <description>TheHive is a Cybersecurity Incident Response Management (CIRM) platform, now distributed commercially. Learn more on the official website:</description>
-  </item>
-  <item>
     <title>joernio / joern</title>
     <link>https://github.com/joernio/joern</link>
     <description>Open-source code analysis platform for C/C++/Java/Binary/Javascript/Python/Kotlin based on code property graphs. Discord https://discord.gg/vv4MH284Hc</description>
+  </item>
+  <item>
+    <title>delta-io / delta</title>
+    <link>https://github.com/delta-io/delta</link>
+    <description>An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs</description>
   </item>
   <item>
     <title>apache / datafusion-comet</title>
@@ -71,9 +71,9 @@
     <description>Apache DataFusion Comet Spark Accelerator</description>
   </item>
   <item>
-    <title>ucb-bar / chipyard</title>
-    <link>https://github.com/ucb-bar/chipyard</link>
-    <description>An Agile RISC-V SoC Design Framework with in-order cores, out-of-order cores, accelerators, and more</description>
+    <title>TheHive-Project / TheHive</title>
+    <link>https://github.com/TheHive-Project/TheHive</link>
+    <description>TheHive is a Cybersecurity Incident Response Management (CIRM) platform, now distributed commercially. Learn more on the official website:</description>
   </item>
 </channel>
 </rss>

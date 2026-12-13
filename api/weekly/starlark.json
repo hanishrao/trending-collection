@@ -2,28 +2,8 @@
   "title": "GitHub Starlark Languages Daily Trending",
   "description": "Daily Trending of Starlark Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 12 Dec 2026 16:24:24 GMT",
+  "pubDate": "Sun, 13 Dec 2026 15:23:39 GMT",
   "items": [
-    {
-      "title": "tronbyt / apps",
-      "url": "https://github.com/tronbyt/apps",
-      "description": "Hard Fork of Tidbyt Community Repo",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 72,
-      "forks": 181,
-      "added_stars": "3 stars this week"
-    },
-    {
-      "title": "googleapis / googleapis",
-      "url": "https://github.com/googleapis/googleapis",
-      "description": "Public interface definitions of Google APIs.",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 8862,
-      "forks": 2642,
-      "added_stars": "11 stars this week"
-    },
     {
       "title": "bazelbuild / bazel-central-registry",
       "url": "https://github.com/bazelbuild/bazel-central-registry",
@@ -35,6 +15,26 @@
       "added_stars": "0 stars this week"
     },
     {
+      "title": "googleapis / googleapis",
+      "url": "https://github.com/googleapis/googleapis",
+      "description": "Public interface definitions of Google APIs.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 8863,
+      "forks": 2642,
+      "added_stars": "8 stars this week"
+    },
+    {
+      "title": "tronbyt / apps",
+      "url": "https://github.com/tronbyt/apps",
+      "description": "Hard Fork of Tidbyt Community Repo",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 72,
+      "forks": 181,
+      "added_stars": "3 stars this week"
+    },
+    {
       "title": "uber / hermetic_cc_toolchain",
       "url": "https://github.com/uber/hermetic_cc_toolchain",
       "description": "Bazel C/C++ toolchain for cross-compiling C/C++ programs",
@@ -42,16 +42,6 @@
       "languageColor": "#76d275",
       "stars": 406,
       "forks": 95,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "tilt-dev / tilt-extensions",
-      "url": "https://github.com/tilt-dev/tilt-extensions",
-      "description": "Extensions for Tilt",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 244,
-      "forks": 196,
       "added_stars": "0 stars this week"
     },
     {
@@ -65,14 +55,14 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "bazelbuild / rules_cc",
-      "url": "https://github.com/bazelbuild/rules_cc",
-      "description": "C++ Rules for Bazel",
+      "title": "tilt-dev / tilt-extensions",
+      "url": "https://github.com/tilt-dev/tilt-extensions",
+      "description": "Extensions for Tilt",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 253,
-      "forks": 217,
-      "added_stars": "1 star this week"
+      "stars": 244,
+      "forks": 196,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "bazelbuild / rules_swift",
@@ -83,6 +73,16 @@
       "stars": 357,
       "forks": 186,
       "added_stars": "0 stars this week"
+    },
+    {
+      "title": "bazelbuild / rules_cc",
+      "url": "https://github.com/bazelbuild/rules_cc",
+      "description": "C++ Rules for Bazel",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 253,
+      "forks": 217,
+      "added_stars": "1 star this week"
     },
     {
       "title": "openconfig / gnoi",
@@ -105,16 +105,6 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "grpc / grpc-proto",
-      "url": "https://github.com/grpc/grpc-proto",
-      "description": "gRPC-defined protobufs for peripheral services such as health checking, load balancing, etc.",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 296,
-      "forks": 116,
-      "added_stars": "0 stars this week"
-    },
-    {
       "title": "ethpandaops / ethereum-package",
       "url": "https://github.com/ethpandaops/ethereum-package",
       "description": "A Kurtosis package that deploys a private, portable, and modular Ethereum devnet",
@@ -122,6 +112,36 @@
       "languageColor": "#76d275",
       "stars": 487,
       "forks": 360,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "bazel-contrib / rules_distroless",
+      "url": "https://github.com/bazel-contrib/rules_distroless",
+      "description": "Bazel rules to construct images using https://github.com/GoogleContainerTools/distroless",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 105,
+      "forks": 91,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "bazel-contrib / rules_python",
+      "url": "https://github.com/bazel-contrib/rules_python",
+      "description": "Bazel Python Rules",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 695,
+      "forks": 748,
+      "added_stars": "1 star this week"
+    },
+    {
+      "title": "bazelbuild / apple_support",
+      "url": "https://github.com/bazelbuild/apple_support",
+      "description": "Apple support for Bazel rules",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 110,
+      "forks": 80,
       "added_stars": "0 stars this week"
     }
   ]
