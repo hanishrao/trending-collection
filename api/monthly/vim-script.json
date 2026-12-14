@@ -2,7 +2,7 @@
   "title": "GitHub Vim-script Languages Daily Trending",
   "description": "Daily Trending of Vim-script Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 13 Dec 2026 15:26:53 GMT",
+  "pubDate": "Mon, 14 Dec 2026 16:48:47 GMT",
   "items": [
     {
       "title": "neovim / neovim",
@@ -10,9 +10,9 @@
       "description": "Vim-fork focused on extensibility and usability",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 104335,
-      "forks": 7357,
-      "added_stars": "2,269 stars this month"
+      "stars": 104363,
+      "forks": 7362,
+      "added_stars": "2,275 stars this month"
     },
     {
       "title": "vim / vim",
@@ -20,8 +20,8 @@
       "description": "The official Vim repository",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 41365,
-      "forks": 6250,
+      "stars": 41369,
+      "forks": 6252,
       "added_stars": "815 stars this month"
     },
     {
@@ -30,9 +30,9 @@
       "description": "Neovim plugin for GitHub Copilot",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 11729,
+      "stars": 11731,
       "forks": 855,
-      "added_stars": "34 stars this month"
+      "added_stars": "35 stars this month"
     },
     {
       "title": "kristijanhusak / vim-dadbod-ui",
@@ -40,7 +40,7 @@
       "description": "Simple UI for https://github.com/tpope/vim-dadbod",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 2060,
+      "stars": 2059,
       "forks": 142,
       "added_stars": "2 stars this month"
     },
@@ -50,9 +50,19 @@
       "description": "fugitive.vim: A Git wrapper so awesome, it should be illegal",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 21831,
+      "stars": 21829,
       "forks": 1089,
-      "added_stars": "28 stars this month"
+      "added_stars": "27 stars this month"
+    },
+    {
+      "title": "vim-airline / vim-airline",
+      "url": "https://github.com/vim-airline/vim-airline",
+      "description": "lean & mean status/tabline for vim that's light as air",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 17955,
+      "forks": 1098,
+      "added_stars": "8 stars this month"
     },
     {
       "title": "junegunn / fzf.vim",
@@ -63,16 +73,6 @@
       "stars": 10286,
       "forks": 605,
       "added_stars": "14 stars this month"
-    },
-    {
-      "title": "vim-airline / vim-airline",
-      "url": "https://github.com/vim-airline/vim-airline",
-      "description": "lean & mean status/tabline for vim that's light as air",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 17958,
-      "forks": 1098,
-      "added_stars": "8 stars this month"
     },
     {
       "title": "kristijanhusak / vim-dadbod-completion",
@@ -90,19 +90,9 @@
       "description": "surround.vim: Delete/change/add parentheses/quotes/XML-tags/much more with ease",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 14107,
+      "stars": 14105,
       "forks": 451,
-      "added_stars": "13 stars this month"
-    },
-    {
-      "title": "preservim / nerdtree",
-      "url": "https://github.com/preservim/nerdtree",
-      "description": "A tree explorer plugin for vim.",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 20089,
-      "forks": 1433,
-      "added_stars": "18 stars this month"
+      "added_stars": "14 stars this month"
     },
     {
       "title": "jbranchaud / til",
@@ -110,9 +100,9 @@
       "description": "📝 Today I Learned",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 14178,
+      "stars": 14180,
       "forks": 748,
-      "added_stars": "28 stars this month"
+      "added_stars": "30 stars this month"
     },
     {
       "title": "tpope / vim-dadbod",
@@ -120,19 +110,19 @@
       "description": "dadbod.vim: Modern database interface for Vim",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 4468,
+      "stars": 4466,
       "forks": 167,
       "added_stars": "12 stars this month"
     },
     {
-      "title": "mhinz / vim-galore",
-      "url": "https://github.com/mhinz/vim-galore",
-      "description": "🎓 All things Vim!",
+      "title": "preservim / nerdtree",
+      "url": "https://github.com/preservim/nerdtree",
+      "description": "A tree explorer plugin for vim.",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 18084,
-      "forks": 624,
-      "added_stars": "53 stars this month"
+      "stars": 20088,
+      "forks": 1433,
+      "added_stars": "18 stars this month"
     },
     {
       "title": "morhetz / gruvbox",
@@ -140,9 +130,19 @@
       "description": "Retro groove color scheme for Vim",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 15871,
+      "stars": 15872,
       "forks": 1122,
       "added_stars": "60 stars this month"
+    },
+    {
+      "title": "mhinz / vim-galore",
+      "url": "https://github.com/mhinz/vim-galore",
+      "description": "🎓 All things Vim!",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 18082,
+      "forks": 624,
+      "added_stars": "52 stars this month"
     }
   ]
 }

@@ -2,8 +2,18 @@
   "title": "GitHub Solidity Languages Daily Trending",
   "description": "Daily Trending of Solidity Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 13 Dec 2026 15:21:27 GMT",
+  "pubDate": "Mon, 14 Dec 2026 16:44:16 GMT",
   "items": [
+    {
+      "title": "OpenZeppelin / openzeppelin-contracts",
+      "url": "https://github.com/OpenZeppelin/openzeppelin-contracts",
+      "description": "OpenZeppelin Contracts is a library for secure smart contract development.",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 27394,
+      "forks": 12433,
+      "added_stars": "3 stars today"
+    },
     {
       "title": "foundry-rs / forge-std",
       "url": "https://github.com/foundry-rs/forge-std",
@@ -11,18 +21,18 @@
       "language": "Solidity",
       "languageColor": "#AA6746",
       "stars": 1065,
-      "forks": 557,
+      "forks": 559,
       "added_stars": "0 stars today"
     },
     {
-      "title": "Arachnid / solidity-stringutils",
-      "url": "https://github.com/Arachnid/solidity-stringutils",
-      "description": "Basic string utilities for Solidity",
+      "title": "Vectorized / solady",
+      "url": "https://github.com/Vectorized/solady",
+      "description": "Optimized Solidity snippets.",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 1157,
-      "forks": 372,
-      "added_stars": "0 stars today"
+      "stars": 3404,
+      "forks": 508,
+      "added_stars": "1 star today"
     },
     {
       "title": "dapphub / ds-test",
@@ -45,16 +55,6 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "OpenZeppelin / openzeppelin-contracts",
-      "url": "https://github.com/OpenZeppelin/openzeppelin-contracts",
-      "description": "OpenZeppelin Contracts is a library for secure smart contract development.",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 27393,
-      "forks": 12435,
-      "added_stars": "2 stars today"
-    },
-    {
       "title": "transmissions11 / solmate",
       "url": "https://github.com/transmissions11/solmate",
       "description": "Modern, opinionated, and gas optimized building blocks for smart contract development.",
@@ -62,6 +62,46 @@
       "languageColor": "#AA6746",
       "stars": 4289,
       "forks": 705,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "Uniswap / v4-core",
+      "url": "https://github.com/Uniswap/v4-core",
+      "description": "🦄 🦄 🦄 🦄 Core smart contracts of Uniswap v4",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 2561,
+      "forks": 1357,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "Uniswap / permit2",
+      "url": "https://github.com/Uniswap/permit2",
+      "description": "🔑🔑🔑 next generation token approvals mechanism",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 957,
+      "forks": 314,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "ZKNoxHQ / ETHDILITHIUM",
+      "url": "https://github.com/ZKNoxHQ/ETHDILITHIUM",
+      "description": "Implementation of MLDSA and its variants for Ethereum",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 27,
+      "forks": 14,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "Arachnid / solidity-stringutils",
+      "url": "https://github.com/Arachnid/solidity-stringutils",
+      "description": "Basic string utilities for Solidity",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "stars": 1157,
+      "forks": 372,
       "added_stars": "0 stars today"
     },
     {
@@ -75,36 +115,6 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "morpho-org / vault-v2",
-      "url": "https://github.com/morpho-org/vault-v2",
-      "description": "Morpho's non-custodial vault protocol",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 116,
-      "forks": 87,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "Uniswap / permit2",
-      "url": "https://github.com/Uniswap/permit2",
-      "description": "🔑🔑🔑 next generation token approvals mechanism",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 957,
-      "forks": 313,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "Uniswap / v4-core",
-      "url": "https://github.com/Uniswap/v4-core",
-      "description": "🦄 🦄 🦄 🦄 Core smart contracts of Uniswap v4",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 2562,
-      "forks": 1356,
-      "added_stars": "1 star today"
-    },
-    {
       "title": "OffchainLabs / nitro-contracts",
       "url": "https://github.com/OffchainLabs/nitro-contracts",
       "description": "The core Arbitrum Nitro contracts deployed to the parent chain to host the rollup",
@@ -115,44 +125,24 @@
       "added_stars": "1 star today"
     },
     {
-      "title": "Vectorized / solady",
-      "url": "https://github.com/Vectorized/solady",
-      "description": "Optimized Solidity snippets.",
+      "title": "morpho-org / vault-v2",
+      "url": "https://github.com/morpho-org/vault-v2",
+      "description": "Morpho's non-custodial vault protocol",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 3403,
-      "forks": 509,
+      "stars": 116,
+      "forks": 87,
       "added_stars": "0 stars today"
     },
     {
-      "title": "Uniswap / v4-periphery",
-      "url": "https://github.com/Uniswap/v4-periphery",
-      "description": "🦄 🦄 🦄 🦄 Peripheral smart contracts for interacting with Uniswap v4",
+      "title": "ethereum / ERCs",
+      "url": "https://github.com/ethereum/ERCs",
+      "description": "The Ethereum Request for Comment repository",
       "language": "Solidity",
       "languageColor": "#AA6746",
-      "stars": 913,
-      "forks": 679,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "SunWeb3Sec / DeFiHackLabs",
-      "url": "https://github.com/SunWeb3Sec/DeFiHackLabs",
-      "description": "Reproduce DeFi hacked incidents using Foundry.",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 6861,
-      "forks": 1493,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "matter-labs / era-contracts",
-      "url": "https://github.com/matter-labs/era-contracts",
-      "description": "Smart Contract Submodule For zkSync Era",
-      "language": "Solidity",
-      "languageColor": "#AA6746",
-      "stars": 538,
-      "forks": 430,
-      "added_stars": "0 stars today"
+      "stars": 786,
+      "forks": 1143,
+      "added_stars": "1 star today"
     }
   ]
 }

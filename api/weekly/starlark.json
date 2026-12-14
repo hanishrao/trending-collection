@@ -2,7 +2,7 @@
   "title": "GitHub Starlark Languages Daily Trending",
   "description": "Daily Trending of Starlark Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 13 Dec 2026 15:23:39 GMT",
+  "pubDate": "Mon, 14 Dec 2026 16:46:32 GMT",
   "items": [
     {
       "title": "bazelbuild / bazel-central-registry",
@@ -11,18 +11,8 @@
       "language": "Starlark",
       "languageColor": "#76d275",
       "stars": 404,
-      "forks": 1005,
+      "forks": 1008,
       "added_stars": "0 stars this week"
-    },
-    {
-      "title": "googleapis / googleapis",
-      "url": "https://github.com/googleapis/googleapis",
-      "description": "Public interface definitions of Google APIs.",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 8863,
-      "forks": 2642,
-      "added_stars": "8 stars this week"
     },
     {
       "title": "tronbyt / apps",
@@ -35,6 +25,16 @@
       "added_stars": "3 stars this week"
     },
     {
+      "title": "googleapis / googleapis",
+      "url": "https://github.com/googleapis/googleapis",
+      "description": "Public interface definitions of Google APIs.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 8865,
+      "forks": 2642,
+      "added_stars": "10 stars this week"
+    },
+    {
       "title": "uber / hermetic_cc_toolchain",
       "url": "https://github.com/uber/hermetic_cc_toolchain",
       "description": "Bazel C/C++ toolchain for cross-compiling C/C++ programs",
@@ -43,6 +43,16 @@
       "stars": 406,
       "forks": 95,
       "added_stars": "0 stars this week"
+    },
+    {
+      "title": "bazelbuild / rules_cc",
+      "url": "https://github.com/bazelbuild/rules_cc",
+      "description": "C++ Rules for Bazel",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 253,
+      "forks": 217,
+      "added_stars": "1 star this week"
     },
     {
       "title": "cncf / xds",
@@ -71,18 +81,8 @@
       "language": "Starlark",
       "languageColor": "#76d275",
       "stars": 357,
-      "forks": 186,
+      "forks": 187,
       "added_stars": "0 stars this week"
-    },
-    {
-      "title": "bazelbuild / rules_cc",
-      "url": "https://github.com/bazelbuild/rules_cc",
-      "description": "C++ Rules for Bazel",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 253,
-      "forks": 217,
-      "added_stars": "1 star this week"
     },
     {
       "title": "openconfig / gnoi",
@@ -90,7 +90,7 @@
       "description": "gRPC Network Operations Interface (gNOI) defines a set of gRPC-based microservices for executing operational commands on network devices.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 196,
+      "stars": 197,
       "forks": 92,
       "added_stars": "0 stars this week"
     },
@@ -105,13 +105,23 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "ethpandaops / ethereum-package",
-      "url": "https://github.com/ethpandaops/ethereum-package",
-      "description": "A Kurtosis package that deploys a private, portable, and modular Ethereum devnet",
+      "title": "bazel-contrib / rules_python",
+      "url": "https://github.com/bazel-contrib/rules_python",
+      "description": "Bazel Python Rules",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 487,
-      "forks": 360,
+      "stars": 695,
+      "forks": 747,
+      "added_stars": "1 star this week"
+    },
+    {
+      "title": "bazelbuild / apple_support",
+      "url": "https://github.com/bazelbuild/apple_support",
+      "description": "Apple support for Bazel rules",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 110,
+      "forks": 81,
       "added_stars": "0 stars this week"
     },
     {
@@ -122,26 +132,6 @@
       "languageColor": "#76d275",
       "stars": 105,
       "forks": 91,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "bazel-contrib / rules_python",
-      "url": "https://github.com/bazel-contrib/rules_python",
-      "description": "Bazel Python Rules",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 695,
-      "forks": 748,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "bazelbuild / apple_support",
-      "url": "https://github.com/bazelbuild/apple_support",
-      "description": "Apple support for Bazel rules",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 110,
-      "forks": 80,
       "added_stars": "0 stars this week"
     }
   ]

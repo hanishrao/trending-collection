@@ -2,27 +2,27 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 13 Dec 2026 15:23:39 GMT",
+  "pubDate": "Mon, 14 Dec 2026 16:46:32 GMT",
   "items": [
-    {
-      "title": "rancher / rancher",
-      "url": "https://github.com/rancher/rancher",
-      "description": "Complete container management platform",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 26441,
-      "forks": 3265,
-      "added_stars": "354 stars this week"
-    },
     {
       "title": "fluxcd / flux2",
       "url": "https://github.com/fluxcd/flux2",
       "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 8796,
-      "forks": 852,
+      "stars": 8800,
+      "forks": 853,
       "added_stars": "242 stars this week"
+    },
+    {
+      "title": "rancher / rancher",
+      "url": "https://github.com/rancher/rancher",
+      "description": "Complete container management platform",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 26445,
+      "forks": 3266,
+      "added_stars": "350 stars this week"
     },
     {
       "title": "GopeedLab / gopeed",
@@ -30,19 +30,9 @@
       "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 29827,
-      "forks": 1968,
-      "added_stars": "906 stars this week"
-    },
-    {
-      "title": "avelino / awesome-go",
-      "url": "https://github.com/avelino/awesome-go",
-      "description": "A curated list of awesome Go frameworks, libraries and software",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 199350,
-      "forks": 13881,
-      "added_stars": "1,625 stars this week"
+      "stars": 29918,
+      "forks": 1972,
+      "added_stars": "883 stars this week"
     },
     {
       "title": "prometheus / prometheus",
@@ -50,9 +40,9 @@
       "description": "The Prometheus monitoring system and time series database.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 68427,
-      "forks": 11121,
-      "added_stars": "407 stars this week"
+      "stars": 68453,
+      "forks": 11131,
+      "added_stars": "395 stars this week"
     },
     {
       "title": "grafana / loki",
@@ -60,129 +50,9 @@
       "description": "Like Prometheus, but for logs.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 29651,
-      "forks": 4260,
-      "added_stars": "319 stars this week"
-    },
-    {
-      "title": "istio / istio",
-      "url": "https://github.com/istio/istio",
-      "description": "Connect, secure, control, and observe services.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 38587,
-      "forks": 8483,
-      "added_stars": "44 stars this week"
-    },
-    {
-      "title": "helm / helm",
-      "url": "https://github.com/helm/helm",
-      "description": "The Kubernetes Package Manager",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 30835,
-      "forks": 7989,
-      "added_stars": "269 stars this week"
-    },
-    {
-      "title": "d2lang / d2",
-      "url": "https://github.com/d2lang/d2",
-      "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 26137,
-      "forks": 809,
-      "added_stars": "91 stars this week"
-    },
-    {
-      "title": "goharbor / harbor",
-      "url": "https://github.com/goharbor/harbor",
-      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 30172,
-      "forks": 5494,
-      "added_stars": "341 stars this week"
-    },
-    {
-      "title": "Asymptote-Labs / agent-beacon",
-      "url": "https://github.com/Asymptote-Labs/agent-beacon",
-      "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 4466,
-      "forks": 409,
-      "added_stars": "458 stars this week"
-    },
-    {
-      "title": "ollama / ollama",
-      "url": "https://github.com/ollama/ollama",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 190080,
-      "forks": 19589,
-      "added_stars": "948 stars this week"
-    },
-    {
-      "title": "grafana / grafana",
-      "url": "https://github.com/grafana/grafana",
-      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 78522,
-      "forks": 15095,
-      "added_stars": "199 stars this week"
-    },
-    {
-      "title": "pocket-id / pocket-id",
-      "url": "https://github.com/pocket-id/pocket-id",
-      "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 10892,
-      "forks": 380,
-      "added_stars": "279 stars this week"
-    },
-    {
-      "title": "Armur-Ai / Pentest-Swarm-AI",
-      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
-      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3529,
-      "forks": 686,
-      "added_stars": "129 stars this week"
-    },
-    {
-      "title": "k3s-io / k3s",
-      "url": "https://github.com/k3s-io/k3s",
-      "description": "Lightweight Kubernetes",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 34754,
-      "forks": 2808,
-      "added_stars": "122 stars this week"
-    },
-    {
-      "title": "mostlygeek / llama-swap",
-      "url": "https://github.com/mostlygeek/llama-swap",
-      "description": "Reliable model swapping for any local AI server. Chosen by thousands of users. Batteries included. If we don't have it, you probably don't need it.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 6474,
-      "forks": 591,
-      "added_stars": "77 stars this week"
-    },
-    {
-      "title": "syncthing / syncthing",
-      "url": "https://github.com/syncthing/syncthing",
-      "description": "Open Source Continuous File Synchronization",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 91665,
-      "forks": 5667,
-      "added_stars": "438 stars this week"
+      "stars": 29665,
+      "forks": 4258,
+      "added_stars": "314 stars this week"
     },
     {
       "title": "egoist / mygo",
@@ -190,19 +60,59 @@
       "description": "Develop desktop apps with native UI or web frontend in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 8312,
-      "forks": 575,
-      "added_stars": "670 stars this week"
+      "stars": 8404,
+      "forks": 588,
+      "added_stars": "695 stars this week"
     },
     {
-      "title": "TecharoHQ / anubis",
-      "url": "https://github.com/TecharoHQ/anubis",
-      "description": "Weighs the soul of incoming HTTP requests to stop AI crawlers",
+      "title": "abhinavxd / libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 24838,
-      "forks": 860,
-      "added_stars": "219 stars this week"
+      "stars": 4761,
+      "forks": 634,
+      "added_stars": "1,296 stars this week"
+    },
+    {
+      "title": "helm / helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 30841,
+      "forks": 7994,
+      "added_stars": "266 stars this week"
+    },
+    {
+      "title": "istio / istio",
+      "url": "https://github.com/istio/istio",
+      "description": "Connect, secure, control, and observe services.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 38588,
+      "forks": 8486,
+      "added_stars": "44 stars this week"
+    },
+    {
+      "title": "pocket-id / pocket-id",
+      "url": "https://github.com/pocket-id/pocket-id",
+      "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 10933,
+      "forks": 382,
+      "added_stars": "286 stars this week"
+    },
+    {
+      "title": "Asymptote-Labs / agent-beacon",
+      "url": "https://github.com/Asymptote-Labs/agent-beacon",
+      "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 4481,
+      "forks": 416,
+      "added_stars": "405 stars this week"
     },
     {
       "title": "charmbracelet / crush",
@@ -210,9 +120,109 @@
       "description": "Glamourous agentic coding for all 💘",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 29651,
-      "forks": 2421,
-      "added_stars": "393 stars this week"
+      "stars": 29689,
+      "forks": 2429,
+      "added_stars": "397 stars this week"
+    },
+    {
+      "title": "ollama / ollama",
+      "url": "https://github.com/ollama/ollama",
+      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 190214,
+      "forks": 19603,
+      "added_stars": "951 stars this week"
+    },
+    {
+      "title": "d2lang / d2",
+      "url": "https://github.com/d2lang/d2",
+      "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 26173,
+      "forks": 810,
+      "added_stars": "86 stars this week"
+    },
+    {
+      "title": "avelino / awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 199559,
+      "forks": 13880,
+      "added_stars": "1,661 stars this week"
+    },
+    {
+      "title": "goharbor / harbor",
+      "url": "https://github.com/goharbor/harbor",
+      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 30185,
+      "forks": 5495,
+      "added_stars": "344 stars this week"
+    },
+    {
+      "title": "mostlygeek / llama-swap",
+      "url": "https://github.com/mostlygeek/llama-swap",
+      "description": "Reliable model swapping for any local AI server. Chosen by thousands of users. Batteries included. If we don't have it, you probably don't need it.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 6490,
+      "forks": 596,
+      "added_stars": "75 stars this week"
+    },
+    {
+      "title": "fleetdm / fleet",
+      "url": "https://github.com/fleetdm/fleet",
+      "description": "Open device management",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 7363,
+      "forks": 1232,
+      "added_stars": "44 stars this week"
+    },
+    {
+      "title": "sundowndev / phoneinfoga",
+      "url": "https://github.com/sundowndev/phoneinfoga",
+      "description": "Information gathering framework for phone numbers",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 18886,
+      "forks": 6525,
+      "added_stars": "123 stars this week"
+    },
+    {
+      "title": "CarterPerez-dev / Cybersecurity-Projects",
+      "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
+      "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 10067,
+      "forks": 1487,
+      "added_stars": "245 stars this week"
+    },
+    {
+      "title": "weave-os / router",
+      "url": "https://github.com/weave-os/router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 6473,
+      "forks": 470,
+      "added_stars": "764 stars this week"
+    },
+    {
+      "title": "Armur-Ai / Pentest-Swarm-AI",
+      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3535,
+      "forks": 689,
+      "added_stars": "104 stars this week"
     }
   ]
 }

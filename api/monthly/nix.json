@@ -2,7 +2,7 @@
   "title": "GitHub Nix Languages Daily Trending",
   "description": "Daily Trending of Nix Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 13 Dec 2026 15:26:53 GMT",
+  "pubDate": "Mon, 14 Dec 2026 16:48:47 GMT",
   "items": [
     {
       "title": "NixOS / nixpkgs",
@@ -10,9 +10,9 @@
       "description": "Nix Packages collection & NixOS",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 27153,
-      "forks": 21062,
-      "added_stars": "369 stars this month"
+      "stars": 27161,
+      "forks": 21071,
+      "added_stars": "371 stars this month"
     },
     {
       "title": "nix-community / home-manager",
@@ -20,19 +20,9 @@
       "description": "Manage a user environment using Nix [maintainer=@khaneliman, @rycee]",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 10620,
-      "forks": 2540,
-      "added_stars": "125 stars this month"
-    },
-    {
-      "title": "nix-community / nixos-apple-silicon",
-      "url": "https://github.com/nix-community/nixos-apple-silicon",
-      "description": "Resources to install NixOS bare metal on Apple Silicon Macs [maintainers=@tpwrules,@flokli,@yuyuyureka]",
-      "language": "Nix",
-      "languageColor": "#7e7eff",
-      "stars": 1744,
-      "forks": 179,
-      "added_stars": "28 stars this month"
+      "stars": 10621,
+      "forks": 2542,
+      "added_stars": "127 stars this month"
     },
     {
       "title": "Mic92 / sops-nix",
@@ -40,9 +30,9 @@
       "description": "Atomic secret provisioning for NixOS based on sops",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 3343,
+      "stars": 3344,
       "forks": 250,
-      "added_stars": "76 stars this month"
+      "added_stars": "78 stars this month"
     },
     {
       "title": "nix-darwin / nix-darwin",
@@ -51,18 +41,8 @@
       "language": "Nix",
       "languageColor": "#7e7eff",
       "stars": 6143,
-      "forks": 687,
+      "forks": 686,
       "added_stars": "85 stars this month"
-    },
-    {
-      "title": "nix-community / disko",
-      "url": "https://github.com/nix-community/disko",
-      "description": "Declarative disk partitioning and formatting using nix [maintainers=@lassulus @Enzime @iFreilicht @Mic92 @phaer]",
-      "language": "Nix",
-      "languageColor": "#7e7eff",
-      "stars": 3487,
-      "forks": 348,
-      "added_stars": "58 stars this month"
     },
     {
       "title": "finix-community / finix",
@@ -70,19 +50,19 @@
       "description": "A daily-drivable experimental os, featuring finit as pid 1, to explore the NixOS design space",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 670,
-      "forks": 48,
-      "added_stars": "48 stars this month"
+      "stars": 674,
+      "forks": 49,
+      "added_stars": "53 stars this month"
     },
     {
-      "title": "NixOS / nixos-hardware",
-      "url": "https://github.com/NixOS/nixos-hardware",
-      "description": "A collection of NixOS modules covering hardware quirks.",
+      "title": "nix-community / disko",
+      "url": "https://github.com/nix-community/disko",
+      "description": "Declarative disk partitioning and formatting using nix [maintainers=@lassulus @Enzime @iFreilicht @Mic92 @phaer]",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 3382,
-      "forks": 1017,
-      "added_stars": "25 stars this month"
+      "stars": 3490,
+      "forks": 348,
+      "added_stars": "58 stars this month"
     },
     {
       "title": "numtide / llm-agents.nix",
@@ -92,17 +72,17 @@
       "languageColor": "#7e7eff",
       "stars": 2403,
       "forks": 362,
-      "added_stars": "134 stars this month"
+      "added_stars": "130 stars this month"
     },
     {
-      "title": "supabase / postgres",
-      "url": "https://github.com/supabase/postgres",
-      "description": "PostgreSQL with extensions and Supabase stuff",
+      "title": "NixOS / nixos-hardware",
+      "url": "https://github.com/NixOS/nixos-hardware",
+      "description": "A collection of NixOS modules covering hardware quirks.",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 1811,
-      "forks": 288,
-      "added_stars": "8 stars this month"
+      "stars": 3384,
+      "forks": 1017,
+      "added_stars": "27 stars this month"
     },
     {
       "title": "microvm-nix / microvm.nix",
@@ -110,9 +90,19 @@
       "description": "NixOS MicroVMs",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 3151,
+      "stars": 3152,
       "forks": 251,
       "added_stars": "69 stars this month"
+    },
+    {
+      "title": "supabase / postgres",
+      "url": "https://github.com/supabase/postgres",
+      "description": "PostgreSQL with extensions and Supabase stuff",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 1812,
+      "forks": 288,
+      "added_stars": "8 stars this month"
     }
   ]
 }
