@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 14 Dec 2026 16:44:16 GMT",
+  "pubDate": "Tue, 15 Dec 2026 21:05:16 GMT",
   "items": [
     {
       "title": "abhinavxd / libredesk",
@@ -10,29 +10,29 @@
       "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 4761,
-      "forks": 634,
-      "added_stars": "773 stars today"
+      "stars": 5300,
+      "forks": 718,
+      "added_stars": "702 stars today"
     },
     {
-      "title": "mikefarah / yq",
-      "url": "https://github.com/mikefarah/yq",
-      "description": "yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL and properties processor",
+      "title": "gofiber / fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 16522,
-      "forks": 1865,
-      "added_stars": "14 stars today"
+      "stars": 40438,
+      "forks": 2278,
+      "added_stars": "28 stars today"
     },
     {
-      "title": "vshulcz / deja-vu",
-      "url": "https://github.com/vshulcz/deja-vu",
-      "description": "Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.",
+      "title": "aquasecurity / trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 1872,
-      "forks": 251,
-      "added_stars": "43 stars today"
+      "stars": 40267,
+      "forks": 1045,
+      "added_stars": "48 stars today"
     },
     {
       "title": "BaaRai / ARTEX",
@@ -40,99 +40,19 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 41245,
-      "forks": 14981,
+      "stars": 42715,
+      "forks": 15364,
       "added_stars": "1,296 stars today"
     },
     {
-      "title": "sqlc-dev / sqlc",
-      "url": "https://github.com/sqlc-dev/sqlc",
-      "description": "Generate type-safe code from SQL",
+      "title": "jiwoochris / artex-global",
+      "url": "https://github.com/jiwoochris/artex-global",
+      "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 18679,
-      "forks": 1228,
-      "added_stars": "12 stars today"
-    },
-    {
-      "title": "mudler / LocalAI",
-      "url": "https://github.com/mudler/LocalAI",
-      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 50874,
-      "forks": 4698,
-      "added_stars": "24 stars today"
-    },
-    {
-      "title": "weave-os / router",
-      "url": "https://github.com/weave-os/router",
-      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 6473,
-      "forks": 470,
-      "added_stars": "41 stars today"
-    },
-    {
-      "title": "HuskerMinion / techo5",
-      "url": "https://github.com/HuskerMinion/techo5",
-      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 1119,
-      "forks": 197,
-      "added_stars": "18 stars today"
-    },
-    {
-      "title": "moonD4rk / HackBrowserData",
-      "url": "https://github.com/moonD4rk/HackBrowserData",
-      "description": "Decrypt and export passwords, cookies, history and more from 20 browsers on Windows, macOS and Linux. For authorized security research, incident response and DFIR.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 15039,
-      "forks": 1859,
-      "added_stars": "38 stars today"
-    },
-    {
-      "title": "gotify / server",
-      "url": "https://github.com/gotify/server",
-      "description": "A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui)",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 16404,
-      "forks": 917,
-      "added_stars": "83 stars today"
-    },
-    {
-      "title": "restic / restic",
-      "url": "https://github.com/restic/restic",
-      "description": "Fast, secure, efficient backup program",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 37939,
-      "forks": 2046,
-      "added_stars": "33 stars today"
-    },
-    {
-      "title": "simulot / immich-go",
-      "url": "https://github.com/simulot/immich-go",
-      "description": "An alternative to the immich-CLI command that doesn't depend on nodejs installation. It tries its best for importing google photos takeout archives.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 7316,
-      "forks": 295,
-      "added_stars": "4 stars today"
-    },
-    {
-      "title": "prometheus / alertmanager",
-      "url": "https://github.com/prometheus/alertmanager",
-      "description": "Prometheus Alertmanager",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 8745,
-      "forks": 2540,
-      "added_stars": "4 stars today"
+      "stars": 6522,
+      "forks": 4674,
+      "added_stars": "56 stars today"
     },
     {
       "title": "d2lang / d2",
@@ -140,69 +60,159 @@
       "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 26173,
-      "forks": 810,
-      "added_stars": "40 stars today"
+      "stars": 26197,
+      "forks": 814,
+      "added_stars": "21 stars today"
     },
     {
-      "title": "go-gitea / gitea",
-      "url": "https://github.com/go-gitea/gitea",
-      "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
+      "title": "razeencheng / iosbackup",
+      "url": "https://github.com/razeencheng/iosbackup",
+      "description": "A self-hosted iPhone/iPad backup tool for NAS/Linux, with USB/Wi-Fi support, scheduled backups, encryption, and notifications. 丨 自托管的 iPhone/iPad 备份工具，通过 USB 或 Wi-Fi 备份到 NAS/Linux，支持定时备份、加密和通知。",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 59632,
-      "forks": 7510,
+      "stars": 563,
+      "forks": 58,
+      "added_stars": "67 stars today"
+    },
+    {
+      "title": "vshulcz / deja-vu",
+      "url": "https://github.com/vshulcz/deja-vu",
+      "description": "Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1909,
+      "forks": 263,
+      "added_stars": "42 stars today"
+    },
+    {
+      "title": "mikefarah / yq",
+      "url": "https://github.com/mikefarah/yq",
+      "description": "yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL and properties processor",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 16466,
+      "forks": 1815,
+      "added_stars": "15 stars today"
+    },
+    {
+      "title": "gotify / server",
+      "url": "https://github.com/gotify/server",
+      "description": "A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui)",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 16525,
+      "forks": 922,
+      "added_stars": "101 stars today"
+    },
+    {
+      "title": "safing / portmaster",
+      "url": "https://github.com/safing/portmaster",
+      "description": "🏔 Love Freedom - ❌ Block Mass Surveillance",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 14461,
+      "forks": 646,
+      "added_stars": "66 stars today"
+    },
+    {
+      "title": "google / ax",
+      "url": "https://github.com/google/ax",
+      "description": "Agent Executor (AX) is Google's open agentic orchestration runtime",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 15342,
+      "forks": 863,
+      "added_stars": "25 stars today"
+    },
+    {
+      "title": "Wei-Shaw / sub2api",
+      "url": "https://github.com/Wei-Shaw/sub2api",
+      "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 47517,
+      "forks": 10350,
+      "added_stars": "79 stars today"
+    },
+    {
+      "title": "vxcontrol / pentagi",
+      "url": "https://github.com/vxcontrol/pentagi",
+      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 36267,
+      "forks": 5977,
+      "added_stars": "72 stars today"
+    },
+    {
+      "title": "Autumn-27 / ScopeSentry",
+      "url": "https://github.com/Autumn-27/ScopeSentry",
+      "description": "ScopeSentry-Cyberspace mapping, subdomain enumeration, port scanning, sensitive information discovery, vulnerability scanning, distributed nodes",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2961,
+      "forks": 836,
       "added_stars": "26 stars today"
     },
     {
-      "title": "kubeflow / pipelines",
-      "url": "https://github.com/kubeflow/pipelines",
-      "description": "Machine Learning Pipelines for Kubeflow",
+      "title": "restic / restic",
+      "url": "https://github.com/restic/restic",
+      "description": "Fast, secure, efficient backup program",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 4286,
-      "forks": 2244,
-      "added_stars": "2 stars today"
+      "stars": 37886,
+      "forks": 2050,
+      "added_stars": "31 stars today"
     },
     {
-      "title": "aldinokemal / go-whatsapp-web-multidevice",
-      "url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
-      "description": "GOWA - WhatsApp REST API with support for UI, Voice Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
+      "title": "rasonyang / ai-native-callcenter",
+      "url": "https://github.com/rasonyang/ai-native-callcenter",
+      "description": "Open-source, self-hosted API-first AI call center: AI talks, code controls the call. AI agents answer every call; humans take over without dropping it. Runs on FreeSWITCH with your SIP trunk and realtime model (OpenAI, Gemini Live, Grok, Qwen, Doubao, or any compatible gateway).",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 5202,
-      "forks": 1278,
-      "added_stars": "5 stars today"
+      "stars": 977,
+      "forks": 213,
+      "added_stars": "16 stars today"
     },
     {
-      "title": "OpenListTeam / OpenList",
-      "url": "https://github.com/OpenListTeam/OpenList",
-      "description": "A new AList Fork to Anti Trust Crisis",
+      "title": "agent-substrate / substrate",
+      "url": "https://github.com/agent-substrate/substrate",
+      "description": "Agent Substrate: the core system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 26205,
-      "forks": 2553,
-      "added_stars": "24 stars today"
+      "stars": 9070,
+      "forks": 1035,
+      "added_stars": "33 stars today"
     },
     {
-      "title": "sundowndev / phoneinfoga",
-      "url": "https://github.com/sundowndev/phoneinfoga",
-      "description": "Information gathering framework for phone numbers",
+      "title": "keploy / keploy",
+      "url": "https://github.com/keploy/keploy",
+      "description": "Open-source platform for creating safe, isolated production sandboxes for API, integration, and E2E testing.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 18886,
-      "forks": 6525,
+      "stars": 20241,
+      "forks": 2512,
+      "added_stars": "22 stars today"
+    },
+    {
+      "title": "milvus-io / milvus",
+      "url": "https://github.com/milvus-io/milvus",
+      "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 46880,
+      "forks": 4376,
       "added_stars": "12 stars today"
     },
     {
-      "title": "egoist / mygo",
-      "url": "https://github.com/egoist/mygo",
-      "description": "Develop desktop apps with native UI or web frontend in Go",
+      "title": "jesseduffield / lazygit",
+      "url": "https://github.com/jesseduffield/lazygit",
+      "description": "simple terminal UI for git commands",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 8404,
-      "forks": 588,
-      "added_stars": "109 stars today"
+      "stars": 84455,
+      "forks": 3264,
+      "added_stars": "28 stars today"
     }
   ]
 }

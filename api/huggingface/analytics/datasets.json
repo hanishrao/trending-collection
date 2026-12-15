@@ -1,15 +1,20 @@
 {
-  "updated_at": "2026-12-14T16:41:57.935334+00:00",
-  "snapshot_date": "2026-12-14",
+  "updated_at": "2026-12-15T21:02:50.871645+00:00",
+  "snapshot_date": "2026-12-15",
   "tracking_started": "2026-11-03",
-  "comparison_date": "2026-12-13",
+  "comparison_date": "2026-12-14",
   "comparison_interval_days": 1,
-  "window_start": "2026-12-08",
+  "window_start": "2026-12-09",
   "observed_days_7d": 7,
   "window_days": 7,
   "sample_limit": 20,
   "scope": "Observed Hugging Face top-20 rankings; positive rank_change means rising.",
   "daily_leaders": [
+    {
+      "date": "2026-12-15",
+      "id": "Vyber07/cyber-security",
+      "url": "https://huggingface.co/datasets/Vyber07/cyber-security"
+    },
     {
       "date": "2026-12-14",
       "id": "Vyber07/cyber-security",
@@ -39,11 +44,6 @@
       "date": "2026-12-09",
       "id": "Vyber07/cyber-security",
       "url": "https://huggingface.co/datasets/Vyber07/cyber-security"
-    },
-    {
-      "date": "2026-12-08",
-      "id": "Vyber07/cyber-security",
-      "url": "https://huggingface.co/datasets/Vyber07/cyber-security"
     }
   ],
   "items": [
@@ -55,7 +55,7 @@
       "first_seen": "2026-11-03",
       "appearances_7d": 7,
       "rank_change": 0,
-      "likes_change": 60
+      "likes_change": 83
     },
     {
       "id": "google/physical-engineerings-last-exam",
@@ -65,7 +65,7 @@
       "first_seen": "2026-11-13",
       "appearances_7d": 7,
       "rank_change": 0,
-      "likes_change": 46
+      "likes_change": 71
     },
     {
       "id": "r3nzsec/air-ds-2026-001-artex-mizan-chain",
@@ -73,9 +73,9 @@
       "rank": 3,
       "status": "continuing",
       "first_seen": "2026-12-09",
-      "appearances_7d": 6,
+      "appearances_7d": 7,
       "rank_change": 0,
-      "likes_change": 11
+      "likes_change": 46
     },
     {
       "id": "harness-hub/UltraTerminal",
@@ -85,27 +85,27 @@
       "first_seen": "2026-12-01",
       "appearances_7d": 7,
       "rank_change": 0,
+      "likes_change": 59
+    },
+    {
+      "id": "RPGForgeAI/librivox-character-voices",
+      "url": "https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices",
+      "rank": 5,
+      "status": "continuing",
+      "first_seen": "2026-12-05",
+      "appearances_7d": 7,
+      "rank_change": 1,
       "likes_change": 36
     },
     {
       "id": "commoncrawl/atlantic-cc-v1.0",
       "url": "https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0",
-      "rank": 5,
-      "status": "continuing",
-      "first_seen": "2026-12-05",
-      "appearances_7d": 7,
-      "rank_change": 0,
-      "likes_change": 33
-    },
-    {
-      "id": "RPGForgeAI/librivox-character-voices",
-      "url": "https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices",
       "rank": 6,
       "status": "continuing",
       "first_seen": "2026-12-05",
       "appearances_7d": 7,
-      "rank_change": 0,
-      "likes_change": 32
+      "rank_change": -1,
+      "likes_change": 44
     },
     {
       "id": "nvidia/simready-assets",
@@ -115,7 +115,7 @@
       "first_seen": "2026-11-03",
       "appearances_7d": 7,
       "rank_change": 0,
-      "likes_change": 37
+      "likes_change": 47
     },
     {
       "id": "AmphionLive/EmiliaDuplex",
@@ -123,119 +123,119 @@
       "rank": 8,
       "status": "continuing",
       "first_seen": "2026-12-10",
-      "appearances_7d": 5,
-      "rank_change": 2,
-      "likes_change": 30
-    },
-    {
-      "id": "weightspacelabs/theta-embeddings",
-      "url": "https://huggingface.co/datasets/weightspacelabs/theta-embeddings",
-      "rank": 9,
-      "status": "continuing",
-      "first_seen": "2026-12-10",
-      "appearances_7d": 5,
-      "rank_change": 4,
-      "likes_change": 26
+      "appearances_7d": 6,
+      "rank_change": 0,
+      "likes_change": 36
     },
     {
       "id": "MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
       "url": "https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x",
-      "rank": 10,
+      "rank": 9,
       "status": "continuing",
       "first_seen": "2026-11-03",
       "appearances_7d": 7,
       "rank_change": 1,
-      "likes_change": 26
+      "likes_change": 33
     },
     {
-      "id": "liumindmind/Fable-Kawaii-3D-ThreeJS",
-      "url": "https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS",
-      "rank": 11,
-      "status": "continuing",
-      "first_seen": "2026-11-30",
-      "appearances_7d": 7,
-      "rank_change": -2,
-      "likes_change": 27
-    },
-    {
-      "id": "LumineResearch/Lumine2-data",
-      "url": "https://huggingface.co/datasets/LumineResearch/Lumine2-data",
-      "rank": 12,
-      "status": "continuing",
-      "first_seen": "2026-12-02",
-      "appearances_7d": 7,
-      "rank_change": -4,
-      "likes_change": 35
-    },
-    {
-      "id": "ArnieRamesh/CounterStrike-Dataset",
-      "url": "https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset",
-      "rank": 13,
-      "status": "continuing",
-      "first_seen": "2026-12-02",
-      "appearances_7d": 7,
-      "rank_change": -1,
-      "likes_change": 30
-    },
-    {
-      "id": "harness-hub/UltraCyber",
-      "url": "https://huggingface.co/datasets/harness-hub/UltraCyber",
-      "rank": 14,
+      "id": "weightspacelabs/theta-embeddings",
+      "url": "https://huggingface.co/datasets/weightspacelabs/theta-embeddings",
+      "rank": 10,
       "status": "continuing",
       "first_seen": "2026-12-10",
-      "appearances_7d": 5,
-      "rank_change": 0,
-      "likes_change": 33
+      "appearances_7d": 6,
+      "rank_change": -1,
+      "likes_change": 51
     },
     {
       "id": "markov-ai/cad-1000-hours",
       "url": "https://huggingface.co/datasets/markov-ai/cad-1000-hours",
-      "rank": 15,
+      "rank": 11,
       "status": "continuing",
       "first_seen": "2026-12-09",
-      "appearances_7d": 6,
-      "rank_change": 0,
+      "appearances_7d": 7,
+      "rank_change": 4,
+      "likes_change": 45
+    },
+    {
+      "id": "liumindmind/Fable-Kawaii-3D-ThreeJS",
+      "url": "https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS",
+      "rank": 12,
+      "status": "continuing",
+      "first_seen": "2026-11-30",
+      "appearances_7d": 7,
+      "rank_change": -1,
       "likes_change": 43
     },
     {
-      "id": "actava/verticalexploit",
-      "url": "https://huggingface.co/datasets/actava/verticalexploit",
-      "rank": 16,
+      "id": "harness-hub/UltraCyber",
+      "url": "https://huggingface.co/datasets/harness-hub/UltraCyber",
+      "rank": 13,
       "status": "continuing",
-      "first_seen": "2026-12-08",
-      "appearances_7d": 7,
-      "rank_change": 0,
-      "likes_change": 26
+      "first_seen": "2026-12-10",
+      "appearances_7d": 6,
+      "rank_change": 1,
+      "likes_change": 30
     },
     {
       "id": "biglam/europeana-newspaper-photographs",
       "url": "https://huggingface.co/datasets/biglam/europeana-newspaper-photographs",
-      "rank": 17,
-      "status": "new",
+      "rank": 14,
+      "status": "continuing",
       "first_seen": "2026-12-14",
-      "appearances_7d": 1,
-      "rank_change": null,
-      "likes_change": null
+      "appearances_7d": 2,
+      "rank_change": 3,
+      "likes_change": 47
+    },
+    {
+      "id": "LumineResearch/Lumine2-data",
+      "url": "https://huggingface.co/datasets/LumineResearch/Lumine2-data",
+      "rank": 15,
+      "status": "continuing",
+      "first_seen": "2026-12-02",
+      "appearances_7d": 7,
+      "rank_change": -3,
+      "likes_change": 42
     },
     {
       "id": "DSFFGFG456/fable-5-coding-and-debugging-traces",
       "url": "https://huggingface.co/datasets/DSFFGFG456/fable-5-coding-and-debugging-traces",
+      "rank": 16,
+      "status": "continuing",
+      "first_seen": "2026-12-14",
+      "appearances_7d": 2,
+      "rank_change": 2,
+      "likes_change": 41
+    },
+    {
+      "id": "ArnieRamesh/CounterStrike-Dataset",
+      "url": "https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset",
+      "rank": 17,
+      "status": "continuing",
+      "first_seen": "2026-12-02",
+      "appearances_7d": 7,
+      "rank_change": -4,
+      "likes_change": 28
+    },
+    {
+      "id": "WhitzardAgent/CyberSecurity-1M",
+      "url": "https://huggingface.co/datasets/WhitzardAgent/CyberSecurity-1M",
       "rank": 18,
       "status": "new",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-15",
       "appearances_7d": 1,
       "rank_change": null,
       "likes_change": null
     },
     {
-      "id": "nvidia/USDCraft-Daily-10K",
-      "url": "https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K",
+      "id": "TheAgenticDataCompany/open-yap-1k",
+      "url": "https://huggingface.co/datasets/TheAgenticDataCompany/open-yap-1k",
       "rank": 19,
-      "status": "continuing",
-      "first_seen": "2026-12-05",
-      "appearances_7d": 7,
-      "rank_change": -1,
-      "likes_change": 41
+      "status": "reentry",
+      "first_seen": "2026-11-03",
+      "appearances_7d": 4,
+      "rank_change": null,
+      "likes_change": null
     },
     {
       "id": "AxiomicLabs/DCLM-X",
@@ -243,9 +243,9 @@
       "rank": 20,
       "status": "continuing",
       "first_seen": "2026-12-11",
-      "appearances_7d": 4,
-      "rank_change": -1,
-      "likes_change": 34
+      "appearances_7d": 5,
+      "rank_change": 0,
+      "likes_change": 28
     }
   ]
 }
