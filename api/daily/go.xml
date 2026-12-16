@@ -4,11 +4,11 @@
   <title>GitHub Go Languages Daily Trending</title>
   <description>Daily Trending of Go Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Tue, 15 Dec 2026 21:05:16 GMT</pubDate>
+  <pubDate>Wed, 16 Dec 2026 13:10:34 GMT</pubDate>
   <item>
-    <title>abhinavxd / libredesk</title>
-    <link>https://github.com/abhinavxd/libredesk</link>
-    <description>Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.</description>
+    <title>aquasecurity / trivy</title>
+    <link>https://github.com/aquasecurity/trivy</link>
+    <description>Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
   </item>
   <item>
     <title>gofiber / fiber</title>
@@ -16,9 +16,19 @@
     <description>⚡️ Express inspired web framework written in Go</description>
   </item>
   <item>
-    <title>aquasecurity / trivy</title>
-    <link>https://github.com/aquasecurity/trivy</link>
-    <description>Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
+    <title>grafana / grafana</title>
+    <link>https://github.com/grafana/grafana</link>
+    <description>The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.</description>
+  </item>
+  <item>
+    <title>cockroachdb / cockroach</title>
+    <link>https://github.com/cockroachdb/cockroach</link>
+    <description>CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.</description>
+  </item>
+  <item>
+    <title>moby / moby</title>
+    <link>https://github.com/moby/moby</link>
+    <description>The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems</description>
   </item>
   <item>
     <title>BaaRai / ARTEX</title>
@@ -26,44 +36,74 @@
     <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
   </item>
   <item>
-    <title>jiwoochris / artex-global</title>
-    <link>https://github.com/jiwoochris/artex-global</link>
-    <description>Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)</description>
+    <title>sirupsen / logrus</title>
+    <link>https://github.com/sirupsen/logrus</link>
+    <description>Structured, pluggable logging for Go.</description>
   </item>
   <item>
-    <title>d2lang / d2</title>
-    <link>https://github.com/d2lang/d2</link>
-    <description>D2 is a modern diagram scripting language that turns text to diagrams.</description>
+    <title>docker / compose</title>
+    <link>https://github.com/docker/compose</link>
+    <description>Define and run multi-container applications with Docker</description>
   </item>
   <item>
-    <title>razeencheng / iosbackup</title>
-    <link>https://github.com/razeencheng/iosbackup</link>
-    <description>A self-hosted iPhone/iPad backup tool for NAS/Linux, with USB/Wi-Fi support, scheduled backups, encryption, and notifications. 丨 自托管的 iPhone/iPad 备份工具，通过 USB 或 Wi-Fi 备份到 NAS/Linux，支持定时备份、加密和通知。</description>
+    <title>HelixDB / helix-foundry</title>
+    <link>https://github.com/HelixDB/helix-foundry</link>
+    <description>Connect your company&#x27;s data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.</description>
   </item>
   <item>
-    <title>vshulcz / deja-vu</title>
-    <link>https://github.com/vshulcz/deja-vu</link>
-    <description>Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.</description>
+    <title>misakano7545 / workbuddy2api-panel</title>
+    <link>https://github.com/misakano7545/workbuddy2api-panel</link>
+    <description>把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支</description>
   </item>
   <item>
-    <title>mikefarah / yq</title>
-    <link>https://github.com/mikefarah/yq</link>
-    <description>yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL and properties processor</description>
+    <title>sundowndev / phoneinfoga</title>
+    <link>https://github.com/sundowndev/phoneinfoga</link>
+    <description>Information gathering framework for phone numbers</description>
   </item>
   <item>
-    <title>gotify / server</title>
-    <link>https://github.com/gotify/server</link>
-    <description>A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui)</description>
+    <title>yreidev / workbuddy2api-panel</title>
+    <link>https://github.com/yreidev/workbuddy2api-panel</link>
+    <description>把腾讯 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关。请求头照官方桌面端逐项对齐，主备入口 + HTTPDNS 自动切换，国内 / 国际双域合池，企业号可用 Claude，签到与成长任务全自动，React 管理面板支持一键更新。原版 workbuddy2api-panel 的持续同步增强版，Docker / 单文件部署。</description>
   </item>
   <item>
-    <title>safing / portmaster</title>
-    <link>https://github.com/safing/portmaster</link>
-    <description>🏔 Love Freedom - ❌ Block Mass Surveillance</description>
+    <title>kyverno / kyverno</title>
+    <link>https://github.com/kyverno/kyverno</link>
+    <description>Unified Policy as Code</description>
   </item>
   <item>
-    <title>google / ax</title>
-    <link>https://github.com/google/ax</link>
-    <description>Agent Executor (AX) is Google&#x27;s open agentic orchestration runtime</description>
+    <title>go-gorm / gorm</title>
+    <link>https://github.com/go-gorm/gorm</link>
+    <description>The fantastic ORM library for Golang, aims to be developer friendly</description>
+  </item>
+  <item>
+    <title>open-telemetry / opentelemetry-collector-contrib</title>
+    <link>https://github.com/open-telemetry/opentelemetry-collector-contrib</link>
+    <description>Contrib repository for the OpenTelemetry Collector</description>
+  </item>
+  <item>
+    <title>gitleaks / gitleaks</title>
+    <link>https://github.com/gitleaks/gitleaks</link>
+    <description>Find secrets with Gitleaks 🔑</description>
+  </item>
+  <item>
+    <title>argoproj / argo-rollouts</title>
+    <link>https://github.com/argoproj/argo-rollouts</link>
+    <description>Progressive Delivery for Kubernetes</description>
+  </item>
+  <item>
+    <title>rclone / rclone</title>
+    <link>https://github.com/rclone/rclone</link>
+    <description>&quot;rsync for cloud storage&quot; - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files</description>
+  </item>
+  <item>
+    <title>yetone / magpie</title>
+    <link>https://github.com/yetone/magpie</link>
+    <description>Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.</description>
+  </item>
+  <item>
+    <title>open-telemetry / opentelemetry-collector</title>
+    <link>https://github.com/open-telemetry/opentelemetry-collector</link>
+    <description>OpenTelemetry Collector</description>
   </item>
   <item>
     <title>Wei-Shaw / sub2api</title>
@@ -71,44 +111,9 @@
     <description>Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。</description>
   </item>
   <item>
-    <title>vxcontrol / pentagi</title>
-    <link>https://github.com/vxcontrol/pentagi</link>
-    <description>Fully autonomous AI Agents system capable of performing complex penetration testing tasks</description>
-  </item>
-  <item>
-    <title>Autumn-27 / ScopeSentry</title>
-    <link>https://github.com/Autumn-27/ScopeSentry</link>
-    <description>ScopeSentry-Cyberspace mapping, subdomain enumeration, port scanning, sensitive information discovery, vulnerability scanning, distributed nodes</description>
-  </item>
-  <item>
-    <title>restic / restic</title>
-    <link>https://github.com/restic/restic</link>
-    <description>Fast, secure, efficient backup program</description>
-  </item>
-  <item>
-    <title>rasonyang / ai-native-callcenter</title>
-    <link>https://github.com/rasonyang/ai-native-callcenter</link>
-    <description>Open-source, self-hosted API-first AI call center: AI talks, code controls the call. AI agents answer every call; humans take over without dropping it. Runs on FreeSWITCH with your SIP trunk and realtime model (OpenAI, Gemini Live, Grok, Qwen, Doubao, or any compatible gateway).</description>
-  </item>
-  <item>
-    <title>agent-substrate / substrate</title>
-    <link>https://github.com/agent-substrate/substrate</link>
-    <description>Agent Substrate: the core system</description>
-  </item>
-  <item>
-    <title>keploy / keploy</title>
-    <link>https://github.com/keploy/keploy</link>
-    <description>Open-source platform for creating safe, isolated production sandboxes for API, integration, and E2E testing.</description>
-  </item>
-  <item>
-    <title>milvus-io / milvus</title>
-    <link>https://github.com/milvus-io/milvus</link>
-    <description>Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search</description>
-  </item>
-  <item>
-    <title>jesseduffield / lazygit</title>
-    <link>https://github.com/jesseduffield/lazygit</link>
-    <description>simple terminal UI for git commands</description>
+    <title>grafana / gcx</title>
+    <link>https://github.com/grafana/gcx</link>
+    <description>A CLI for managing Grafana and Grafana Cloud resources. Optimized for agentic usage.</description>
   </item>
 </channel>
 </rss>

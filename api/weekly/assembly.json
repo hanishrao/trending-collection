@@ -2,17 +2,27 @@
   "title": "GitHub Assembly Languages Daily Trending",
   "description": "Daily Trending of Assembly Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 15 Dec 2026 21:07:05 GMT",
+  "pubDate": "Wed, 16 Dec 2026 13:13:15 GMT",
   "items": [
+    {
+      "title": "ZigZagBoi1 / V14.00-v14.23-Research",
+      "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+      "description": "Open-source PS5 14.00-14.23 jailbreak research. Proven WebKit code execution and forged-vtable RIP control on retail 14.00, a full WebKit-to-kernel chain in code with per-firmware offsets, 417 kernel decompilations, 4000+ on-console probes, and every confirmed bug and dead end. Kernel R/W in active development. Clone it and build your own.",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 775,
+      "forks": 152,
+      "added_stars": "179 stars this week"
+    },
     {
       "title": "chrislgarry / Apollo-11",
       "url": "https://github.com/chrislgarry/Apollo-11",
       "description": "Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 77494,
-      "forks": 8346,
-      "added_stars": "254 stars this week"
+      "stars": 77513,
+      "forks": 8349,
+      "added_stars": "230 stars this week"
     },
     {
       "title": "aws / aws-lc",
@@ -20,39 +30,9 @@
       "description": "AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project.",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 901,
-      "forks": 260,
+      "stars": 902,
+      "forks": 261,
       "added_stars": "11 stars this week"
-    },
-    {
-      "title": "ebitengine / purego",
-      "url": "https://github.com/ebitengine/purego",
-      "description": "A library for calling C functions from Go without Cgo",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 4192,
-      "forks": 148,
-      "added_stars": "25 stars this week"
-    },
-    {
-      "title": "openhwfoundation / cva6",
-      "url": "https://github.com/openhwfoundation/cva6",
-      "description": "The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Application class configurations are capable of booting Linux.",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 3249,
-      "forks": 1084,
-      "added_stars": "11 stars this week"
-    },
-    {
-      "title": "apple / swift-crypto",
-      "url": "https://github.com/apple/swift-crypto",
-      "description": "Open-source implementation of a substantial portion of the API of Apple CryptoKit suitable for use on all Swift supported platforms.",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 1752,
-      "forks": 253,
-      "added_stars": "4 stars this week"
     },
     {
       "title": "ROCm / rocm-libraries",
@@ -61,8 +41,28 @@
       "language": "Assembly",
       "languageColor": "#6E4C13",
       "stars": 500,
-      "forks": 507,
-      "added_stars": "9 stars this week"
+      "forks": 509,
+      "added_stars": "8 stars this week"
+    },
+    {
+      "title": "openhwfoundation / cva6",
+      "url": "https://github.com/openhwfoundation/cva6",
+      "description": "The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both application and embedded applications. Application class configurations are capable of booting Linux.",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 3251,
+      "forks": 1087,
+      "added_stars": "11 stars this week"
+    },
+    {
+      "title": "apple / swift-crypto",
+      "url": "https://github.com/apple/swift-crypto",
+      "description": "Open-source implementation of a substantial portion of the API of Apple CryptoKit suitable for use on all Swift supported platforms.",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 1753,
+      "forks": 253,
+      "added_stars": "5 stars this week"
     },
     {
       "title": "BLAKE3-team / BLAKE3",
@@ -70,7 +70,7 @@
       "description": "the official Rust and C implementations of the BLAKE3 cryptographic hash function",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 6578,
+      "stars": 6581,
       "forks": 504,
       "added_stars": "14 stars this week"
     },
@@ -82,27 +82,37 @@
       "languageColor": "#6E4C13",
       "stars": 4216,
       "forks": 828,
-      "added_stars": "43 stars this week"
+      "added_stars": "32 stars this week"
     },
     {
-      "title": "boostorg / context",
-      "url": "https://github.com/boostorg/context",
-      "description": "",
+      "title": "ebitengine / purego",
+      "url": "https://github.com/ebitengine/purego",
+      "description": "A library for calling C functions from Go without Cgo",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 375,
-      "forks": 190,
+      "stars": 4191,
+      "forks": 148,
+      "added_stars": "28 stars this week"
+    },
+    {
+      "title": "Project-Silicium / Mu-Silicium",
+      "url": "https://github.com/Project-Silicium/Mu-Silicium",
+      "description": "Project Mu UEFI Ports for ARM64-Based Devices",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 665,
+      "forks": 393,
+      "added_stars": "14 stars this week"
+    },
+    {
+      "title": "apache / arrow-go",
+      "url": "https://github.com/apache/arrow-go",
+      "description": "Official Go implementation of Apache Arrow",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 432,
+      "forks": 208,
       "added_stars": "2 stars this week"
-    },
-    {
-      "title": "riscv-software-src / riscv-tests",
-      "url": "https://github.com/riscv-software-src/riscv-tests",
-      "description": "",
-      "language": "Assembly",
-      "languageColor": "#6E4C13",
-      "stars": 1278,
-      "forks": 578,
-      "added_stars": "4 stars this week"
     },
     {
       "title": "pq-code-package / mlkem-native",
@@ -110,9 +120,39 @@
       "description": "Secure, fast, and portable C90 implementation of ML-KEM / FIPS 203",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 291,
-      "forks": 93,
-      "added_stars": "12 stars this week"
+      "stars": 293,
+      "forks": 94,
+      "added_stars": "13 stars this week"
+    },
+    {
+      "title": "riscv-software-src / riscv-tests",
+      "url": "https://github.com/riscv-software-src/riscv-tests",
+      "description": "",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 1279,
+      "forks": 578,
+      "added_stars": "4 stars this week"
+    },
+    {
+      "title": "minio / minlz",
+      "url": "https://github.com/minio/minlz",
+      "description": "MinLZ is a LZ77 compressor, focused on realtime data compression",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 197,
+      "forks": 23,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "supranational / blst",
+      "url": "https://github.com/supranational/blst",
+      "description": "Multilingual BLS12-381 signature library",
+      "language": "Assembly",
+      "languageColor": "#6E4C13",
+      "stars": 584,
+      "forks": 243,
+      "added_stars": "2 stars this week"
     },
     {
       "title": "pq-code-package / mldsa-native",
@@ -120,9 +160,9 @@
       "description": "Secure, fast, and portable C90 implementation of ML-DSA / FIPS 204",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 153,
-      "forks": 80,
-      "added_stars": "11 stars this week"
+      "stars": 156,
+      "forks": 81,
+      "added_stars": "9 stars this week"
     },
     {
       "title": "z88dk / z88dk",
@@ -135,14 +175,14 @@
       "added_stars": "4 stars this week"
     },
     {
-      "title": "ThirteenAG / GTAIV.EFLC.FusionFix",
-      "url": "https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix",
-      "description": "This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition",
+      "title": "pret / pokecrystal",
+      "url": "https://github.com/pret/pokecrystal",
+      "description": "Disassembly of Pokémon Crystal",
       "language": "Assembly",
       "languageColor": "#6E4C13",
-      "stars": 3820,
-      "forks": 138,
-      "added_stars": "39 stars this week"
+      "stars": 2574,
+      "forks": 1013,
+      "added_stars": "5 stars this week"
     }
   ]
 }

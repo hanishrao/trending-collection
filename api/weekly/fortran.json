@@ -2,17 +2,27 @@
   "title": "GitHub Fortran Languages Daily Trending",
   "description": "Daily Trending of Fortran Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 15 Dec 2026 21:07:05 GMT",
+  "pubDate": "Wed, 16 Dec 2026 13:13:15 GMT",
   "items": [
+    {
+      "title": "E3SM-Project / E3SM",
+      "url": "https://github.com/E3SM-Project/E3SM",
+      "description": "Energy Exascale Earth System Model source code. NOTE: use \"maint\" branches for your work. Head of master is not validated.",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 454,
+      "forks": 493,
+      "added_stars": "1 star this week"
+    },
     {
       "title": "cp2k / cp2k",
       "url": "https://github.com/cp2k/cp2k",
       "description": "Quantum chemistry and solid state physics software package",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 1260,
-      "forks": 535,
-      "added_stars": "6 stars this week"
+      "stars": 1261,
+      "forks": 536,
+      "added_stars": "7 stars this week"
     },
     {
       "title": "MetOffice / jules",
@@ -21,7 +31,7 @@
       "language": "Fortran",
       "languageColor": "#4d41b1",
       "stars": 30,
-      "forks": 65,
+      "forks": 66,
       "added_stars": "0 stars this week"
     },
     {
@@ -31,17 +41,7 @@
       "language": "Fortran",
       "languageColor": "#4d41b1",
       "stars": 29,
-      "forks": 83,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "MetOffice / lfric_apps",
-      "url": "https://github.com/MetOffice/lfric_apps",
-      "description": "LFRic Applications",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 33,
-      "forks": 135,
+      "forks": 84,
       "added_stars": "0 stars this week"
     },
     {
@@ -55,33 +55,13 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "E3SM-Project / E3SM",
-      "url": "https://github.com/E3SM-Project/E3SM",
-      "description": "Energy Exascale Earth System Model source code. NOTE: use \"maint\" branches for your work. Head of master is not validated.",
+      "title": "MetOffice / lfric_apps",
+      "url": "https://github.com/MetOffice/lfric_apps",
+      "description": "LFRic Applications",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 454,
-      "forks": 493,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "firemodels / fds",
-      "url": "https://github.com/firemodels/fds",
-      "description": "Fire Dynamics Simulator",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 930,
-      "forks": 702,
-      "added_stars": "4 stars this week"
-    },
-    {
-      "title": "JuliaPackaging / Yggdrasil",
-      "url": "https://github.com/JuliaPackaging/Yggdrasil",
-      "description": "Collection of builder repositories for BinaryBuilder.jl",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": 410,
-      "forks": 819,
+      "stars": 33,
+      "forks": 135,
       "added_stars": "0 stars this week"
     },
     {
@@ -95,14 +75,64 @@
       "added_stars": "0 stars this week"
     },
     {
+      "title": "firemodels / fds",
+      "url": "https://github.com/firemodels/fds",
+      "description": "Fire Dynamics Simulator",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 930,
+      "forks": 702,
+      "added_stars": "3 stars this week"
+    },
+    {
+      "title": "Dhondtguido / CalculiX",
+      "url": "https://github.com/Dhondtguido/CalculiX",
+      "description": "This repository contains the source files of CalculiX, a three-dimensional Finite Element Program (www.calculix.de).",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 261,
+      "forks": 95,
+      "added_stars": "13 stars this week"
+    },
+    {
       "title": "grimme-lab / xtb",
       "url": "https://github.com/grimme-lab/xtb",
       "description": "Semiempirical Extended Tight-Binding Program Package",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": 895,
+      "stars": 898,
       "forks": 223,
       "added_stars": "2 stars this week"
+    },
+    {
+      "title": "OpenFAST / openfast",
+      "url": "https://github.com/OpenFAST/openfast",
+      "description": "Main repository for the NLR-supported OpenFAST whole-turbine and FAST.Farm wind farm simulation codes.",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 1004,
+      "forks": 561,
+      "added_stars": "6 stars this week"
+    },
+    {
+      "title": "ecmwf / fckit",
+      "url": "https://github.com/ecmwf/fckit",
+      "description": "A Fortran toolkit for interoperating Fortran with C/C++",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 48,
+      "forks": 21,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "JuliaPackaging / Yggdrasil",
+      "url": "https://github.com/JuliaPackaging/Yggdrasil",
+      "description": "Collection of builder repositories for BinaryBuilder.jl",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": 410,
+      "forks": 819,
+      "added_stars": "0 stars this week"
     }
   ]
 }

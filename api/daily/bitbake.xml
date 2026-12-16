@@ -4,31 +4,16 @@
   <title>GitHub Bitbake Languages Daily Trending</title>
   <description>Daily Trending of Bitbake Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Tue, 15 Dec 2026 21:05:16 GMT</pubDate>
+  <pubDate>Wed, 16 Dec 2026 13:10:34 GMT</pubDate>
+  <item>
+    <title>openbmc / openbmc</title>
+    <link>https://github.com/openbmc/openbmc</link>
+    <description>OpenBMC Distribution</description>
+  </item>
   <item>
     <title>openembedded / meta-openembedded</title>
     <link>https://github.com/openembedded/meta-openembedded</link>
     <description></description>
-  </item>
-  <item>
-    <title>Freescale / meta-freescale</title>
-    <link>https://github.com/Freescale/meta-freescale</link>
-    <description>Layer containing NXP hardware support metadata</description>
-  </item>
-  <item>
-    <title>ros / meta-ros</title>
-    <link>https://github.com/ros/meta-ros</link>
-    <description>OpenEmbedded Layers for ROS 1 and ROS 2</description>
-  </item>
-  <item>
-    <title>nxp-imx / meta-imx</title>
-    <link>https://github.com/nxp-imx/meta-imx</link>
-    <description>i.MX Yocto Project i.MX BSP Layer</description>
-  </item>
-  <item>
-    <title>qualcomm-linux / meta-qcom</title>
-    <link>https://github.com/qualcomm-linux/meta-qcom</link>
-    <description>OpenEmbedded/Yocto Project BSP layer for Qualcomm based platforms</description>
   </item>
   <item>
     <title>sbabic / meta-swupdate</title>
@@ -36,9 +21,9 @@
     <description>Yocto receipes to generate a swupdate rootfilesystem as initrd</description>
   </item>
   <item>
-    <title>OE4T / meta-tegra</title>
-    <link>https://github.com/OE4T/meta-tegra</link>
-    <description>BSP layer for NVIDIA Jetson platforms, based on L4T</description>
+    <title>qualcomm-linux / meta-qcom</title>
+    <link>https://github.com/qualcomm-linux/meta-qcom</link>
+    <description>OpenEmbedded/Yocto Project BSP layer for Qualcomm based platforms</description>
   </item>
   <item>
     <title>kraj / meta-clang</title>
@@ -46,9 +31,24 @@
     <description>Clang C/C++ cross compiler and runtime for OpenEmbedded/Yocto Project</description>
   </item>
   <item>
-    <title>openbmc / openbmc</title>
-    <link>https://github.com/openbmc/openbmc</link>
-    <description>OpenBMC Distribution</description>
+    <title>OE4T / meta-tegra</title>
+    <link>https://github.com/OE4T/meta-tegra</link>
+    <description>BSP layer for NVIDIA Jetson platforms, based on L4T</description>
+  </item>
+  <item>
+    <title>Freescale / meta-freescale</title>
+    <link>https://github.com/Freescale/meta-freescale</link>
+    <description>Layer containing NXP hardware support metadata</description>
+  </item>
+  <item>
+    <title>priv-kweihmann / meta-sca</title>
+    <link>https://github.com/priv-kweihmann/meta-sca</link>
+    <description>Layer for static code analysis and security hardening</description>
+  </item>
+  <item>
+    <title>space-grade-linux / meta-sgl</title>
+    <link>https://github.com/space-grade-linux/meta-sgl</link>
+    <description></description>
   </item>
 </channel>
 </rss>

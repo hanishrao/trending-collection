@@ -4,36 +4,11 @@
   <title>GitHub C Languages Daily Trending</title>
   <description>Daily Trending of C Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Tue, 15 Dec 2026 21:05:16 GMT</pubDate>
-  <item>
-    <title>espressif / esp-drone</title>
-    <link>https://github.com/espressif/esp-drone</link>
-    <description>Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.</description>
-  </item>
-  <item>
-    <title>daijro / camoucat</title>
-    <link>https://github.com/daijro/camoucat</link>
-    <description>🐱 Anti-detect browser based on Mozilla&#x27;s Firefox</description>
-  </item>
-  <item>
-    <title>Gamer92000 / echo-dot-assist</title>
-    <link>https://github.com/Gamer92000/echo-dot-assist</link>
-    <description>Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon&#x27;s mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.</description>
-  </item>
-  <item>
-    <title>shirudo-dev / shirudo</title>
-    <link>https://github.com/shirudo-dev/shirudo</link>
-    <description>eBPF-based security platform</description>
-  </item>
+  <pubDate>Wed, 16 Dec 2026 13:10:34 GMT</pubDate>
   <item>
     <title>Genymobile / scrcpy</title>
     <link>https://github.com/Genymobile/scrcpy</link>
     <description>Display and control your Android device</description>
-  </item>
-  <item>
-    <title>meta / zstd</title>
-    <link>https://github.com/meta/zstd</link>
-    <description>Zstandard - Fast real-time compression algorithm</description>
   </item>
   <item>
     <title>PureDarwin / PureDarwin</title>
@@ -46,9 +21,39 @@
     <description>Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5</description>
   </item>
   <item>
-    <title>tr4m0ryp / tr4mpass</title>
-    <link>https://github.com/tr4m0ryp/tr4mpass</link>
-    <description>Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).</description>
+    <title>karpathy / llama2.c</title>
+    <link>https://github.com/karpathy/llama2.c</link>
+    <description>Inference Llama 2 in one file of pure C</description>
+  </item>
+  <item>
+    <title>JustVugg / colibri</title>
+    <link>https://github.com/JustVugg/colibri</link>
+    <description>A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.</description>
+  </item>
+  <item>
+    <title>apache / nuttx</title>
+    <link>https://github.com/apache/nuttx</link>
+    <description>Apache NuttX is a mature, real-time embedded operating system (RTOS)</description>
+  </item>
+  <item>
+    <title>ImageMagick / ImageMagick</title>
+    <link>https://github.com/ImageMagick/ImageMagick</link>
+    <description>ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms.</description>
+  </item>
+  <item>
+    <title>zephyrproject-rtos / zephyr</title>
+    <link>https://github.com/zephyrproject-rtos/zephyr</link>
+    <description>Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.</description>
+  </item>
+  <item>
+    <title>coolsnowwolf / lede</title>
+    <link>https://github.com/coolsnowwolf/lede</link>
+    <description>Lean&#x27;s LEDE source</description>
+  </item>
+  <item>
+    <title>php / php-src</title>
+    <link>https://github.com/php/php-src</link>
+    <description>The PHP Interpreter</description>
   </item>
   <item>
     <title>Mbed-TLS / mbedtls</title>
@@ -56,9 +61,34 @@
     <description>An open source, portable, easy to use, readable and flexible TLS library, and reference implementation of the PSA Cryptography API. Releases are on a varying cadence, typically around 3 - 6 months between releases.</description>
   </item>
   <item>
-    <title>libretro / RetroArch</title>
-    <link>https://github.com/libretro/RetroArch</link>
-    <description>Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3.</description>
+    <title>openucx / ucx</title>
+    <link>https://github.com/openucx/ucx</link>
+    <description>Unified Communication X (mailing list - https://elist.ornl.gov/mailman/listinfo/ucx-group)</description>
+  </item>
+  <item>
+    <title>systemd / systemd</title>
+    <link>https://github.com/systemd/systemd</link>
+    <description>The systemd System and Service Manager</description>
+  </item>
+  <item>
+    <title>nothings / stb</title>
+    <link>https://github.com/nothings/stb</link>
+    <description>stb single-file public domain libraries for C/C++</description>
+  </item>
+  <item>
+    <title>ventoy / Ventoy</title>
+    <link>https://github.com/ventoy/Ventoy</link>
+    <description>A new bootable USB solution.</description>
+  </item>
+  <item>
+    <title>wolfSSL / wolfssl</title>
+    <link>https://github.com/wolfSSL/wolfssl</link>
+    <description>The wolfSSL library is a small, fast, portable implementation of TLS/SSL for embedded devices to the cloud. wolfSSL supports up to TLS 1.3 and DTLS 1.3! Update to wolfSSL 5.9.1 for the latest CVE fixes.</description>
+  </item>
+  <item>
+    <title>antirez / ds4</title>
+    <link>https://github.com/antirez/ds4</link>
+    <description>DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</description>
   </item>
 </channel>
 </rss>

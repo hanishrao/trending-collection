@@ -2,67 +2,17 @@
   "title": "GitHub C# Languages Daily Trending",
   "description": "Daily Trending of C# Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 15 Dec 2026 21:07:05 GMT",
+  "pubDate": "Wed, 16 Dec 2026 13:13:15 GMT",
   "items": [
-    {
-      "title": "espressif / esp-drone",
-      "url": "https://github.com/espressif/esp-drone",
-      "description": "Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 2627,
-      "forks": 588,
-      "added_stars": "45 stars today"
-    },
-    {
-      "title": "daijro / camoucat",
-      "url": "https://github.com/daijro/camoucat",
-      "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 14684,
-      "forks": 1323,
-      "added_stars": "54 stars today"
-    },
-    {
-      "title": "Gamer92000 / echo-dot-assist",
-      "url": "https://github.com/Gamer92000/echo-dot-assist",
-      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 2426,
-      "forks": 212,
-      "added_stars": "71 stars today"
-    },
-    {
-      "title": "shirudo-dev / shirudo",
-      "url": "https://github.com/shirudo-dev/shirudo",
-      "description": "eBPF-based security platform",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 2875,
-      "forks": 331,
-      "added_stars": "31 stars today"
-    },
     {
       "title": "Genymobile / scrcpy",
       "url": "https://github.com/Genymobile/scrcpy",
       "description": "Display and control your Android device",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 158185,
-      "forks": 14541,
-      "added_stars": "715 stars today"
-    },
-    {
-      "title": "meta / zstd",
-      "url": "https://github.com/meta/zstd",
-      "description": "Zstandard - Fast real-time compression algorithm",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 28505,
-      "forks": 2768,
-      "added_stars": "10 stars today"
+      "stars": 158267,
+      "forks": 14551,
+      "added_stars": "592 stars today"
     },
     {
       "title": "PureDarwin / PureDarwin",
@@ -70,9 +20,9 @@
       "description": "Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 3218,
-      "forks": 268,
-      "added_stars": "94 stars today"
+      "stars": 3255,
+      "forks": 270,
+      "added_stars": "86 stars today"
     },
     {
       "title": "X-F1REBALL-X / HearBridge-PS5",
@@ -80,19 +30,79 @@
       "description": "Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 298,
-      "forks": 23,
-      "added_stars": "16 stars today"
+      "stars": 307,
+      "forks": 25,
+      "added_stars": "12 stars today"
     },
     {
-      "title": "tr4m0ryp / tr4mpass",
-      "url": "https://github.com/tr4m0ryp/tr4mpass",
-      "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
+      "title": "karpathy / llama2.c",
+      "url": "https://github.com/karpathy/llama2.c",
+      "description": "Inference Llama 2 in one file of pure C",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 1724,
-      "forks": 429,
-      "added_stars": "16 stars today"
+      "stars": 20563,
+      "forks": 2708,
+      "added_stars": "6 stars today"
+    },
+    {
+      "title": "JustVugg / colibri",
+      "url": "https://github.com/JustVugg/colibri",
+      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 56737,
+      "forks": 6905,
+      "added_stars": "279 stars today"
+    },
+    {
+      "title": "apache / nuttx",
+      "url": "https://github.com/apache/nuttx",
+      "description": "Apache NuttX is a mature, real-time embedded operating system (RTOS)",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 4171,
+      "forks": 1822,
+      "added_stars": "3 stars today"
+    },
+    {
+      "title": "ImageMagick / ImageMagick",
+      "url": "https://github.com/ImageMagick/ImageMagick",
+      "description": "ImageMagick is a free, open-source software suite for creating, editing, converting, and displaying images. It supports 200+ formats and offers powerful command-line tools and APIs for automation, scripting, and integration across platforms.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 18101,
+      "forks": 1736,
+      "added_stars": "10 stars today"
+    },
+    {
+      "title": "zephyrproject-rtos / zephyr",
+      "url": "https://github.com/zephyrproject-rtos/zephyr",
+      "description": "Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 17368,
+      "forks": 10744,
+      "added_stars": "15 stars today"
+    },
+    {
+      "title": "coolsnowwolf / lede",
+      "url": "https://github.com/coolsnowwolf/lede",
+      "description": "Lean's LEDE source",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 31616,
+      "forks": 18926,
+      "added_stars": "6 stars today"
+    },
+    {
+      "title": "php / php-src",
+      "url": "https://github.com/php/php-src",
+      "description": "The PHP Interpreter",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 41908,
+      "forks": 8552,
+      "added_stars": "6 stars today"
     },
     {
       "title": "Mbed-TLS / mbedtls",
@@ -100,18 +110,68 @@
       "description": "An open source, portable, easy to use, readable and flexible TLS library, and reference implementation of the PSA Cryptography API. Releases are on a varying cadence, typically around 3 - 6 months between releases.",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 7128,
-      "forks": 3055,
-      "added_stars": "5 stars today"
+      "stars": 7126,
+      "forks": 3057,
+      "added_stars": "4 stars today"
     },
     {
-      "title": "libretro / RetroArch",
-      "url": "https://github.com/libretro/RetroArch",
-      "description": "Cross-platform, sophisticated frontend for the libretro API. Licensed GPLv3.",
+      "title": "openucx / ucx",
+      "url": "https://github.com/openucx/ucx",
+      "description": "Unified Communication X (mailing list - https://elist.ornl.gov/mailman/listinfo/ucx-group)",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 14850,
-      "forks": 2420,
+      "stars": 1762,
+      "forks": 661,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "systemd / systemd",
+      "url": "https://github.com/systemd/systemd",
+      "description": "The systemd System and Service Manager",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 17129,
+      "forks": 4925,
+      "added_stars": "2 stars today"
+    },
+    {
+      "title": "nothings / stb",
+      "url": "https://github.com/nothings/stb",
+      "description": "stb single-file public domain libraries for C/C++",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 35235,
+      "forks": 8130,
+      "added_stars": "11 stars today"
+    },
+    {
+      "title": "ventoy / Ventoy",
+      "url": "https://github.com/ventoy/Ventoy",
+      "description": "A new bootable USB solution.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 81992,
+      "forks": 5145,
+      "added_stars": "72 stars today"
+    },
+    {
+      "title": "wolfSSL / wolfssl",
+      "url": "https://github.com/wolfSSL/wolfssl",
+      "description": "The wolfSSL library is a small, fast, portable implementation of TLS/SSL for embedded devices to the cloud. wolfSSL supports up to TLS 1.3 and DTLS 1.3! Update to wolfSSL 5.9.1 for the latest CVE fixes.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 3016,
+      "forks": 1091,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "antirez / ds4",
+      "url": "https://github.com/antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 24617,
+      "forks": 2417,
       "added_stars": "12 stars today"
     }
   ]
