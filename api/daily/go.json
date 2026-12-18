@@ -2,197 +2,77 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 17 Dec 2026 07:59:59 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:37:36 GMT",
   "items": [
-    {
-      "title": "aquasecurity / trivy",
-      "url": "https://github.com/aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 40605,
-      "forks": 1075,
-      "added_stars": "48 stars today"
-    },
     {
       "title": "gofiber / fiber",
       "url": "https://github.com/gofiber/fiber",
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 40787,
-      "forks": 2241,
-      "added_stars": "33 stars today"
+      "stars": 41048,
+      "forks": 2253,
+      "added_stars": "385 stars today"
     },
     {
-      "title": "grafana / grafana",
-      "url": "https://github.com/grafana/grafana",
-      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "title": "aquasecurity / trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 78576,
-      "forks": 15091,
+      "stars": 40914,
+      "forks": 1083,
+      "added_stars": "369 stars today"
+    },
+    {
+      "title": "komari-monitor / komari",
+      "url": "https://github.com/komari-monitor/komari",
+      "description": "A simple server monitor tool.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 7721,
+      "forks": 861,
+      "added_stars": "32 stars today"
+    },
+    {
+      "title": "skyhook-io / radar",
+      "url": "https://github.com/skyhook-io/radar",
+      "description": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 4482,
+      "forks": 299,
+      "added_stars": "17 stars today"
+    },
+    {
+      "title": "vxcontrol / pentagi",
+      "url": "https://github.com/vxcontrol/pentagi",
+      "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 36458,
+      "forks": 6021,
+      "added_stars": "96 stars today"
+    },
+    {
+      "title": "seaweedfs / seaweedfs",
+      "url": "https://github.com/seaweedfs/seaweedfs",
+      "description": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 36654,
+      "forks": 3179,
+      "added_stars": "18 stars today"
+    },
+    {
+      "title": "traefik / traefik",
+      "url": "https://github.com/traefik/traefik",
+      "description": "The Cloud Native Application Proxy",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 66010,
+      "forks": 6381,
       "added_stars": "19 stars today"
-    },
-    {
-      "title": "cockroachdb / cockroach",
-      "url": "https://github.com/cockroachdb/cockroach",
-      "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 32674,
-      "forks": 4191,
-      "added_stars": "4 stars today"
-    },
-    {
-      "title": "moby / moby",
-      "url": "https://github.com/moby/moby",
-      "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 72390,
-      "forks": 19278,
-      "added_stars": "8 stars today"
-    },
-    {
-      "title": "BaaRai / ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 44379,
-      "forks": 15934,
-      "added_stars": "1,276 stars today"
-    },
-    {
-      "title": "sirupsen / logrus",
-      "url": "https://github.com/sirupsen/logrus",
-      "description": "Structured, pluggable logging for Go.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 25773,
-      "forks": 2388,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "NdoleStudio / httpsms",
-      "url": "https://github.com/NdoleStudio/httpsms",
-      "description": "Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 7332,
-      "forks": 1299,
-      "added_stars": "11 stars today"
-    },
-    {
-      "title": "docker / compose",
-      "url": "https://github.com/docker/compose",
-      "description": "Define and run multi-container applications with Docker",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 39293,
-      "forks": 6010,
-      "added_stars": "37 stars today"
-    },
-    {
-      "title": "HelixDB / helix-foundry",
-      "url": "https://github.com/HelixDB/helix-foundry",
-      "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 2702,
-      "forks": 364,
-      "added_stars": "78 stars today"
-    },
-    {
-      "title": "misakano7545 / workbuddy2api-panel",
-      "url": "https://github.com/misakano7545/workbuddy2api-panel",
-      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 1989,
-      "forks": 487,
-      "added_stars": "40 stars today"
-    },
-    {
-      "title": "sundowndev / phoneinfoga",
-      "url": "https://github.com/sundowndev/phoneinfoga",
-      "description": "Information gathering framework for phone numbers",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 18971,
-      "forks": 6572,
-      "added_stars": "39 stars today"
-    },
-    {
-      "title": "yreidev / workbuddy2api-panel",
-      "url": "https://github.com/yreidev/workbuddy2api-panel",
-      "description": "把腾讯 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关。请求头照官方桌面端逐项对齐，主备入口 + HTTPDNS 自动切换，国内 / 国际双域合池，企业号可用 Claude，签到与成长任务全自动，React 管理面板支持一键更新。原版 workbuddy2api-panel 的持续同步增强版，Docker / 单文件部署。",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 324,
-      "forks": 75,
-      "added_stars": "5 stars today"
-    },
-    {
-      "title": "kyverno / kyverno",
-      "url": "https://github.com/kyverno/kyverno",
-      "description": "Unified Policy as Code",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 8458,
-      "forks": 1832,
-      "added_stars": "4 stars today"
-    },
-    {
-      "title": "go-gorm / gorm",
-      "url": "https://github.com/go-gorm/gorm",
-      "description": "The fantastic ORM library for Golang, aims to be developer friendly",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 40029,
-      "forks": 4259,
-      "added_stars": "5 stars today"
-    },
-    {
-      "title": "open-telemetry / opentelemetry-collector-contrib",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib",
-      "description": "Contrib repository for the OpenTelemetry Collector",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 5107,
-      "forks": 4242,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "gitleaks / gitleaks",
-      "url": "https://github.com/gitleaks/gitleaks",
-      "description": "Find secrets with Gitleaks 🔑",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 31879,
-      "forks": 2486,
-      "added_stars": "31 stars today"
-    },
-    {
-      "title": "argoproj / argo-rollouts",
-      "url": "https://github.com/argoproj/argo-rollouts",
-      "description": "Progressive Delivery for Kubernetes",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3655,
-      "forks": 1292,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "rclone / rclone",
-      "url": "https://github.com/rclone/rclone",
-      "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 61745,
-      "forks": 5871,
-      "added_stars": "29 stars today"
     },
     {
       "title": "yetone / magpie",
@@ -200,39 +80,129 @@
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 49683,
-      "forks": 4677,
-      "added_stars": "404 stars today"
+      "stars": 50027,
+      "forks": 4717,
+      "added_stars": "400 stars today"
     },
     {
-      "title": "open-telemetry / opentelemetry-collector",
-      "url": "https://github.com/open-telemetry/opentelemetry-collector",
-      "description": "OpenTelemetry Collector",
+      "title": "temporalio / temporal",
+      "url": "https://github.com/temporalio/temporal",
+      "description": "Temporal service",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 7882,
-      "forks": 2422,
+      "stars": 25147,
+      "forks": 2226,
+      "added_stars": "24 stars today"
+    },
+    {
+      "title": "go-acme / lego",
+      "url": "https://github.com/go-acme/lego",
+      "description": "Let's Encrypt/ACME client and library written in Go",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 10111,
+      "forks": 1205,
+      "added_stars": "9 stars today"
+    },
+    {
+      "title": "dsx-ai-factory / run-ai",
+      "url": "https://github.com/dsx-ai-factory/run-ai",
+      "description": "Run:ai is the AI workload orchestration platform for Kubernetes. This monorepo contains the control plane services, in-cluster Kubernetes operator/controllers, shared libraries and clients, the installer, and the local dev environment.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 821,
+      "forks": 171,
+      "added_stars": "4 stars today"
+    },
+    {
+      "title": "golangci / golangci-lint",
+      "url": "https://github.com/golangci/golangci-lint",
+      "description": "Fast linters runner for Go",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 19603,
+      "forks": 1653,
       "added_stars": "5 stars today"
     },
     {
-      "title": "Wei-Shaw / sub2api",
-      "url": "https://github.com/Wei-Shaw/sub2api",
-      "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+      "title": "zeromicro / go-zero",
+      "url": "https://github.com/zeromicro/go-zero",
+      "description": "A cloud-native Go microservices framework with cli tool for productivity.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 47636,
-      "forks": 10378,
-      "added_stars": "104 stars today"
+      "stars": 33479,
+      "forks": 4337,
+      "added_stars": "4 stars today"
     },
     {
-      "title": "grafana / gcx",
-      "url": "https://github.com/grafana/gcx",
-      "description": "A CLI for managing Grafana and Grafana Cloud resources. Optimized for agentic usage.",
+      "title": "argoproj / argo-workflows",
+      "url": "https://github.com/argoproj/argo-workflows",
+      "description": "Workflow Engine for Kubernetes",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 868,
-      "forks": 83,
-      "added_stars": "1 star today"
+      "stars": 17167,
+      "forks": 3778,
+      "added_stars": "5 stars today"
+    },
+    {
+      "title": "kedacore / keda",
+      "url": "https://github.com/kedacore/keda",
+      "description": "KEDA is a Kubernetes-based Event Driven Autoscaling component. It provides event driven scale for any container running in Kubernetes",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 10784,
+      "forks": 1640,
+      "added_stars": "5 stars today"
+    },
+    {
+      "title": "gitleaks / gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "description": "Find secrets with Gitleaks 🔑",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 31920,
+      "forks": 2487,
+      "added_stars": "48 stars today"
+    },
+    {
+      "title": "Christ9038 / Ydisks-Xianyu-Helper",
+      "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
+      "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2731,
+      "forks": 710,
+      "added_stars": "15 stars today"
+    },
+    {
+      "title": "sundowndev / phoneinfoga",
+      "url": "https://github.com/sundowndev/phoneinfoga",
+      "description": "Information gathering framework for phone numbers",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 19000,
+      "forks": 6584,
+      "added_stars": "49 stars today"
+    },
+    {
+      "title": "go-vikunja / vikunja",
+      "url": "https://github.com/go-vikunja/vikunja",
+      "description": "The task manager you actually own.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 6383,
+      "forks": 933,
+      "added_stars": "6 stars today"
+    },
+    {
+      "title": "open-telemetry / opentelemetry-collector-contrib",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector-contrib",
+      "description": "Contrib repository for the OpenTelemetry Collector",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 5110,
+      "forks": 4241,
+      "added_stars": "5 stars today"
     }
   ]
 }

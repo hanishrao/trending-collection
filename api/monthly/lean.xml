@@ -4,7 +4,7 @@
   <title>GitHub Lean Languages Daily Trending</title>
   <description>Daily Trending of Lean Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Thu, 17 Dec 2026 08:04:33 GMT</pubDate>
+  <pubDate>Fri, 18 Dec 2026 07:42:23 GMT</pubDate>
   <item>
     <title>anthropics / formal-math</title>
     <link>https://github.com/anthropics/formal-math</link>
@@ -36,14 +36,14 @@
     <description>Helper toolkit for creating your own Lean 4 UserWidgets</description>
   </item>
   <item>
-    <title>leanprover-community / aesop</title>
-    <link>https://github.com/leanprover-community/aesop</link>
-    <description>White-box automation for Lean 4</description>
-  </item>
-  <item>
     <title>leanprover-community / batteries</title>
     <link>https://github.com/leanprover-community/batteries</link>
     <description>The &quot;batteries included&quot; extended library for the Lean programming language and theorem prover</description>
+  </item>
+  <item>
+    <title>leanprover-community / aesop</title>
+    <link>https://github.com/leanprover-community/aesop</link>
+    <description>White-box automation for Lean 4</description>
   </item>
   <item>
     <title>leanprover-community / quote4</title>
@@ -56,6 +56,11 @@
     <description>A Lean 4 library for configuring Command Line Interfaces and parsing command line arguments.</description>
   </item>
   <item>
+    <title>leanprover-community / LeanSearchClient</title>
+    <link>https://github.com/leanprover-community/LeanSearchClient</link>
+    <description>Syntax for searching with natural language from Lean, using https://leansearch.net/ (may extend to other services)</description>
+  </item>
+  <item>
     <title>leanprover-community / plausible</title>
     <link>https://github.com/leanprover-community/plausible</link>
     <description></description>
@@ -64,11 +69,6 @@
     <title>leanprover-community / import-graph</title>
     <link>https://github.com/leanprover-community/import-graph</link>
     <description>Tool to analyse the import structure of lean projects.</description>
-  </item>
-  <item>
-    <title>leanprover-community / LeanSearchClient</title>
-    <link>https://github.com/leanprover-community/LeanSearchClient</link>
-    <description>Syntax for searching with natural language from Lean, using https://leansearch.net/ (may extend to other services)</description>
   </item>
   <item>
     <title>leanprover-community / physlib</title>
@@ -89,6 +89,11 @@
     <title>ethereum / EthLib</title>
     <link>https://github.com/ethereum/EthLib</link>
     <description>Formally verified Ethereum primitives, written in Lean.</description>
+  </item>
+  <item>
+    <title>leanEthereum / leanVM</title>
+    <link>https://github.com/leanEthereum/leanVM</link>
+    <description>Minimal zkVM for Ethereum.</description>
   </item>
 </channel>
 </rss>

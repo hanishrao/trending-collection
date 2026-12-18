@@ -4,7 +4,7 @@
   <title>GitHub C++ Languages Daily Trending</title>
   <description>Daily Trending of C++ Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Thu, 17 Dec 2026 08:04:33 GMT</pubDate>
+  <pubDate>Fri, 18 Dec 2026 07:42:23 GMT</pubDate>
   <item>
     <title>bitcoin / bitcoin</title>
     <link>https://github.com/bitcoin/bitcoin</link>
@@ -31,6 +31,11 @@
     <description>A local inference engine for Apple silicon, built around the model.</description>
   </item>
   <item>
+    <title>openvinotoolkit / openvino</title>
+    <link>https://github.com/openvinotoolkit/openvino</link>
+    <description>OpenVINO™ is an open source toolkit for optimizing and deploying AI inference</description>
+  </item>
+  <item>
     <title>jesdga95 / basalt</title>
     <link>https://github.com/jesdga95/basalt</link>
     <description>Local inference engine optimized for NVIDIA Blackwell</description>
@@ -46,19 +51,9 @@
     <description>Tesla Mod — Flipper Zero &amp; ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.</description>
   </item>
   <item>
-    <title>SunshineStream / Sunshine</title>
-    <link>https://github.com/SunshineStream/Sunshine</link>
-    <description>Self-hosted game stream host for Moonlight.</description>
-  </item>
-  <item>
     <title>ggml-org / llama.cpp</title>
     <link>https://github.com/ggml-org/llama.cpp</link>
     <description>LLM inference in C/C++</description>
-  </item>
-  <item>
-    <title>OrcaSlicer / OrcaSlicer</title>
-    <link>https://github.com/OrcaSlicer/OrcaSlicer</link>
-    <description>G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)</description>
   </item>
   <item>
     <title>throneproj / Throne</title>
@@ -66,9 +61,14 @@
     <description>Cross-platform GUI proxy utility (Empowered by sing-box)</description>
   </item>
   <item>
-    <title>Helldez / BigMoeOnEdge</title>
-    <link>https://github.com/Helldez/BigMoeOnEdge</link>
-    <description>Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.</description>
+    <title>Niko1221 / Strata</title>
+    <link>https://github.com/Niko1221/Strata</link>
+    <description>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.</description>
+  </item>
+  <item>
+    <title>SunshineStream / Sunshine</title>
+    <link>https://github.com/SunshineStream/Sunshine</link>
+    <description>Self-hosted game stream host for Moonlight.</description>
   </item>
   <item>
     <title>k2-fsa / sherpa-onnx</title>
@@ -76,9 +76,9 @@
     <description>Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages</description>
   </item>
   <item>
-    <title>Niko1221 / Strata</title>
-    <link>https://github.com/Niko1221/Strata</link>
-    <description>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.</description>
+    <title>Helldez / BigMoeOnEdge</title>
+    <link>https://github.com/Helldez/BigMoeOnEdge</link>
+    <description>Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.</description>
   </item>
   <item>
     <title>mg-chao / snow-shot</title>
@@ -86,24 +86,9 @@
     <description>Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。</description>
   </item>
   <item>
-    <title>microsoft / BitNet</title>
-    <link>https://github.com/microsoft/BitNet</link>
-    <description>Official inference framework for 1-bit LLMs</description>
-  </item>
-  <item>
     <title>godotengine / godot</title>
     <link>https://github.com/godotengine/godot</link>
     <description>Godot Engine – Multi-platform 2D and 3D game engine</description>
-  </item>
-  <item>
-    <title>openvinotoolkit / openvino</title>
-    <link>https://github.com/openvinotoolkit/openvino</link>
-    <description>OpenVINO™ is an open source toolkit for optimizing and deploying AI inference</description>
-  </item>
-  <item>
-    <title>nlohmann / json</title>
-    <link>https://github.com/nlohmann/json</link>
-    <description>JSON for Modern C++</description>
   </item>
   <item>
     <title>ClickHouse / ClickHouse</title>
@@ -111,9 +96,19 @@
     <description>ClickHouse® is a real-time analytics database management system</description>
   </item>
   <item>
-    <title>google / googletest</title>
-    <link>https://github.com/google/googletest</link>
-    <description>GoogleTest - Google Testing and Mocking Framework</description>
+    <title>nlohmann / json</title>
+    <link>https://github.com/nlohmann/json</link>
+    <description>JSON for Modern C++</description>
+  </item>
+  <item>
+    <title>SethRobinson / Patchy</title>
+    <link>https://github.com/SethRobinson/Patchy</link>
+    <description>Open-source image editor focused on PSD compatibility and workflows familiar to Adobe Photoshop users.</description>
+  </item>
+  <item>
+    <title>BruceDevices / firmware</title>
+    <link>https://github.com/BruceDevices/firmware</link>
+    <description>Predatory ESP32 Firmware</description>
   </item>
 </channel>
 </rss>

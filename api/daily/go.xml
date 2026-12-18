@@ -4,101 +4,41 @@
   <title>GitHub Go Languages Daily Trending</title>
   <description>Daily Trending of Go Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Thu, 17 Dec 2026 07:59:59 GMT</pubDate>
-  <item>
-    <title>aquasecurity / trivy</title>
-    <link>https://github.com/aquasecurity/trivy</link>
-    <description>Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
-  </item>
+  <pubDate>Fri, 18 Dec 2026 07:37:36 GMT</pubDate>
   <item>
     <title>gofiber / fiber</title>
     <link>https://github.com/gofiber/fiber</link>
     <description>⚡️ Express inspired web framework written in Go</description>
   </item>
   <item>
-    <title>grafana / grafana</title>
-    <link>https://github.com/grafana/grafana</link>
-    <description>The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.</description>
+    <title>aquasecurity / trivy</title>
+    <link>https://github.com/aquasecurity/trivy</link>
+    <description>Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
   </item>
   <item>
-    <title>cockroachdb / cockroach</title>
-    <link>https://github.com/cockroachdb/cockroach</link>
-    <description>CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.</description>
+    <title>komari-monitor / komari</title>
+    <link>https://github.com/komari-monitor/komari</link>
+    <description>A simple server monitor tool.</description>
   </item>
   <item>
-    <title>moby / moby</title>
-    <link>https://github.com/moby/moby</link>
-    <description>The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems</description>
+    <title>skyhook-io / radar</title>
+    <link>https://github.com/skyhook-io/radar</link>
+    <description>The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what&#x27;s broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.</description>
   </item>
   <item>
-    <title>BaaRai / ARTEX</title>
-    <link>https://github.com/BaaRai/ARTEX</link>
-    <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
+    <title>vxcontrol / pentagi</title>
+    <link>https://github.com/vxcontrol/pentagi</link>
+    <description>Fully autonomous AI Agents system capable of performing complex penetration testing tasks</description>
   </item>
   <item>
-    <title>sirupsen / logrus</title>
-    <link>https://github.com/sirupsen/logrus</link>
-    <description>Structured, pluggable logging for Go.</description>
+    <title>seaweedfs / seaweedfs</title>
+    <link>https://github.com/seaweedfs/seaweedfs</link>
+    <description>SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.</description>
   </item>
   <item>
-    <title>NdoleStudio / httpsms</title>
-    <link>https://github.com/NdoleStudio/httpsms</link>
-    <description>Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported.</description>
-  </item>
-  <item>
-    <title>docker / compose</title>
-    <link>https://github.com/docker/compose</link>
-    <description>Define and run multi-container applications with Docker</description>
-  </item>
-  <item>
-    <title>HelixDB / helix-foundry</title>
-    <link>https://github.com/HelixDB/helix-foundry</link>
-    <description>Connect your company&#x27;s data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.</description>
-  </item>
-  <item>
-    <title>misakano7545 / workbuddy2api-panel</title>
-    <link>https://github.com/misakano7545/workbuddy2api-panel</link>
-    <description>把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支</description>
-  </item>
-  <item>
-    <title>sundowndev / phoneinfoga</title>
-    <link>https://github.com/sundowndev/phoneinfoga</link>
-    <description>Information gathering framework for phone numbers</description>
-  </item>
-  <item>
-    <title>yreidev / workbuddy2api-panel</title>
-    <link>https://github.com/yreidev/workbuddy2api-panel</link>
-    <description>把腾讯 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关。请求头照官方桌面端逐项对齐，主备入口 + HTTPDNS 自动切换，国内 / 国际双域合池，企业号可用 Claude，签到与成长任务全自动，React 管理面板支持一键更新。原版 workbuddy2api-panel 的持续同步增强版，Docker / 单文件部署。</description>
-  </item>
-  <item>
-    <title>kyverno / kyverno</title>
-    <link>https://github.com/kyverno/kyverno</link>
-    <description>Unified Policy as Code</description>
-  </item>
-  <item>
-    <title>go-gorm / gorm</title>
-    <link>https://github.com/go-gorm/gorm</link>
-    <description>The fantastic ORM library for Golang, aims to be developer friendly</description>
-  </item>
-  <item>
-    <title>open-telemetry / opentelemetry-collector-contrib</title>
-    <link>https://github.com/open-telemetry/opentelemetry-collector-contrib</link>
-    <description>Contrib repository for the OpenTelemetry Collector</description>
-  </item>
-  <item>
-    <title>gitleaks / gitleaks</title>
-    <link>https://github.com/gitleaks/gitleaks</link>
-    <description>Find secrets with Gitleaks 🔑</description>
-  </item>
-  <item>
-    <title>argoproj / argo-rollouts</title>
-    <link>https://github.com/argoproj/argo-rollouts</link>
-    <description>Progressive Delivery for Kubernetes</description>
-  </item>
-  <item>
-    <title>rclone / rclone</title>
-    <link>https://github.com/rclone/rclone</link>
-    <description>&quot;rsync for cloud storage&quot; - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files</description>
+    <title>traefik / traefik</title>
+    <link>https://github.com/traefik/traefik</link>
+    <description>The Cloud Native Application Proxy</description>
   </item>
   <item>
     <title>yetone / magpie</title>
@@ -106,19 +46,64 @@
     <description>Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.</description>
   </item>
   <item>
-    <title>open-telemetry / opentelemetry-collector</title>
-    <link>https://github.com/open-telemetry/opentelemetry-collector</link>
-    <description>OpenTelemetry Collector</description>
+    <title>temporalio / temporal</title>
+    <link>https://github.com/temporalio/temporal</link>
+    <description>Temporal service</description>
   </item>
   <item>
-    <title>Wei-Shaw / sub2api</title>
-    <link>https://github.com/Wei-Shaw/sub2api</link>
-    <description>Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。</description>
+    <title>go-acme / lego</title>
+    <link>https://github.com/go-acme/lego</link>
+    <description>Let&#x27;s Encrypt/ACME client and library written in Go</description>
   </item>
   <item>
-    <title>grafana / gcx</title>
-    <link>https://github.com/grafana/gcx</link>
-    <description>A CLI for managing Grafana and Grafana Cloud resources. Optimized for agentic usage.</description>
+    <title>dsx-ai-factory / run-ai</title>
+    <link>https://github.com/dsx-ai-factory/run-ai</link>
+    <description>Run:ai is the AI workload orchestration platform for Kubernetes. This monorepo contains the control plane services, in-cluster Kubernetes operator/controllers, shared libraries and clients, the installer, and the local dev environment.</description>
+  </item>
+  <item>
+    <title>golangci / golangci-lint</title>
+    <link>https://github.com/golangci/golangci-lint</link>
+    <description>Fast linters runner for Go</description>
+  </item>
+  <item>
+    <title>zeromicro / go-zero</title>
+    <link>https://github.com/zeromicro/go-zero</link>
+    <description>A cloud-native Go microservices framework with cli tool for productivity.</description>
+  </item>
+  <item>
+    <title>argoproj / argo-workflows</title>
+    <link>https://github.com/argoproj/argo-workflows</link>
+    <description>Workflow Engine for Kubernetes</description>
+  </item>
+  <item>
+    <title>kedacore / keda</title>
+    <link>https://github.com/kedacore/keda</link>
+    <description>KEDA is a Kubernetes-based Event Driven Autoscaling component. It provides event driven scale for any container running in Kubernetes</description>
+  </item>
+  <item>
+    <title>gitleaks / gitleaks</title>
+    <link>https://github.com/gitleaks/gitleaks</link>
+    <description>Find secrets with Gitleaks 🔑</description>
+  </item>
+  <item>
+    <title>Christ9038 / Ydisks-Xianyu-Helper</title>
+    <link>https://github.com/Christ9038/Ydisks-Xianyu-Helper</link>
+    <description>闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建</description>
+  </item>
+  <item>
+    <title>sundowndev / phoneinfoga</title>
+    <link>https://github.com/sundowndev/phoneinfoga</link>
+    <description>Information gathering framework for phone numbers</description>
+  </item>
+  <item>
+    <title>go-vikunja / vikunja</title>
+    <link>https://github.com/go-vikunja/vikunja</link>
+    <description>The task manager you actually own.</description>
+  </item>
+  <item>
+    <title>open-telemetry / opentelemetry-collector-contrib</title>
+    <link>https://github.com/open-telemetry/opentelemetry-collector-contrib</link>
+    <description>Contrib repository for the OpenTelemetry Collector</description>
   </item>
 </channel>
 </rss>

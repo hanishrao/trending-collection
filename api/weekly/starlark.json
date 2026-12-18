@@ -2,17 +2,27 @@
   "title": "GitHub Starlark Languages Daily Trending",
   "description": "Daily Trending of Starlark Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 17 Dec 2026 08:02:17 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:39:52 GMT",
   "items": [
     {
-      "title": "bazelbuild / bazel-central-registry",
-      "url": "https://github.com/bazelbuild/bazel-central-registry",
-      "description": "The central registry of Bazel modules for the Bzlmod external dependency system.",
+      "title": "bazelbuild / rules_rust",
+      "url": "https://github.com/bazelbuild/rules_rust",
+      "description": "Rust rules for Bazel",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 404,
-      "forks": 1014,
+      "stars": 858,
+      "forks": 706,
       "added_stars": "0 stars this week"
+    },
+    {
+      "title": "googleapis / googleapis",
+      "url": "https://github.com/googleapis/googleapis",
+      "description": "Public interface definitions of Google APIs.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 8866,
+      "forks": 2642,
+      "added_stars": "8 stars this week"
     },
     {
       "title": "bazelbuild / rules_swift",
@@ -25,24 +35,24 @@
       "added_stars": "1 star this week"
     },
     {
-      "title": "googleapis / googleapis",
-      "url": "https://github.com/googleapis/googleapis",
-      "description": "Public interface definitions of Google APIs.",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 8865,
-      "forks": 2642,
-      "added_stars": "8 stars this week"
-    },
-    {
       "title": "uber / hermetic_cc_toolchain",
       "url": "https://github.com/uber/hermetic_cc_toolchain",
       "description": "Bazel C/C++ toolchain for cross-compiling C/C++ programs",
       "language": "Starlark",
       "languageColor": "#76d275",
       "stars": 406,
-      "forks": 95,
+      "forks": 96,
       "added_stars": "0 stars this week"
+    },
+    {
+      "title": "tronbyt / apps",
+      "url": "https://github.com/tronbyt/apps",
+      "description": "Hard Fork of Tidbyt Community Repo",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 72,
+      "forks": 182,
+      "added_stars": "1 star this week"
     },
     {
       "title": "tilt-dev / tilt-extensions",
@@ -52,6 +62,16 @@
       "languageColor": "#76d275",
       "stars": 244,
       "forks": 196,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "bazelbuild / bazel-central-registry",
+      "url": "https://github.com/bazelbuild/bazel-central-registry",
+      "description": "The central registry of Bazel modules for the Bzlmod external dependency system.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 404,
+      "forks": 1014,
       "added_stars": "0 stars this week"
     },
     {
@@ -65,13 +85,13 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "bazelbuild / rules_cc",
-      "url": "https://github.com/bazelbuild/rules_cc",
-      "description": "C++ Rules for Bazel",
+      "title": "bazel-contrib / rules_lint",
+      "url": "https://github.com/bazel-contrib/rules_lint",
+      "description": "Run static analysis tools with Bazel",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 253,
-      "forks": 219,
+      "stars": 163,
+      "forks": 142,
       "added_stars": "0 stars this week"
     },
     {
@@ -85,6 +105,36 @@
       "added_stars": "1 star this week"
     },
     {
+      "title": "bazelbuild / rules_cc",
+      "url": "https://github.com/bazelbuild/rules_cc",
+      "description": "C++ Rules for Bazel",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 253,
+      "forks": 220,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "bazel-contrib / rules_python",
+      "url": "https://github.com/bazel-contrib/rules_python",
+      "description": "Bazel Python Rules",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 696,
+      "forks": 753,
+      "added_stars": "1 star this week"
+    },
+    {
+      "title": "ethpandaops / ethereum-package",
+      "url": "https://github.com/ethpandaops/ethereum-package",
+      "description": "A Kurtosis package that deploys a private, portable, and modular Ethereum devnet",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 488,
+      "forks": 362,
+      "added_stars": "1 star this week"
+    },
+    {
       "title": "bazelbuild / apple_support",
       "url": "https://github.com/bazelbuild/apple_support",
       "description": "Apple support for Bazel rules",
@@ -95,23 +145,23 @@
       "added_stars": "1 star this week"
     },
     {
-      "title": "bazel-contrib / rules_lint",
-      "url": "https://github.com/bazel-contrib/rules_lint",
-      "description": "Run static analysis tools with Bazel",
+      "title": "bazel-contrib / rules_distroless",
+      "url": "https://github.com/bazel-contrib/rules_distroless",
+      "description": "Bazel rules to construct images using https://github.com/GoogleContainerTools/distroless",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 163,
-      "forks": 141,
+      "stars": 105,
+      "forks": 92,
       "added_stars": "0 stars this week"
     },
     {
-      "title": "bazel-contrib / rules_python",
-      "url": "https://github.com/bazel-contrib/rules_python",
-      "description": "Bazel Python Rules",
+      "title": "bazel-contrib / toolchains_llvm",
+      "url": "https://github.com/bazel-contrib/toolchains_llvm",
+      "description": "Clang/LLVM toolchains for Bazel: project-controlled compiler versions, checksum-verified downloads, flexible linker selection, and cross-compilation.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 696,
-      "forks": 752,
+      "stars": 374,
+      "forks": 293,
       "added_stars": "0 stars this week"
     }
   ]

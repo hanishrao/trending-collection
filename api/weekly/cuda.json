@@ -2,7 +2,7 @@
   "title": "GitHub Cuda Languages Daily Trending",
   "description": "Daily Trending of Cuda Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 17 Dec 2026 08:02:17 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:39:52 GMT",
   "items": [
     {
       "title": "flashinfer-ai / flashinfer",
@@ -10,9 +10,9 @@
       "description": "FlashInfer: Kernel Library for LLM Serving",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 7124,
-      "forks": 1966,
-      "added_stars": "37 stars this week"
+      "stars": 7130,
+      "forks": 1972,
+      "added_stars": "38 stars this week"
     },
     {
       "title": "karpathy / llm.c",
@@ -20,9 +20,19 @@
       "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 31729,
+      "stars": 31737,
       "forks": 3855,
-      "added_stars": "75 stars this week"
+      "added_stars": "68 stars this week"
+    },
+    {
+      "title": "deepseek-ai / DeepEP",
+      "url": "https://github.com/deepseek-ai/DeepEP",
+      "description": "DeepEP: an efficient expert-parallel communication library",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": 10527,
+      "forks": 1584,
+      "added_stars": "14 stars this week"
     },
     {
       "title": "NVIDIA / cuopt",
@@ -30,9 +40,9 @@
       "description": "GPU accelerated decision optimization",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 1163,
-      "forks": 277,
-      "added_stars": "16 stars this week"
+      "stars": 1166,
+      "forks": 279,
+      "added_stars": "15 stars this week"
     },
     {
       "title": "NVIDIA / cuvs",
@@ -41,8 +51,8 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": 919,
-      "forks": 283,
-      "added_stars": "0 stars this week"
+      "forks": 284,
+      "added_stars": "1 star this week"
     },
     {
       "title": "NVIDIA / cudf-spark-jni",
@@ -51,7 +61,17 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": 65,
-      "forks": 103,
+      "forks": 104,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "NVIDIA / cub",
+      "url": "https://github.com/NVIDIA/cub",
+      "description": "[ARCHIVED] Cooperative primitives for CUDA C++. See https://github.com/NVIDIA/cccl",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": 1841,
+      "forks": 467,
       "added_stars": "0 stars this week"
     },
     {
@@ -60,19 +80,29 @@
       "description": "DeepGEMM: clean and efficient BLAS kernel library on GPU",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 9284,
-      "forks": 1607,
-      "added_stars": "21 stars this week"
+      "stars": 9286,
+      "forks": 1610,
+      "added_stars": "19 stars this week"
     },
     {
-      "title": "deepseek-ai / DeepEP",
-      "url": "https://github.com/deepseek-ai/DeepEP",
-      "description": "DeepEP: an efficient expert-parallel communication library",
+      "title": "NVIDIA / nccl-tests",
+      "url": "https://github.com/NVIDIA/nccl-tests",
+      "description": "NCCL Tests",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 10520,
-      "forks": 1581,
-      "added_stars": "16 stars this week"
+      "stars": 1720,
+      "forks": 416,
+      "added_stars": "3 stars this week"
+    },
+    {
+      "title": "HenryNdubuaku / intelligent-systems-compendium",
+      "url": "https://github.com/HenryNdubuaku/intelligent-systems-compendium",
+      "description": "Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": 7876,
+      "forks": 982,
+      "added_stars": "36 stars this week"
     },
     {
       "title": "NVIDIA / cuCollections",
@@ -85,14 +115,24 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "mirage-project / mirage",
-      "url": "https://github.com/mirage-project/mirage",
-      "description": "Mirage Persistent Kernel: Compiling LLMs into a MegaKernel",
+      "title": "NVIDIA / raft",
+      "url": "https://github.com/NVIDIA/raft",
+      "description": "RAFT contains fundamental widely-used algorithms and primitives for machine learning and information retrieval. The algorithms are CUDA-accelerated and form building blocks for more easily writing high performance applications.",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 2669,
-      "forks": 290,
-      "added_stars": "13 stars this week"
+      "stars": 1059,
+      "forks": 266,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "thu-ml / SageAttention",
+      "url": "https://github.com/thu-ml/SageAttention",
+      "description": "[ICLR2025, ICML2025, NeurIPS2025 Spotlight] Quantized Attention achieves speedup of 2-5x compared to FlashAttention, without losing end-to-end metrics across language, image, and video models.",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": 4046,
+      "forks": 584,
+      "added_stars": "6 stars this week"
     }
   ]
 }

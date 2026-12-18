@@ -2,37 +2,47 @@
   "title": "GitHub Ruby Languages Daily Trending",
   "description": "Daily Trending of Ruby Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 17 Dec 2026 07:59:59 GMT",
+  "pubDate": "Fri, 18 Dec 2026 07:37:36 GMT",
   "items": [
+    {
+      "title": "zammad / zammad",
+      "url": "https://github.com/zammad/zammad",
+      "description": "Zammad is a web based open source helpdesk/customer support system.",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 6215,
+      "forks": 1129,
+      "added_stars": "3 stars today"
+    },
     {
       "title": "rails / rails",
       "url": "https://github.com/rails/rails",
       "description": "Ruby on Rails",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 59095,
-      "forks": 22423,
-      "added_stars": "8 stars today"
+      "stars": 59116,
+      "forks": 22427,
+      "added_stars": "26 stars today"
     },
     {
-      "title": "ruby / ruby",
-      "url": "https://github.com/ruby/ruby",
-      "description": "The Ruby Programming Language",
+      "title": "forem / forem",
+      "url": "https://github.com/forem/forem",
+      "description": "For empowering community 🌱",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 23907,
-      "forks": 5731,
-      "added_stars": "3 stars today"
-    },
-    {
-      "title": "Homebrew / homebrew-core",
-      "url": "https://github.com/Homebrew/homebrew-core",
-      "description": "🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 15732,
-      "forks": 14021,
+      "stars": 22850,
+      "forks": 4209,
       "added_stars": "0 stars today"
+    },
+    {
+      "title": "jekyll / jekyll",
+      "url": "https://github.com/jekyll/jekyll",
+      "description": "🌐 Jekyll is a blog-aware static site generator in Ruby",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 51835,
+      "forks": 10311,
+      "added_stars": "2 stars today"
     },
     {
       "title": "Homebrew / homebrew-cask",
@@ -41,18 +51,28 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": 22353,
-      "forks": 12275,
-      "added_stars": "3 stars today"
+      "forks": 12278,
+      "added_stars": "4 stars today"
     },
     {
-      "title": "postalserver / postal",
-      "url": "https://github.com/postalserver/postal",
-      "description": "📮 A fully featured open source mail delivery platform for incoming & outgoing e-mail",
+      "title": "mastodon / mastodon",
+      "url": "https://github.com/mastodon/mastodon",
+      "description": "Your self-hosted, globally interconnected microblogging community",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 17040,
-      "forks": 1346,
-      "added_stars": "3 stars today"
+      "stars": 50712,
+      "forks": 7575,
+      "added_stars": "22 stars today"
+    },
+    {
+      "title": "DataDog / dd-trace-rb",
+      "url": "https://github.com/DataDog/dd-trace-rb",
+      "description": "Datadog's client library for Ruby",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 420,
+      "forks": 431,
+      "added_stars": "0 stars today"
     },
     {
       "title": "CMSgov / price-transparency-guide",
@@ -62,7 +82,17 @@
       "languageColor": "#701516",
       "stars": 472,
       "forks": 142,
-      "added_stars": "3 stars today"
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "Freika / dawarich",
+      "url": "https://github.com/Freika/dawarich",
+      "description": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 11167,
+      "forks": 442,
+      "added_stars": "11 stars today"
     },
     {
       "title": "spree / spree",
@@ -70,19 +100,29 @@
       "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 15900,
-      "forks": 5333,
-      "added_stars": "4 stars today"
+      "stars": 15901,
+      "forks": 5331,
+      "added_stars": "2 stars today"
     },
     {
-      "title": "openstreetmap / openstreetmap-website",
-      "url": "https://github.com/openstreetmap/openstreetmap-website",
-      "description": "The Rails application that powers OpenStreetMap",
+      "title": "discourse / discourse",
+      "url": "https://github.com/discourse/discourse",
+      "description": "A platform for community discussion. Free, open, simple.",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 2923,
-      "forks": 1140,
-      "added_stars": "2 stars today"
+      "stars": 48205,
+      "forks": 9065,
+      "added_stars": "7 stars today"
+    },
+    {
+      "title": "Homebrew / homebrew-core",
+      "url": "https://github.com/Homebrew/homebrew-core",
+      "description": "🍻 Default and OSS formulae (built-from-source packages) for the package manager for everywhere",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 15730,
+      "forks": 14017,
+      "added_stars": "1 star today"
     },
     {
       "title": "chatwoot / chatwoot",
@@ -90,39 +130,19 @@
       "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 41572,
-      "forks": 10158,
-      "added_stars": "46 stars today"
+      "stars": 41622,
+      "forks": 10170,
+      "added_stars": "56 stars today"
     },
     {
-      "title": "jekyll / jekyll",
-      "url": "https://github.com/jekyll/jekyll",
-      "description": "🌐 Jekyll is a blog-aware static site generator in Ruby",
+      "title": "ruby / ruby",
+      "url": "https://github.com/ruby/ruby",
+      "description": "The Ruby Programming Language",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 51834,
-      "forks": 10311,
-      "added_stars": "5 stars today"
-    },
-    {
-      "title": "dependabot / dependabot-core",
-      "url": "https://github.com/dependabot/dependabot-core",
-      "description": "🤖 Dependabot's core logic for creating update PRs.",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 5909,
-      "forks": 1642,
+      "stars": 23909,
+      "forks": 5732,
       "added_stars": "2 stars today"
-    },
-    {
-      "title": "wpscanteam / wpscan",
-      "url": "https://github.com/wpscanteam/wpscan",
-      "description": "WPScan WordPress security scanner. Written for security professionals and blog maintainers to test the security of their WordPress websites. Contact us via contact@wpscan.com",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 9901,
-      "forks": 1351,
-      "added_stars": "3 stars today"
     },
     {
       "title": "rubysec / ruby-advisory-db",
@@ -141,17 +161,7 @@
       "language": "Ruby",
       "languageColor": "#701516",
       "stars": 1094,
-      "forks": 516,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "ManageIQ / manageiq-ui-classic",
-      "url": "https://github.com/ManageIQ/manageiq-ui-classic",
-      "description": "Classic UI of ManageIQ",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 54,
-      "forks": 379,
+      "forks": 517,
       "added_stars": "0 stars today"
     },
     {
@@ -165,44 +175,44 @@
       "added_stars": "0 stars today"
     },
     {
-      "title": "GSA-TTS / identity-idp",
-      "url": "https://github.com/GSA-TTS/identity-idp",
-      "description": "Login.gov Core App: Identity Provider (IdP)",
+      "title": "agama-project / agama",
+      "url": "https://github.com/agama-project/agama",
+      "description": "A service-based Linux installer",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 605,
-      "forks": 173,
+      "stars": 287,
+      "forks": 88,
       "added_stars": "0 stars today"
     },
     {
-      "title": "rapid7 / metasploit-framework",
-      "url": "https://github.com/rapid7/metasploit-framework",
-      "description": "Metasploit Framework",
+      "title": "ManageIQ / manageiq-ui-classic",
+      "url": "https://github.com/ManageIQ/manageiq-ui-classic",
+      "description": "Classic UI of ManageIQ",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 39839,
-      "forks": 15104,
-      "added_stars": "6 stars today"
-    },
-    {
-      "title": "thewca / worldcubeassociation.org",
-      "url": "https://github.com/thewca/worldcubeassociation.org",
-      "description": "All of the code that runs on worldcubeassociation.org",
-      "language": "Ruby",
-      "languageColor": "#701516",
-      "stars": 418,
-      "forks": 224,
+      "stars": 54,
+      "forks": 379,
       "added_stars": "0 stars today"
     },
     {
-      "title": "publiclab / plots2",
-      "url": "https://github.com/publiclab/plots2",
-      "description": "a collaborative knowledge-exchange platform in Rails; we welcome first-time contributors! 🎈",
+      "title": "e621ng / glutamate",
+      "url": "https://github.com/e621ng/glutamate",
+      "description": "",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": 1023,
-      "forks": 1866,
-      "added_stars": "0 stars today"
+      "stars": 613,
+      "forks": 118,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "demarche-numerique / demarche.numerique.gouv.fr",
+      "url": "https://github.com/demarche-numerique/demarche.numerique.gouv.fr",
+      "description": "Dématérialiser et simplifier les démarches administratives",
+      "language": "Ruby",
+      "languageColor": "#701516",
+      "stars": 284,
+      "forks": 107,
+      "added_stars": "1 star today"
     }
   ]
 }
