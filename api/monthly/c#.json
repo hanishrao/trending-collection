@@ -2,147 +2,97 @@
   "title": "GitHub C# Languages Daily Trending",
   "description": "Daily Trending of C# Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 18 Dec 2026 07:42:23 GMT",
+  "pubDate": "Sat, 19 Dec 2026 07:25:52 GMT",
   "items": [
-    {
-      "title": "VirtualBox / virtualbox",
-      "url": "https://github.com/VirtualBox/virtualbox",
-      "description": "Source code for Oracle VirtualBox",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 1648,
-      "forks": 327,
-      "added_stars": "23 stars today"
-    },
-    {
-      "title": "meta / zstd",
-      "url": "https://github.com/meta/zstd",
-      "description": "Zstandard - Fast real-time compression algorithm",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 28518,
-      "forks": 2776,
-      "added_stars": "7 stars today"
-    },
-    {
-      "title": "JustVugg / colibri",
-      "url": "https://github.com/JustVugg/colibri",
-      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 57022,
-      "forks": 6884,
-      "added_stars": "191 stars today"
-    },
-    {
-      "title": "tianocore / edk2",
-      "url": "https://github.com/tianocore/edk2",
-      "description": "EDK II",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 6489,
-      "forks": 3418,
-      "added_stars": "3 stars today"
-    },
-    {
-      "title": "wasm-micro-runtime / wasm-micro-runtime",
-      "url": "https://github.com/wasm-micro-runtime/wasm-micro-runtime",
-      "description": "WebAssembly Micro Runtime (WAMR)",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 6262,
-      "forks": 906,
-      "added_stars": "2 stars today"
-    },
     {
       "title": "php / php-src",
       "url": "https://github.com/php/php-src",
       "description": "The PHP Interpreter",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 41928,
-      "forks": 8562,
-      "added_stars": "17 stars today"
+      "stars": 42009,
+      "forks": 8566,
+      "added_stars": "24 stars today"
     },
     {
-      "title": "libuv / libuv",
-      "url": "https://github.com/libuv/libuv",
-      "description": "Cross-platform asynchronous I/O",
+      "title": "VirtualBox / virtualbox",
+      "url": "https://github.com/VirtualBox/virtualbox",
+      "description": "Source code for Oracle VirtualBox",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 27391,
-      "forks": 4042,
+      "stars": 1688,
+      "forks": 376,
+      "added_stars": "43 stars today"
+    },
+    {
+      "title": "madler / zlib",
+      "url": "https://github.com/madler/zlib",
+      "description": "A massively spiffy yet delicately unobtrusive compression library.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 7433,
+      "forks": 2959,
+      "added_stars": "16 stars today"
+    },
+    {
+      "title": "henrypp / memreduct",
+      "url": "https://github.com/henrypp/memreduct",
+      "description": "Lightweight real-time memory management application to monitor and clean system memory on your computer.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 11747,
+      "forks": 659,
+      "added_stars": "38 stars today"
+    },
+    {
+      "title": "antirez / ds4",
+      "url": "https://github.com/antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 24735,
+      "forks": 2439,
+      "added_stars": "75 stars today"
+    },
+    {
+      "title": "MacsInSpace / mib-cluster-map",
+      "url": "https://github.com/MacsInSpace/mib-cluster-map",
+      "description": "Your phone's map on the digital cluster of VW-group cars with a Harman MIB2/MIB2.5: FREE! Android Auto and Car Play (testing) maps, or turn-arrow, SD-card installer. Pulling as many other projects fixes and ideas as we can find to build support for the widest supporting range of cars. Credits below.",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 433,
+      "forks": 48,
+      "added_stars": "31 stars today"
+    },
+    {
+      "title": "tr4m0ryp / tr4mpass",
+      "url": "https://github.com/tr4m0ryp/tr4mpass",
+      "description": "Free, open-source iCloud activation lock bypass tool. Remove iCloud lock from iPhone 5s through iPhone 15 Pro (iOS 12-26.1). Fully offline -- no servers, no payments. Supports checkm8 (A5-A11) and session activation (A12+).",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 1757,
+      "forks": 433,
+      "added_stars": "12 stars today"
+    },
+    {
+      "title": "coolsnowwolf / lede",
+      "url": "https://github.com/coolsnowwolf/lede",
+      "description": "Lean's LEDE source",
+      "language": "C",
+      "languageColor": "#555555",
+      "stars": 31619,
+      "forks": 18916,
       "added_stars": "4 stars today"
     },
     {
-      "title": "Mbed-TLS / mbedtls",
-      "url": "https://github.com/Mbed-TLS/mbedtls",
-      "description": "An open source, portable, easy to use, readable and flexible TLS library, and reference implementation of the PSA Cryptography API. Releases are on a varying cadence, typically around 3 - 6 months between releases.",
+      "title": "openssl / openssl",
+      "url": "https://github.com/openssl/openssl",
+      "description": "General purpose TLS and crypto library",
       "language": "C",
       "languageColor": "#555555",
-      "stars": 7125,
-      "forks": 3062,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "Revivedx / SavageWindRecomp",
-      "url": "https://github.com/Revivedx/SavageWindRecomp",
-      "description": "Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 6073,
-      "forks": 352,
-      "added_stars": "49 stars today"
-    },
-    {
-      "title": "eclipse-mosquitto / mosquitto",
-      "url": "https://github.com/eclipse-mosquitto/mosquitto",
-      "description": "Eclipse Mosquitto - An open source MQTT broker",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 11585,
-      "forks": 2690,
-      "added_stars": "9 stars today"
-    },
-    {
-      "title": "zephyrproject-rtos / zephyr",
-      "url": "https://github.com/zephyrproject-rtos/zephyr",
-      "description": "Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scalable, optimized, secure RTOS for multiple hardware architectures.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 17378,
-      "forks": 10758,
-      "added_stars": "8 stars today"
-    },
-    {
-      "title": "radareorg / radare2",
-      "url": "https://github.com/radareorg/radare2",
-      "description": "UNIX-like reverse engineering framework and command-line toolset",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 25673,
-      "forks": 3497,
-      "added_stars": "14 stars today"
-    },
-    {
-      "title": "fluent / fluent-bit",
-      "url": "https://github.com/fluent/fluent-bit",
-      "description": "Fast and Lightweight Logs, Metrics and Traces processor for Linux, BSD, OSX and Windows",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 8254,
-      "forks": 2079,
-      "added_stars": "5 stars today"
-    },
-    {
-      "title": "vanhauser-thc / thc-hydra",
-      "url": "https://github.com/vanhauser-thc/thc-hydra",
-      "description": "hydra",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": 12686,
-      "forks": 2734,
-      "added_stars": "7 stars today"
+      "stars": 31746,
+      "forks": 11741,
+      "added_stars": "6 stars today"
     }
   ]
 }

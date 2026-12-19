@@ -4,11 +4,21 @@
   <title>GitHub Bitbake Languages Daily Trending</title>
   <description>Daily Trending of Bitbake Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Fri, 18 Dec 2026 07:37:36 GMT</pubDate>
+  <pubDate>Sat, 19 Dec 2026 07:20:18 GMT</pubDate>
   <item>
-    <title>OE4T / meta-tegra</title>
-    <link>https://github.com/OE4T/meta-tegra</link>
-    <description>BSP layer for NVIDIA Jetson platforms, based on L4T</description>
+    <title>rauc / meta-rauc</title>
+    <link>https://github.com/rauc/meta-rauc</link>
+    <description>Yocto/Open Embedded meta layer for RAUC, the embedded Linux update framework</description>
+  </item>
+  <item>
+    <title>openembedded / meta-openembedded</title>
+    <link>https://github.com/openembedded/meta-openembedded</link>
+    <description></description>
+  </item>
+  <item>
+    <title>openbmc / openbmc</title>
+    <link>https://github.com/openbmc/openbmc</link>
+    <description>OpenBMC Distribution</description>
   </item>
   <item>
     <title>qualcomm-linux / meta-qcom</title>
@@ -16,9 +26,9 @@
     <description>OpenEmbedded/Yocto Project BSP layer for Qualcomm based platforms</description>
   </item>
   <item>
-    <title>openembedded / meta-openembedded</title>
-    <link>https://github.com/openembedded/meta-openembedded</link>
-    <description></description>
+    <title>nxp-imx / meta-imx</title>
+    <link>https://github.com/nxp-imx/meta-imx</link>
+    <description>i.MX Yocto Project i.MX BSP Layer</description>
   </item>
   <item>
     <title>sbabic / meta-swupdate</title>
@@ -36,19 +46,19 @@
     <description>Layer containing NXP hardware support metadata</description>
   </item>
   <item>
+    <title>openembedded / openembedded-core</title>
+    <link>https://github.com/openembedded/openembedded-core</link>
+    <description>The official Git repository is at https://git.openembedded.org/openembedded-core/.</description>
+  </item>
+  <item>
     <title>kraj / meta-clang</title>
     <link>https://github.com/kraj/meta-clang</link>
     <description>Clang C/C++ cross compiler and runtime for OpenEmbedded/Yocto Project</description>
   </item>
   <item>
-    <title>rauc / meta-rauc</title>
-    <link>https://github.com/rauc/meta-rauc</link>
-    <description>Yocto/Open Embedded meta layer for RAUC, the embedded Linux update framework</description>
-  </item>
-  <item>
-    <title>nxp-imx / meta-imx</title>
-    <link>https://github.com/nxp-imx/meta-imx</link>
-    <description>i.MX Yocto Project i.MX BSP Layer</description>
+    <title>OE4T / meta-tegra</title>
+    <link>https://github.com/OE4T/meta-tegra</link>
+    <description>BSP layer for NVIDIA Jetson platforms, based on L4T</description>
   </item>
   <item>
     <title>priv-kweihmann / meta-sca</title>
@@ -56,9 +66,9 @@
     <description>Layer for static code analysis and security hardening</description>
   </item>
   <item>
-    <title>openbmc / openbmc</title>
-    <link>https://github.com/openbmc/openbmc</link>
-    <description>OpenBMC Distribution</description>
+    <title>OpenCentauri / cosmos</title>
+    <link>https://github.com/OpenCentauri/cosmos</link>
+    <description>Yocto Linux project to build a complete mainline Linux-based firmware for the Centauri Carbon printer</description>
   </item>
 </channel>
 </rss>

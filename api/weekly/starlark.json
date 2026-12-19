@@ -2,27 +2,17 @@
   "title": "GitHub Starlark Languages Daily Trending",
   "description": "Daily Trending of Starlark Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 18 Dec 2026 07:39:52 GMT",
+  "pubDate": "Sat, 19 Dec 2026 07:22:35 GMT",
   "items": [
-    {
-      "title": "bazelbuild / rules_rust",
-      "url": "https://github.com/bazelbuild/rules_rust",
-      "description": "Rust rules for Bazel",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 858,
-      "forks": 706,
-      "added_stars": "0 stars this week"
-    },
     {
       "title": "googleapis / googleapis",
       "url": "https://github.com/googleapis/googleapis",
       "description": "Public interface definitions of Google APIs.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 8866,
+      "stars": 8867,
       "forks": 2642,
-      "added_stars": "8 stars this week"
+      "added_stars": "7 stars this week"
     },
     {
       "title": "bazelbuild / rules_swift",
@@ -45,14 +35,24 @@
       "added_stars": "0 stars this week"
     },
     {
+      "title": "bazelbuild / bazel-central-registry",
+      "url": "https://github.com/bazelbuild/bazel-central-registry",
+      "description": "The central registry of Bazel modules for the Bzlmod external dependency system.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 404,
+      "forks": 1016,
+      "added_stars": "0 stars this week"
+    },
+    {
       "title": "tronbyt / apps",
       "url": "https://github.com/tronbyt/apps",
       "description": "Hard Fork of Tidbyt Community Repo",
       "language": "Starlark",
       "languageColor": "#76d275",
       "stars": 72,
-      "forks": 182,
-      "added_stars": "1 star this week"
+      "forks": 183,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "tilt-dev / tilt-extensions",
@@ -60,19 +60,19 @@
       "description": "Extensions for Tilt",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 244,
+      "stars": 245,
       "forks": 196,
-      "added_stars": "0 stars this week"
+      "added_stars": "1 star this week"
     },
     {
-      "title": "bazelbuild / bazel-central-registry",
-      "url": "https://github.com/bazelbuild/bazel-central-registry",
-      "description": "The central registry of Bazel modules for the Bzlmod external dependency system.",
+      "title": "bazel-contrib / rules_python",
+      "url": "https://github.com/bazel-contrib/rules_python",
+      "description": "Bazel Python Rules",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 404,
-      "forks": 1014,
-      "added_stars": "0 stars this week"
+      "stars": 696,
+      "forks": 753,
+      "added_stars": "1 star this week"
     },
     {
       "title": "cncf / xds",
@@ -80,18 +80,28 @@
       "description": "xDS API Working Group",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 273,
+      "stars": 274,
       "forks": 86,
-      "added_stars": "0 stars this week"
+      "added_stars": "1 star this week"
     },
     {
-      "title": "bazel-contrib / rules_lint",
-      "url": "https://github.com/bazel-contrib/rules_lint",
-      "description": "Run static analysis tools with Bazel",
+      "title": "bazelbuild / rules_rust",
+      "url": "https://github.com/bazelbuild/rules_rust",
+      "description": "Rust rules for Bazel",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 163,
-      "forks": 142,
+      "stars": 861,
+      "forks": 708,
+      "added_stars": "2 stars this week"
+    },
+    {
+      "title": "bazelbuild / rules_cc",
+      "url": "https://github.com/bazelbuild/rules_cc",
+      "description": "C++ Rules for Bazel",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 253,
+      "forks": 221,
       "added_stars": "0 stars this week"
     },
     {
@@ -105,24 +115,14 @@
       "added_stars": "1 star this week"
     },
     {
-      "title": "bazelbuild / rules_cc",
-      "url": "https://github.com/bazelbuild/rules_cc",
-      "description": "C++ Rules for Bazel",
+      "title": "bazel-contrib / rules_lint",
+      "url": "https://github.com/bazel-contrib/rules_lint",
+      "description": "Run static analysis tools with Bazel",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 253,
-      "forks": 220,
+      "stars": 163,
+      "forks": 142,
       "added_stars": "0 stars this week"
-    },
-    {
-      "title": "bazel-contrib / rules_python",
-      "url": "https://github.com/bazel-contrib/rules_python",
-      "description": "Bazel Python Rules",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 696,
-      "forks": 753,
-      "added_stars": "1 star this week"
     },
     {
       "title": "ethpandaops / ethereum-package",
@@ -130,9 +130,19 @@
       "description": "A Kurtosis package that deploys a private, portable, and modular Ethereum devnet",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 488,
+      "stars": 489,
       "forks": 362,
-      "added_stars": "1 star this week"
+      "added_stars": "2 stars this week"
+    },
+    {
+      "title": "bazel-contrib / toolchains_llvm",
+      "url": "https://github.com/bazel-contrib/toolchains_llvm",
+      "description": "Clang/LLVM toolchains for Bazel: project-controlled compiler versions, checksum-verified downloads, flexible linker selection, and cross-compilation.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 374,
+      "forks": 293,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "bazelbuild / apple_support",
@@ -145,24 +155,14 @@
       "added_stars": "1 star this week"
     },
     {
-      "title": "bazel-contrib / rules_distroless",
-      "url": "https://github.com/bazel-contrib/rules_distroless",
-      "description": "Bazel rules to construct images using https://github.com/GoogleContainerTools/distroless",
+      "title": "grpc / grpc-proto",
+      "url": "https://github.com/grpc/grpc-proto",
+      "description": "gRPC-defined protobufs for peripheral services such as health checking, load balancing, etc.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 105,
-      "forks": 92,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "bazel-contrib / toolchains_llvm",
-      "url": "https://github.com/bazel-contrib/toolchains_llvm",
-      "description": "Clang/LLVM toolchains for Bazel: project-controlled compiler versions, checksum-verified downloads, flexible linker selection, and cross-compilation.",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 374,
-      "forks": 293,
-      "added_stars": "0 stars this week"
+      "stars": 297,
+      "forks": 117,
+      "added_stars": "1 star this week"
     }
   ]
 }

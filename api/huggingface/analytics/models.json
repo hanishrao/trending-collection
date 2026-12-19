@@ -1,15 +1,20 @@
 {
-  "updated_at": "2026-12-18T07:36:21.610880+00:00",
-  "snapshot_date": "2026-12-18",
+  "updated_at": "2026-12-19T07:17:59.196891+00:00",
+  "snapshot_date": "2026-12-19",
   "tracking_started": "2026-11-03",
-  "comparison_date": "2026-12-17",
+  "comparison_date": "2026-12-18",
   "comparison_interval_days": 1,
-  "window_start": "2026-12-12",
+  "window_start": "2026-12-13",
   "observed_days_7d": 7,
   "window_days": 7,
   "sample_limit": 20,
   "scope": "Observed Hugging Face top-20 rankings; positive rank_change means rising.",
   "daily_leaders": [
+    {
+      "date": "2026-12-19",
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
     {
       "date": "2026-12-18",
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
@@ -39,11 +44,6 @@
       "date": "2026-12-13",
       "id": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
-    },
-    {
-      "date": "2026-12-12",
-      "id": "Qwen/Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     }
   ],
   "items": [
@@ -53,29 +53,29 @@
       "rank": 1,
       "status": "continuing",
       "first_seen": "2026-12-14",
-      "appearances_7d": 5,
+      "appearances_7d": 6,
       "rank_change": 0,
-      "likes_change": 306
-    },
-    {
-      "id": "Qwen/Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "rank": 2,
-      "status": "continuing",
-      "first_seen": "2026-12-04",
-      "appearances_7d": 7,
-      "rank_change": 0,
-      "likes_change": 264
+      "likes_change": 208
     },
     {
       "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "rank": 3,
-      "status": "new",
+      "rank": 2,
+      "status": "continuing",
       "first_seen": "2026-12-18",
-      "appearances_7d": 1,
-      "rank_change": null,
-      "likes_change": null
+      "appearances_7d": 2,
+      "rank_change": 1,
+      "likes_change": 508
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "rank": 3,
+      "status": "continuing",
+      "first_seen": "2026-12-04",
+      "appearances_7d": 7,
+      "rank_change": -1,
+      "likes_change": 127
     },
     {
       "id": "ACE-Music/ACE-Music-V1-Flash",
@@ -85,77 +85,77 @@
       "first_seen": "2026-12-12",
       "appearances_7d": 7,
       "rank_change": 0,
-      "likes_change": 93
-    },
-    {
-      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "rank": 5,
-      "status": "continuing",
-      "first_seen": "2026-12-07",
-      "appearances_7d": 7,
-      "rank_change": 0,
-      "likes_change": 86
+      "likes_change": 54
     },
     {
       "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-      "rank": 6,
+      "rank": 5,
       "status": "continuing",
       "first_seen": "2026-12-05",
       "appearances_7d": 7,
-      "rank_change": -3,
-      "likes_change": 161
+      "rank_change": 1,
+      "likes_change": 49
     },
     {
       "id": "unsloth/Qwen4-35B-A3B-GGUF",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
-      "rank": 7,
+      "rank": 6,
       "status": "continuing",
       "first_seen": "2026-12-05",
       "appearances_7d": 7,
-      "rank_change": -1,
-      "likes_change": 130
+      "rank_change": 1,
+      "likes_change": 48
     },
     {
-      "id": "ukisai/Swift-Qwen4-35B-A3B",
-      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "rank": 7,
+      "status": "continuing",
+      "first_seen": "2026-12-18",
+      "appearances_7d": 2,
+      "rank_change": 7,
+      "likes_change": 203
+    },
+    {
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
       "rank": 8,
       "status": "continuing",
-      "first_seen": "2026-12-12",
-      "appearances_7d": 7,
-      "rank_change": 1,
-      "likes_change": 64
-    },
-    {
-      "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
-      "rank": 9,
-      "status": "continuing",
-      "first_seen": "2026-12-11",
-      "appearances_7d": 7,
-      "rank_change": -1,
-      "likes_change": 104
-    },
-    {
-      "id": "ideogram-ai/Ideogram-4.6-dev",
-      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
-      "rank": 10,
-      "status": "continuing",
-      "first_seen": "2026-12-10",
+      "first_seen": "2026-12-07",
       "appearances_7d": 7,
       "rank_change": -3,
-      "likes_change": 44
+      "likes_change": 13
     },
     {
-      "id": "thinkingmachines/Inkling-2-Mini-Base",
-      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
-      "rank": 11,
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "rank": 9,
+      "status": "new",
+      "first_seen": "2026-12-19",
+      "appearances_7d": 1,
+      "rank_change": null,
+      "likes_change": null
+    },
+    {
+      "id": "LoyalAI/loyal-6gb",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "rank": 10,
       "status": "continuing",
-      "first_seen": "2026-12-13",
-      "appearances_7d": 6,
-      "rank_change": 0,
-      "likes_change": 38
+      "first_seen": "2026-12-17",
+      "appearances_7d": 3,
+      "rank_change": 3,
+      "likes_change": 72
+    },
+    {
+      "id": "apple/FLiTo",
+      "url": "https://huggingface.co/apple/FLiTo",
+      "rank": 11,
+      "status": "new",
+      "first_seen": "2026-12-19",
+      "appearances_7d": 1,
+      "rank_change": null,
+      "likes_change": null
     },
     {
       "id": "Lightricks/LTX-2.5",
@@ -165,87 +165,87 @@
       "first_seen": "2026-11-03",
       "appearances_7d": 7,
       "rank_change": 0,
-      "likes_change": 153
+      "likes_change": 86
     },
     {
-      "id": "LoyalAI/loyal-6gb",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "id": "ukisai/Swift-Qwen4-35B-A3B",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
       "rank": 13,
       "status": "continuing",
-      "first_seen": "2026-12-17",
-      "appearances_7d": 2,
-      "rank_change": 4,
-      "likes_change": 123
+      "first_seen": "2026-12-12",
+      "appearances_7d": 7,
+      "rank_change": -5,
+      "likes_change": 26
     },
     {
-      "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
       "rank": 14,
-      "status": "new",
-      "first_seen": "2026-12-18",
-      "appearances_7d": 1,
-      "rank_change": null,
-      "likes_change": null
-    },
-    {
-      "id": "Cloudflare/clef-2",
-      "url": "https://huggingface.co/Cloudflare/clef-2",
-      "rank": 15,
       "status": "continuing",
-      "first_seen": "2026-12-14",
-      "appearances_7d": 5,
-      "rank_change": -1,
-      "likes_change": 43
-    },
-    {
-      "id": "SteelmanLabs/Dexter-1-0.8B",
-      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-      "rank": 16,
-      "status": "continuing",
-      "first_seen": "2026-12-15",
-      "appearances_7d": 4,
-      "rank_change": -6,
-      "likes_change": 59
+      "first_seen": "2026-12-11",
+      "appearances_7d": 7,
+      "rank_change": -5,
+      "likes_change": 50
     },
     {
       "id": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
       "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
-      "rank": 17,
+      "rank": 15,
       "status": "continuing",
       "first_seen": "2026-12-16",
-      "appearances_7d": 3,
-      "rank_change": -1,
-      "likes_change": 63
-    },
-    {
-      "id": "BILGEM-AI/Bilge-9B-base",
-      "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
-      "rank": 18,
-      "status": "continuing",
-      "first_seen": "2026-12-14",
-      "appearances_7d": 5,
-      "rank_change": -3,
-      "likes_change": 50
-    },
-    {
-      "id": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-      "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-      "rank": 19,
-      "status": "continuing",
-      "first_seen": "2026-12-17",
-      "appearances_7d": 2,
-      "rank_change": 0,
-      "likes_change": 67
+      "appearances_7d": 4,
+      "rank_change": 2,
+      "likes_change": 44
     },
     {
       "id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
       "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
-      "rank": 20,
+      "rank": 16,
       "status": "continuing",
       "first_seen": "2026-12-17",
-      "appearances_7d": 2,
-      "rank_change": 0,
-      "likes_change": 67
+      "appearances_7d": 3,
+      "rank_change": 4,
+      "likes_change": 38
+    },
+    {
+      "id": "Cloudflare/clef-2",
+      "url": "https://huggingface.co/Cloudflare/clef-2",
+      "rank": 17,
+      "status": "continuing",
+      "first_seen": "2026-12-14",
+      "appearances_7d": 6,
+      "rank_change": -2,
+      "likes_change": 13
+    },
+    {
+      "id": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+      "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+      "rank": 18,
+      "status": "continuing",
+      "first_seen": "2026-12-17",
+      "appearances_7d": 3,
+      "rank_change": 1,
+      "likes_change": 43
+    },
+    {
+      "id": "ideogram-ai/Ideogram-4.6-dev",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "rank": 19,
+      "status": "continuing",
+      "first_seen": "2026-12-10",
+      "appearances_7d": 7,
+      "rank_change": -9,
+      "likes_change": 11
+    },
+    {
+      "id": "thinkingmachines/Inkling-2-Mini-Base",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "rank": 20,
+      "status": "continuing",
+      "first_seen": "2026-12-13",
+      "appearances_7d": 7,
+      "rank_change": -9,
+      "likes_change": 13
     }
   ]
 }

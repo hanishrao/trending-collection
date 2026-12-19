@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Daily Trending",
   "description": "Daily Trending of Zig Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 18 Dec 2026 07:39:52 GMT",
+  "pubDate": "Sat, 19 Dec 2026 07:22:35 GMT",
   "items": [
     {
       "title": "lightpanda-io / browser",
@@ -10,9 +10,9 @@
       "description": "Lightpanda: the headless browser designed for AI and automation",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 43453,
-      "forks": 2228,
-      "added_stars": "382 stars this week"
+      "stars": 43502,
+      "forks": 2232,
+      "added_stars": "397 stars this week"
     },
     {
       "title": "ddalcu / mlx-serve",
@@ -20,8 +20,8 @@
       "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 2912,
-      "forks": 331,
+      "stars": 2921,
+      "forks": 332,
       "added_stars": "93 stars this week"
     },
     {
@@ -30,19 +30,9 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 4372,
-      "forks": 510,
-      "added_stars": "91 stars this week"
-    },
-    {
-      "title": "beamivalice / sushi",
-      "url": "https://github.com/beamivalice/sushi",
-      "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 703,
-      "forks": 73,
-      "added_stars": "33 stars this week"
+      "stars": 4382,
+      "forks": 511,
+      "added_stars": "77 stars this week"
     },
     {
       "title": "ghostty-org / ghostty",
@@ -50,49 +40,9 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 65274,
-      "forks": 4090,
-      "added_stars": "282 stars this week"
-    },
-    {
-      "title": "ashhart / TensorFold",
-      "url": "https://github.com/ashhart/TensorFold",
-      "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 2780,
-      "forks": 606,
-      "added_stars": "83 stars this week"
-    },
-    {
-      "title": "tigerbeetle / tigerbeetle",
-      "url": "https://github.com/tigerbeetle/tigerbeetle",
-      "description": "The financial transactions database designed for mission critical safety and performance.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 17631,
-      "forks": 961,
-      "added_stars": "48 stars this week"
-    },
-    {
-      "title": "justrach / codegraff",
-      "url": "https://github.com/justrach/codegraff",
-      "description": "graff — a fast agentic coding harness in Zig: multi-provider, MCP, workflows, DGM evolution loop, TS/Python SDKs",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 443,
-      "forks": 38,
-      "added_stars": "9 stars this week"
-    },
-    {
-      "title": "zml / zml",
-      "url": "https://github.com/zml/zml",
-      "description": "Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 4540,
-      "forks": 226,
-      "added_stars": "11 stars this week"
+      "stars": 65292,
+      "forks": 4097,
+      "added_stars": "283 stars this week"
     },
     {
       "title": "vercel-labs / native",
@@ -105,24 +55,64 @@
       "added_stars": "16 stars this week"
     },
     {
+      "title": "beamivalice / sushi",
+      "url": "https://github.com/beamivalice/sushi",
+      "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": 716,
+      "forks": 77,
+      "added_stars": "40 stars this week"
+    },
+    {
+      "title": "tigerbeetle / tigerbeetle",
+      "url": "https://github.com/tigerbeetle/tigerbeetle",
+      "description": "The financial transactions database designed for mission critical safety and performance.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": 17639,
+      "forks": 961,
+      "added_stars": "41 stars this week"
+    },
+    {
+      "title": "ashhart / TensorFold",
+      "url": "https://github.com/ashhart/TensorFold",
+      "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": 2791,
+      "forks": 610,
+      "added_stars": "79 stars this week"
+    },
+    {
+      "title": "zml / zml",
+      "url": "https://github.com/zml/zml",
+      "description": "Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": 4540,
+      "forks": 226,
+      "added_stars": "10 stars this week"
+    },
+    {
       "title": "Loongphy / codex-auth",
       "url": "https://github.com/Loongphy/codex-auth",
       "description": "A CLI tool to switch and manage Codex accounts",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 2929,
+      "stars": 2931,
       "forks": 171,
-      "added_stars": "17 stars this week"
+      "added_stars": "21 stars this week"
     },
     {
-      "title": "evmts / guillotine",
-      "url": "https://github.com/evmts/guillotine",
-      "description": "An ultra-high performance and flexible EVM. Written in zig",
+      "title": "justrach / codegraff",
+      "url": "https://github.com/justrach/codegraff",
+      "description": "graff — a fast agentic coding harness in Zig: multi-provider, MCP, workflows, DGM evolution loop, TS/Python SDKs",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 180,
-      "forks": 6,
-      "added_stars": "1 star this week"
+      "stars": 443,
+      "forks": 38,
+      "added_stars": "8 stars this week"
     },
     {
       "title": "roc-lang / roc",
@@ -131,18 +121,8 @@
       "language": "Zig",
       "languageColor": "#ec915c",
       "stars": 6369,
-      "forks": 442,
-      "added_stars": "22 stars this week"
-    },
-    {
-      "title": "blackboardsh / electrobun",
-      "url": "https://github.com/blackboardsh/electrobun",
-      "description": "Build ultra fast, tiny, and cross-platform desktop apps with TypeScript, Zig, Rust, Go, or Odin.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 13152,
-      "forks": 390,
-      "added_stars": "15 stars this week"
+      "forks": 441,
+      "added_stars": "20 stars this week"
     }
   ]
 }

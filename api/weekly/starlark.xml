@@ -4,12 +4,7 @@
   <title>GitHub Starlark Languages Daily Trending</title>
   <description>Daily Trending of Starlark Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Fri, 18 Dec 2026 07:39:52 GMT</pubDate>
-  <item>
-    <title>bazelbuild / rules_rust</title>
-    <link>https://github.com/bazelbuild/rules_rust</link>
-    <description>Rust rules for Bazel</description>
-  </item>
+  <pubDate>Sat, 19 Dec 2026 07:22:35 GMT</pubDate>
   <item>
     <title>googleapis / googleapis</title>
     <link>https://github.com/googleapis/googleapis</link>
@@ -26,6 +21,11 @@
     <description>Bazel C/C++ toolchain for cross-compiling C/C++ programs</description>
   </item>
   <item>
+    <title>bazelbuild / bazel-central-registry</title>
+    <link>https://github.com/bazelbuild/bazel-central-registry</link>
+    <description>The central registry of Bazel modules for the Bzlmod external dependency system.</description>
+  </item>
+  <item>
     <title>tronbyt / apps</title>
     <link>https://github.com/tronbyt/apps</link>
     <description>Hard Fork of Tidbyt Community Repo</description>
@@ -36,9 +36,9 @@
     <description>Extensions for Tilt</description>
   </item>
   <item>
-    <title>bazelbuild / bazel-central-registry</title>
-    <link>https://github.com/bazelbuild/bazel-central-registry</link>
-    <description>The central registry of Bazel modules for the Bzlmod external dependency system.</description>
+    <title>bazel-contrib / rules_python</title>
+    <link>https://github.com/bazel-contrib/rules_python</link>
+    <description>Bazel Python Rules</description>
   </item>
   <item>
     <title>cncf / xds</title>
@@ -46,14 +46,9 @@
     <description>xDS API Working Group</description>
   </item>
   <item>
-    <title>bazel-contrib / rules_lint</title>
-    <link>https://github.com/bazel-contrib/rules_lint</link>
-    <description>Run static analysis tools with Bazel</description>
-  </item>
-  <item>
-    <title>openconfig / gnoi</title>
-    <link>https://github.com/openconfig/gnoi</link>
-    <description>gRPC Network Operations Interface (gNOI) defines a set of gRPC-based microservices for executing operational commands on network devices.</description>
+    <title>bazelbuild / rules_rust</title>
+    <link>https://github.com/bazelbuild/rules_rust</link>
+    <description>Rust rules for Bazel</description>
   </item>
   <item>
     <title>bazelbuild / rules_cc</title>
@@ -61,9 +56,14 @@
     <description>C++ Rules for Bazel</description>
   </item>
   <item>
-    <title>bazel-contrib / rules_python</title>
-    <link>https://github.com/bazel-contrib/rules_python</link>
-    <description>Bazel Python Rules</description>
+    <title>openconfig / gnoi</title>
+    <link>https://github.com/openconfig/gnoi</link>
+    <description>gRPC Network Operations Interface (gNOI) defines a set of gRPC-based microservices for executing operational commands on network devices.</description>
+  </item>
+  <item>
+    <title>bazel-contrib / rules_lint</title>
+    <link>https://github.com/bazel-contrib/rules_lint</link>
+    <description>Run static analysis tools with Bazel</description>
   </item>
   <item>
     <title>ethpandaops / ethereum-package</title>
@@ -71,19 +71,19 @@
     <description>A Kurtosis package that deploys a private, portable, and modular Ethereum devnet</description>
   </item>
   <item>
+    <title>bazel-contrib / toolchains_llvm</title>
+    <link>https://github.com/bazel-contrib/toolchains_llvm</link>
+    <description>Clang/LLVM toolchains for Bazel: project-controlled compiler versions, checksum-verified downloads, flexible linker selection, and cross-compilation.</description>
+  </item>
+  <item>
     <title>bazelbuild / apple_support</title>
     <link>https://github.com/bazelbuild/apple_support</link>
     <description>Apple support for Bazel rules</description>
   </item>
   <item>
-    <title>bazel-contrib / rules_distroless</title>
-    <link>https://github.com/bazel-contrib/rules_distroless</link>
-    <description>Bazel rules to construct images using https://github.com/GoogleContainerTools/distroless</description>
-  </item>
-  <item>
-    <title>bazel-contrib / toolchains_llvm</title>
-    <link>https://github.com/bazel-contrib/toolchains_llvm</link>
-    <description>Clang/LLVM toolchains for Bazel: project-controlled compiler versions, checksum-verified downloads, flexible linker selection, and cross-compilation.</description>
+    <title>grpc / grpc-proto</title>
+    <link>https://github.com/grpc/grpc-proto</link>
+    <description>gRPC-defined protobufs for peripheral services such as health checking, load balancing, etc.</description>
   </item>
 </channel>
 </rss>
