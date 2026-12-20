@@ -2,7 +2,7 @@
   "title": "GitHub Vim-script Languages Daily Trending",
   "description": "Daily Trending of Vim-script Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 19 Dec 2026 07:25:52 GMT",
+  "pubDate": "Sun, 20 Dec 2026 07:34:34 GMT",
   "items": [
     {
       "title": "neovim / neovim",
@@ -10,9 +10,19 @@
       "description": "Vim-fork focused on extensibility and usability",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 104448,
-      "forks": 7380,
-      "added_stars": "1,823 stars this month"
+      "stars": 104488,
+      "forks": 7383,
+      "added_stars": "1,740 stars this month"
+    },
+    {
+      "title": "vim / vim",
+      "url": "https://github.com/vim/vim",
+      "description": "The official Vim repository",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 41460,
+      "forks": 6264,
+      "added_stars": "581 stars this month"
     },
     {
       "title": "github / copilot.vim",
@@ -20,9 +30,9 @@
       "description": "Neovim plugin for GitHub Copilot",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 11735,
+      "stars": 11736,
       "forks": 854,
-      "added_stars": "27 stars this month"
+      "added_stars": "26 stars this month"
     },
     {
       "title": "kristijanhusak / vim-dadbod-ui",
@@ -32,17 +42,7 @@
       "languageColor": "#199f4b",
       "stars": 2063,
       "forks": 142,
-      "added_stars": "5 stars this month"
-    },
-    {
-      "title": "vim / vim",
-      "url": "https://github.com/vim/vim",
-      "description": "The official Vim repository",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 41446,
-      "forks": 6262,
-      "added_stars": "615 stars this month"
+      "added_stars": "6 stars this month"
     },
     {
       "title": "tpope / vim-fugitive",
@@ -50,9 +50,9 @@
       "description": "fugitive.vim: A Git wrapper so awesome, it should be illegal",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 21830,
+      "stars": 21829,
       "forks": 1091,
-      "added_stars": "21 stars this month"
+      "added_stars": "20 stars this month"
     },
     {
       "title": "vim-airline / vim-airline",
@@ -60,9 +60,9 @@
       "description": "lean & mean status/tabline for vim that's light as air",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 17955,
-      "forks": 1098,
-      "added_stars": "6 stars this month"
+      "stars": 17956,
+      "forks": 1099,
+      "added_stars": "8 stars this month"
     },
     {
       "title": "junegunn / fzf.vim",
@@ -70,9 +70,9 @@
       "description": "fzf ❤️ vim",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 10288,
-      "forks": 605,
-      "added_stars": "13 stars this month"
+      "stars": 10287,
+      "forks": 606,
+      "added_stars": "14 stars this month"
     },
     {
       "title": "tpope / vim-surround",
@@ -80,19 +80,9 @@
       "description": "surround.vim: Delete/change/add parentheses/quotes/XML-tags/much more with ease",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 14105,
+      "stars": 14107,
       "forks": 451,
-      "added_stars": "13 stars this month"
-    },
-    {
-      "title": "kristijanhusak / vim-dadbod-completion",
-      "url": "https://github.com/kristijanhusak/vim-dadbod-completion",
-      "description": "Database autocompletion powered by https://github.com/tpope/vim-dadbod",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 802,
-      "forks": 43,
-      "added_stars": "2 stars this month"
+      "added_stars": "14 stars this month"
     },
     {
       "title": "tpope / vim-dadbod",
@@ -102,7 +92,7 @@
       "languageColor": "#199f4b",
       "stars": 4469,
       "forks": 166,
-      "added_stars": "12 stars this month"
+      "added_stars": "13 stars this month"
     },
     {
       "title": "preservim / nerdtree",
@@ -110,9 +100,29 @@
       "description": "A tree explorer plugin for vim.",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 20089,
+      "stars": 20087,
       "forks": 1432,
       "added_stars": "11 stars this month"
+    },
+    {
+      "title": "kristijanhusak / vim-dadbod-completion",
+      "url": "https://github.com/kristijanhusak/vim-dadbod-completion",
+      "description": "Database autocompletion powered by https://github.com/tpope/vim-dadbod",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 801,
+      "forks": 43,
+      "added_stars": "2 stars this month"
+    },
+    {
+      "title": "morhetz / gruvbox",
+      "url": "https://github.com/morhetz/gruvbox",
+      "description": "Retro groove color scheme for Vim",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 15879,
+      "forks": 1119,
+      "added_stars": "63 stars this month"
     },
     {
       "title": "jbranchaud / til",
@@ -122,37 +132,7 @@
       "languageColor": "#199f4b",
       "stars": 14183,
       "forks": 746,
-      "added_stars": "29 stars this month"
-    },
-    {
-      "title": "morhetz / gruvbox",
-      "url": "https://github.com/morhetz/gruvbox",
-      "description": "Retro groove color scheme for Vim",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 15875,
-      "forks": 1119,
-      "added_stars": "59 stars this month"
-    },
-    {
-      "title": "junegunn / vim-plug",
-      "url": "https://github.com/junegunn/vim-plug",
-      "description": "🌺 Minimalist Vim Plugin Manager",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 35795,
-      "forks": 1926,
-      "added_stars": "44 stars this month"
-    },
-    {
-      "title": "mhinz / vim-galore",
-      "url": "https://github.com/mhinz/vim-galore",
-      "description": "🎓 All things Vim!",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 18087,
-      "forks": 624,
-      "added_stars": "47 stars this month"
+      "added_stars": "28 stars this month"
     }
   ]
 }

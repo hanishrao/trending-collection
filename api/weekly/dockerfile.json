@@ -2,18 +2,8 @@
   "title": "GitHub Dockerfile Languages Daily Trending",
   "description": "Daily Trending of Dockerfile Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sat, 19 Dec 2026 07:22:35 GMT",
+  "pubDate": "Sun, 20 Dec 2026 07:32:21 GMT",
   "items": [
-    {
-      "title": "anthropics / oss-scanner",
-      "url": "https://github.com/anthropics/oss-scanner",
-      "description": "",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": 1987,
-      "forks": 1364,
-      "added_stars": "40 stars this week"
-    },
     {
       "title": "docker-library / php",
       "url": "https://github.com/docker-library/php",
@@ -21,18 +11,38 @@
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": 4146,
-      "forks": 2052,
+      "forks": 2051,
       "added_stars": "8 stars this week"
     },
     {
-      "title": "kubernetes-sigs / contributor-playground",
-      "url": "https://github.com/kubernetes-sigs/contributor-playground",
+      "title": "anthropics / oss-scanner",
+      "url": "https://github.com/anthropics/oss-scanner",
       "description": "",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": 299,
-      "forks": 2209,
-      "added_stars": "0 stars this week"
+      "stars": 2007,
+      "forks": 1374,
+      "added_stars": "55 stars this week"
+    },
+    {
+      "title": "GuillaumeFalourd / useful-actions",
+      "url": "https://github.com/GuillaumeFalourd/useful-actions",
+      "description": "Curated list of useful Github actions with workflows examples 💡",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": 320,
+      "forks": 66,
+      "added_stars": "1 star this week"
+    },
+    {
+      "title": "vulhub / vulhub",
+      "url": "https://github.com/vulhub/vulhub",
+      "description": "Pre-Built Vulnerable Environments Based on Docker-Compose",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": 21624,
+      "forks": 4828,
+      "added_stars": "54 stars this week"
     },
     {
       "title": "autowarefoundation / autoware",
@@ -42,37 +52,27 @@
       "languageColor": "#384d54",
       "stars": 12327,
       "forks": 3756,
-      "added_stars": "21 stars this week"
+      "added_stars": "19 stars this week"
     },
     {
-      "title": "vulhub / vulhub",
-      "url": "https://github.com/vulhub/vulhub",
-      "description": "Pre-Built Vulnerable Environments Based on Docker-Compose",
+      "title": "caddyserver / caddy-docker",
+      "url": "https://github.com/caddyserver/caddy-docker",
+      "description": "Source for the official Caddy v2 Docker Image",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": 21610,
-      "forks": 4824,
-      "added_stars": "34 stars this week"
-    },
-    {
-      "title": "render-examples / mysql",
-      "url": "https://github.com/render-examples/mysql",
-      "description": "MySQL 8.0 and 5.7 on Render",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": 46,
-      "forks": 1249,
+      "stars": 592,
+      "forks": 96,
       "added_stars": "0 stars this week"
     },
     {
-      "title": "freeCodeCamp / rdb-alpha",
-      "url": "https://github.com/freeCodeCamp/rdb-alpha",
+      "title": "kubernetes-sigs / contributor-playground",
+      "url": "https://github.com/kubernetes-sigs/contributor-playground",
       "description": "",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": 179,
-      "forks": 1399,
-      "added_stars": "1 star this week"
+      "stars": 300,
+      "forks": 2212,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "goldbergyoni / nodebestpractices",
@@ -80,19 +80,19 @@
       "description": "✅ The Node.js best practices list (July 2026)",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": 105812,
+      "stars": 105818,
       "forks": 10694,
-      "added_stars": "36 stars this week"
+      "added_stars": "37 stars this week"
     },
     {
-      "title": "mikeroyal / Self-Hosting-Guide",
-      "url": "https://github.com/mikeroyal/Self-Hosting-Guide",
-      "description": "Self-Hosting Guide. Learn all about locally hosting (on premises & private web servers) and managing software applications by yourself or your organization. Including Cloud, LLMs, WireGuard, Automation, Home Assistant, and Networking.",
+      "title": "nodejs / docker-node",
+      "url": "https://github.com/nodejs/docker-node",
+      "description": "Official Docker Images for Node.js 🐳 🐢 🚀",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": 23843,
-      "forks": 1178,
-      "added_stars": "62 stars this week"
+      "stars": 8603,
+      "forks": 1980,
+      "added_stars": "6 stars this week"
     },
     {
       "title": "aws-amplify / amplify-hosting",
@@ -103,6 +103,26 @@
       "stars": 480,
       "forks": 122,
       "added_stars": "0 stars this week"
+    },
+    {
+      "title": "render-examples / mysql",
+      "url": "https://github.com/render-examples/mysql",
+      "description": "MySQL 8.0 and 5.7 on Render",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": 46,
+      "forks": 1251,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "freeCodeCamp / rdb-alpha",
+      "url": "https://github.com/freeCodeCamp/rdb-alpha",
+      "description": "",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": 179,
+      "forks": 1400,
+      "added_stars": "1 star this week"
     }
   ]
 }

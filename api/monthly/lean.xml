@@ -4,7 +4,7 @@
   <title>GitHub Lean Languages Daily Trending</title>
   <description>Daily Trending of Lean Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Sat, 19 Dec 2026 07:25:52 GMT</pubDate>
+  <pubDate>Sun, 20 Dec 2026 07:34:34 GMT</pubDate>
   <item>
     <title>anthropics / formal-math</title>
     <link>https://github.com/anthropics/formal-math</link>
@@ -26,6 +26,11 @@
     <description>A collection of formalized statements of conjectures in Lean.</description>
   </item>
   <item>
+    <title>leanprover / cslib</title>
+    <link>https://github.com/leanprover/cslib</link>
+    <description>The Lean Computer Science Library (CSLib)</description>
+  </item>
+  <item>
     <title>leanprover-community / ProofWidgets4</title>
     <link>https://github.com/leanprover-community/ProofWidgets4</link>
     <description>Helper toolkit for creating your own Lean 4 UserWidgets</description>
@@ -36,19 +41,14 @@
     <description>White-box automation for Lean 4</description>
   </item>
   <item>
-    <title>leanprover-community / quote4</title>
-    <link>https://github.com/leanprover-community/quote4</link>
-    <description>Intuitive, type-safe expression quotations for Lean 4.</description>
-  </item>
-  <item>
     <title>leanprover-community / batteries</title>
     <link>https://github.com/leanprover-community/batteries</link>
     <description>The &quot;batteries included&quot; extended library for the Lean programming language and theorem prover</description>
   </item>
   <item>
-    <title>leanprover-community / plausible</title>
-    <link>https://github.com/leanprover-community/plausible</link>
-    <description></description>
+    <title>leanprover-community / quote4</title>
+    <link>https://github.com/leanprover-community/quote4</link>
+    <description>Intuitive, type-safe expression quotations for Lean 4.</description>
   </item>
   <item>
     <title>leanprover / lean4-cli</title>
@@ -59,6 +59,11 @@
     <title>leanprover-community / LeanSearchClient</title>
     <link>https://github.com/leanprover-community/LeanSearchClient</link>
     <description>Syntax for searching with natural language from Lean, using https://leansearch.net/ (may extend to other services)</description>
+  </item>
+  <item>
+    <title>leanprover-community / plausible</title>
+    <link>https://github.com/leanprover-community/plausible</link>
+    <description></description>
   </item>
   <item>
     <title>leanprover-community / import-graph</title>
@@ -76,29 +81,9 @@
     <description>A frontier formalization of all of theoretical computer science built atop CSLib.</description>
   </item>
   <item>
-    <title>josevalim / lynx</title>
-    <link>https://github.com/josevalim/lynx</link>
-    <description>Formally verify Erlang/Elixir programs through embedded LEAN proofs</description>
-  </item>
-  <item>
-    <title>leanprover / cslib</title>
-    <link>https://github.com/leanprover/cslib</link>
-    <description>The Lean Computer Science Library (CSLib)</description>
-  </item>
-  <item>
     <title>verse-lab / veil</title>
     <link>https://github.com/verse-lab/veil</link>
     <description>A verifier for automated and interactive proofs about transition systems.</description>
-  </item>
-  <item>
-    <title>ethereum / EthLib</title>
-    <link>https://github.com/ethereum/EthLib</link>
-    <description>Formally verified Ethereum primitives, written in Lean.</description>
-  </item>
-  <item>
-    <title>leanEthereum / leanVM</title>
-    <link>https://github.com/leanEthereum/leanVM</link>
-    <description>Minimal zkVM for Ethereum.</description>
   </item>
 </channel>
 </rss>
