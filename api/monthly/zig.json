@@ -2,7 +2,7 @@
   "title": "GitHub Zig Languages Daily Trending",
   "description": "Daily Trending of Zig Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 20 Dec 2026 07:34:34 GMT",
+  "pubDate": "Mon, 21 Dec 2026 08:22:51 GMT",
   "items": [
     {
       "title": "vercel-labs / fx",
@@ -10,19 +10,9 @@
       "description": "Unix like coding agent",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 4390,
+      "stars": 4396,
       "forks": 516,
-      "added_stars": "482 stars this month"
-    },
-    {
-      "title": "ziglang / zig",
-      "url": "https://github.com/ziglang/zig",
-      "description": "Moved to Codeberg",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 43480,
-      "forks": 3060,
-      "added_stars": "567 stars this month"
+      "added_stars": "476 stars this month"
     },
     {
       "title": "beamivalice / sushi",
@@ -30,9 +20,9 @@
       "description": "Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 724,
-      "forks": 79,
-      "added_stars": "223 stars this month"
+      "stars": 735,
+      "forks": 83,
+      "added_stars": "232 stars this month"
     },
     {
       "title": "tigerbeetle / tigerbeetle",
@@ -40,19 +30,9 @@
       "description": "The financial transactions database designed for mission critical safety and performance.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 17643,
-      "forks": 962,
-      "added_stars": "359 stars this month"
-    },
-    {
-      "title": "ddalcu / mlx-serve",
-      "url": "https://github.com/ddalcu/mlx-serve",
-      "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 2931,
-      "forks": 336,
-      "added_stars": "440 stars this month"
+      "stars": 17647,
+      "forks": 963,
+      "added_stars": "354 stars this month"
     },
     {
       "title": "zml / zml",
@@ -60,9 +40,29 @@
       "description": "Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 4543,
-      "forks": 226,
-      "added_stars": "294 stars this month"
+      "stars": 4544,
+      "forks": 225,
+      "added_stars": "292 stars this month"
+    },
+    {
+      "title": "ziglang / zig",
+      "url": "https://github.com/ziglang/zig",
+      "description": "Moved to Codeberg",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": 43475,
+      "forks": 3059,
+      "added_stars": "559 stars this month"
+    },
+    {
+      "title": "ddalcu / mlx-serve",
+      "url": "https://github.com/ddalcu/mlx-serve",
+      "description": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": 2938,
+      "forks": 340,
+      "added_stars": "441 stars this month"
     },
     {
       "title": "ghostty-org / ghostty",
@@ -70,19 +70,19 @@
       "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 65317,
-      "forks": 4104,
-      "added_stars": "1,345 stars this month"
+      "stars": 65357,
+      "forks": 4106,
+      "added_stars": "1,344 stars this month"
     },
     {
-      "title": "natecraddock / ziglua",
-      "url": "https://github.com/natecraddock/ziglua",
-      "description": "Zig bindings for the Lua C API",
+      "title": "karlseguin / websocket.zig",
+      "url": "https://github.com/karlseguin/websocket.zig",
+      "description": "A websocket implementation for zig",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 557,
-      "forks": 152,
-      "added_stars": "15 stars this month"
+      "stars": 534,
+      "forks": 178,
+      "added_stars": "8 stars this month"
     },
     {
       "title": "mitchellh / libxev",
@@ -92,7 +92,17 @@
       "languageColor": "#ec915c",
       "stars": 3635,
       "forks": 280,
-      "added_stars": "31 stars this month"
+      "added_stars": "32 stars this month"
+    },
+    {
+      "title": "natecraddock / ziglua",
+      "url": "https://github.com/natecraddock/ziglua",
+      "description": "Zig bindings for the Lua C API",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": 557,
+      "forks": 153,
+      "added_stars": "13 stars this month"
     },
     {
       "title": "roc-lang / roc",
@@ -100,9 +110,9 @@
       "description": "A fast, friendly, functional language.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 6370,
+      "stars": 6372,
       "forks": 441,
-      "added_stars": "183 stars this month"
+      "added_stars": "179 stars this month"
     },
     {
       "title": "ashhart / TensorFold",
@@ -110,39 +120,9 @@
       "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 2809,
-      "forks": 615,
-      "added_stars": "474 stars this month"
-    },
-    {
-      "title": "zigtools / zls",
-      "url": "https://github.com/zigtools/zls",
-      "description": "A language server for Zig supporting developers with features like autocomplete and goto definition",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 5443,
-      "forks": 488,
-      "added_stars": "204 stars this month"
-    },
-    {
-      "title": "kirha-ai / opensas",
-      "url": "https://github.com/kirha-ai/opensas",
-      "description": "An open-source interpreter for the SAS® 9.4 language. A standalone binary that runs SAS everywhere for you or your coding agents.",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 34,
-      "forks": 8,
-      "added_stars": "10 stars this month"
-    },
-    {
-      "title": "neurosnap / zmx",
-      "url": "https://github.com/neurosnap/zmx",
-      "description": "Session attach/detach for the terminal",
-      "language": "Zig",
-      "languageColor": "#ec915c",
-      "stars": 2343,
-      "forks": 191,
-      "added_stars": "60 stars this month"
+      "stars": 2822,
+      "forks": 620,
+      "added_stars": "480 stars this month"
     },
     {
       "title": "Seafoam-Labs / Shelly-ALPM",
@@ -150,9 +130,29 @@
       "description": "Pacman alternative for ArchLinux, designed with you in mind.",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 1331,
+      "stars": 1334,
       "forks": 127,
-      "added_stars": "76 stars this month"
+      "added_stars": "75 stars this month"
+    },
+    {
+      "title": "zigtools / zls",
+      "url": "https://github.com/zigtools/zls",
+      "description": "A language server for Zig supporting developers with features like autocomplete and goto definition",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": 5441,
+      "forks": 488,
+      "added_stars": "197 stars this month"
+    },
+    {
+      "title": "neurosnap / zmx",
+      "url": "https://github.com/neurosnap/zmx",
+      "description": "Session attach/detach for the terminal",
+      "language": "Zig",
+      "languageColor": "#ec915c",
+      "stars": 2347,
+      "forks": 191,
+      "added_stars": "62 stars this month"
     },
     {
       "title": "Loongphy / codex-auth",
@@ -160,7 +160,7 @@
       "description": "A CLI tool to switch and manage Codex accounts",
       "language": "Zig",
       "languageColor": "#ec915c",
-      "stars": 2934,
+      "stars": 2937,
       "forks": 172,
       "added_stars": "70 stars this month"
     }

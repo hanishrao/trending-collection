@@ -2,8 +2,18 @@
   "title": "GitHub Dockerfile Languages Daily Trending",
   "description": "Daily Trending of Dockerfile Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 20 Dec 2026 07:32:21 GMT",
+  "pubDate": "Mon, 21 Dec 2026 08:21:09 GMT",
   "items": [
+    {
+      "title": "anthropics / oss-scanner",
+      "url": "https://github.com/anthropics/oss-scanner",
+      "description": "",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": 2025,
+      "forks": 1381,
+      "added_stars": "69 stars this week"
+    },
     {
       "title": "docker-library / php",
       "url": "https://github.com/docker-library/php",
@@ -15,34 +25,14 @@
       "added_stars": "8 stars this week"
     },
     {
-      "title": "anthropics / oss-scanner",
-      "url": "https://github.com/anthropics/oss-scanner",
-      "description": "",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": 2007,
-      "forks": 1374,
-      "added_stars": "55 stars this week"
-    },
-    {
-      "title": "GuillaumeFalourd / useful-actions",
-      "url": "https://github.com/GuillaumeFalourd/useful-actions",
-      "description": "Curated list of useful Github actions with workflows examples 💡",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": 320,
-      "forks": 66,
-      "added_stars": "1 star this week"
-    },
-    {
       "title": "vulhub / vulhub",
       "url": "https://github.com/vulhub/vulhub",
       "description": "Pre-Built Vulnerable Environments Based on Docker-Compose",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": 21624,
-      "forks": 4828,
-      "added_stars": "54 stars this week"
+      "stars": 21630,
+      "forks": 4829,
+      "added_stars": "58 stars this week"
     },
     {
       "title": "autowarefoundation / autoware",
@@ -50,49 +40,9 @@
       "description": "Autoware - the world's leading open-source software project for autonomous driving",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": 12327,
-      "forks": 3756,
-      "added_stars": "19 stars this week"
-    },
-    {
-      "title": "caddyserver / caddy-docker",
-      "url": "https://github.com/caddyserver/caddy-docker",
-      "description": "Source for the official Caddy v2 Docker Image",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": 592,
-      "forks": 96,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "kubernetes-sigs / contributor-playground",
-      "url": "https://github.com/kubernetes-sigs/contributor-playground",
-      "description": "",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": 300,
-      "forks": 2212,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "goldbergyoni / nodebestpractices",
-      "url": "https://github.com/goldbergyoni/nodebestpractices",
-      "description": "✅ The Node.js best practices list (July 2026)",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": 105818,
-      "forks": 10694,
-      "added_stars": "37 stars this week"
-    },
-    {
-      "title": "nodejs / docker-node",
-      "url": "https://github.com/nodejs/docker-node",
-      "description": "Official Docker Images for Node.js 🐳 🐢 🚀",
-      "language": "Dockerfile",
-      "languageColor": "#384d54",
-      "stars": 8603,
-      "forks": 1980,
-      "added_stars": "6 stars this week"
+      "stars": 12330,
+      "forks": 3757,
+      "added_stars": "20 stars this week"
     },
     {
       "title": "aws-amplify / amplify-hosting",
@@ -105,14 +55,34 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "render-examples / mysql",
-      "url": "https://github.com/render-examples/mysql",
-      "description": "MySQL 8.0 and 5.7 on Render",
+      "title": "kubernetes-sigs / contributor-playground",
+      "url": "https://github.com/kubernetes-sigs/contributor-playground",
+      "description": "",
       "language": "Dockerfile",
       "languageColor": "#384d54",
-      "stars": 46,
-      "forks": 1251,
-      "added_stars": "0 stars this week"
+      "stars": 300,
+      "forks": 2215,
+      "added_stars": "1 star this week"
+    },
+    {
+      "title": "goldbergyoni / nodebestpractices",
+      "url": "https://github.com/goldbergyoni/nodebestpractices",
+      "description": "✅ The Node.js best practices list (July 2026)",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": 105815,
+      "forks": 10695,
+      "added_stars": "36 stars this week"
+    },
+    {
+      "title": "nodejs / docker-node",
+      "url": "https://github.com/nodejs/docker-node",
+      "description": "Official Docker Images for Node.js 🐳 🐢 🚀",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": 8602,
+      "forks": 1980,
+      "added_stars": "5 stars this week"
     },
     {
       "title": "freeCodeCamp / rdb-alpha",
@@ -121,8 +91,38 @@
       "language": "Dockerfile",
       "languageColor": "#384d54",
       "stars": 179,
-      "forks": 1400,
+      "forks": 1399,
       "added_stars": "1 star this week"
+    },
+    {
+      "title": "laradock / laradock",
+      "url": "https://github.com/laradock/laradock",
+      "description": "Full PHP development environment for Docker. Run Laravel, Symfony, CodeIgniter, Phalcon, WordPress, Drupal, Magento, Moodle, or any PHP project with 70+ pre-configured services: Nginx, Apache, PHP-FPM, MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch & more.",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": 12671,
+      "forks": 4283,
+      "added_stars": "3 stars this week"
+    },
+    {
+      "title": "zoltanctoth / dbt-student-repo",
+      "url": "https://github.com/zoltanctoth/dbt-student-repo",
+      "description": "Starter Repository for the Complete dbt Bootcamp Zero to Hero Course",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": 29,
+      "forks": 4152,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "render-examples / mysql",
+      "url": "https://github.com/render-examples/mysql",
+      "description": "MySQL 8.0 and 5.7 on Render",
+      "language": "Dockerfile",
+      "languageColor": "#384d54",
+      "stars": 46,
+      "forks": 1250,
+      "added_stars": "0 stars this week"
     }
   ]
 }

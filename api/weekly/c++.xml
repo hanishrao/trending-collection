@@ -4,16 +4,26 @@
   <title>GitHub C++ Languages Daily Trending</title>
   <description>Daily Trending of C++ Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Sun, 20 Dec 2026 07:32:21 GMT</pubDate>
+  <pubDate>Mon, 21 Dec 2026 08:21:09 GMT</pubDate>
   <item>
     <title>jesdga95 / basalt</title>
     <link>https://github.com/jesdga95/basalt</link>
     <description>Local inference engine optimized for NVIDIA Blackwell</description>
   </item>
   <item>
+    <title>deepseek-ai / 3FS</title>
+    <link>https://github.com/deepseek-ai/3FS</link>
+    <description>A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
+  </item>
+  <item>
     <title>jrouwe / JoltPhysics</title>
     <link>https://github.com/jrouwe/JoltPhysics</link>
     <description>A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.</description>
+  </item>
+  <item>
+    <title>0xShug0 / audio.cpp</title>
+    <link>https://github.com/0xShug0/audio.cpp</link>
+    <description>An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.</description>
   </item>
   <item>
     <title>Niko1221 / Strata</title>
@@ -26,19 +36,9 @@
     <description>Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS &amp; content search (+ 350 KB MCP), SnapZones &amp; Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR &amp; 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures &amp; &lt;2 MB viewer.</description>
   </item>
   <item>
-    <title>ikawrakow / ik_llama.cpp</title>
-    <link>https://github.com/ikawrakow/ik_llama.cpp</link>
-    <description>llama.cpp fork with additional SOTA quants and improved performance</description>
-  </item>
-  <item>
-    <title>man-group / ArcticDB</title>
-    <link>https://github.com/man-group/ArcticDB</link>
-    <description>ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science ecosystem.</description>
-  </item>
-  <item>
-    <title>hrydgard / ppsspp</title>
-    <link>https://github.com/hrydgard/ppsspp</link>
-    <description>A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.</description>
+    <title>mw00 / project-maya</title>
+    <link>https://github.com/mw00/project-maya</link>
+    <description>Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.</description>
   </item>
   <item>
     <title>ClickHouse / ClickHouse</title>
@@ -46,9 +46,9 @@
     <description>ClickHouse® is a real-time analytics database management system</description>
   </item>
   <item>
-    <title>incoai / splash</title>
-    <link>https://github.com/incoai/splash</link>
-    <description>A local inference engine for Apple silicon, built around the model.</description>
+    <title>elalish / manifold</title>
+    <link>https://github.com/elalish/manifold</link>
+    <description>Geometry library for topological robustness</description>
   </item>
   <item>
     <title>qbittorrent / qBittorrent</title>
@@ -56,34 +56,29 @@
     <description>qBittorrent BitTorrent client</description>
   </item>
   <item>
-    <title>mw00 / project-maya</title>
-    <link>https://github.com/mw00/project-maya</link>
-    <description>Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.</description>
-  </item>
-  <item>
     <title>recastnavigation / recastnavigation</title>
     <link>https://github.com/recastnavigation/recastnavigation</link>
     <description>Industry-standard navigation-mesh toolset for games</description>
   </item>
   <item>
-    <title>deepseek-ai / 3FS</title>
-    <link>https://github.com/deepseek-ai/3FS</link>
-    <description>A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
+    <title>ikawrakow / ik_llama.cpp</title>
+    <link>https://github.com/ikawrakow/ik_llama.cpp</link>
+    <description>llama.cpp fork with additional SOTA quants and improved performance</description>
+  </item>
+  <item>
+    <title>hrydgard / ppsspp</title>
+    <link>https://github.com/hrydgard/ppsspp</link>
+    <description>A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.</description>
+  </item>
+  <item>
+    <title>godotengine / godot</title>
+    <link>https://github.com/godotengine/godot</link>
+    <description>Godot Engine – Multi-platform 2D and 3D game engine</description>
   </item>
   <item>
     <title>google-ai-edge / LiteRT</title>
     <link>https://github.com/google-ai-edge/LiteRT</link>
     <description>LiteRT, successor to TensorFlow Lite. is Google&#x27;s On-device framework for high-performance ML &amp; GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization</description>
-  </item>
-  <item>
-    <title>elalish / manifold</title>
-    <link>https://github.com/elalish/manifold</link>
-    <description>Geometry library for topological robustness</description>
-  </item>
-  <item>
-    <title>imputnet / helium</title>
-    <link>https://github.com/imputnet/helium</link>
-    <description>Private, fast, and honest web browser</description>
   </item>
 </channel>
 </rss>

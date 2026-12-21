@@ -2,37 +2,57 @@
   "title": "GitHub Lean Languages Daily Trending",
   "description": "Daily Trending of Lean Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Sun, 20 Dec 2026 07:30:08 GMT",
+  "pubDate": "Mon, 21 Dec 2026 08:19:20 GMT",
   "items": [
     {
-      "title": "facebookresearch / atlas-lean",
-      "url": "https://github.com/facebookresearch/atlas-lean",
-      "description": "Mapping and formalizing mathematics to accelerate scientific discovery",
-      "language": "lean",
-      "languageColor": null,
-      "stars": 400,
-      "forks": 90,
+      "title": "leanprover-community / mathlib4",
+      "url": "https://github.com/leanprover-community/mathlib4",
+      "description": "The math library of Lean 4",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 4890,
+      "forks": 2101,
+      "added_stars": "5 stars today"
+    },
+    {
+      "title": "google-deepmind / formal-conjectures",
+      "url": "https://github.com/google-deepmind/formal-conjectures",
+      "description": "A collection of formalized statements of conjectures in Lean.",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 1563,
+      "forks": 957,
+      "added_stars": "4 stars today"
+    },
+    {
+      "title": "leanprover / lean4",
+      "url": "https://github.com/leanprover/lean4",
+      "description": "Lean 4 programming language and theorem prover",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 11122,
+      "forks": 1222,
+      "added_stars": "24 stars today"
+    },
+    {
+      "title": "leanprover-community / mathlib3",
+      "url": "https://github.com/leanprover-community/mathlib3",
+      "description": "Lean 3's obsolete mathematical components library: please use mathlib4",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 1665,
+      "forks": 293,
       "added_stars": "0 stars today"
     },
     {
-      "title": "AeneasVerif / kraken",
-      "url": "https://github.com/AeneasVerif/kraken",
-      "description": "assembly-level instruction-set semantics in Lean",
+      "title": "google-deepmind / superhuman",
+      "url": "https://github.com/google-deepmind/superhuman",
+      "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 162,
-      "forks": 35,
-      "added_stars": "2 stars today"
-    },
-    {
-      "title": "ethereum / EthLib",
-      "url": "https://github.com/ethereum/EthLib",
-      "description": "Formally verified Ethereum primitives, written in Lean.",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 148,
-      "forks": 56,
-      "added_stars": "2 stars today"
+      "stars": 859,
+      "forks": 96,
+      "added_stars": "1 star today"
     }
   ]
 }
