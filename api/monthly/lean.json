@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Daily Trending",
   "description": "Daily Trending of Lean Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 21 Dec 2026 08:22:51 GMT",
+  "pubDate": "Tue, 22 Dec 2026 08:26:35 GMT",
   "items": [
     {
       "title": "anthropics / formal-math",
@@ -10,9 +10,9 @@
       "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 2567,
+      "stars": 2573,
       "forks": 301,
-      "added_stars": "2,100 stars this month"
+      "added_stars": "2,089 stars this month"
     },
     {
       "title": "leanprover / lean4",
@@ -20,19 +20,9 @@
       "description": "Lean 4 programming language and theorem prover",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 11122,
-      "forks": 1222,
-      "added_stars": "1,052 stars this month"
-    },
-    {
-      "title": "leanprover-community / mathlib4",
-      "url": "https://github.com/leanprover-community/mathlib4",
-      "description": "The math library of Lean 4",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 4890,
-      "forks": 2101,
-      "added_stars": "387 stars this month"
+      "stars": 11143,
+      "forks": 1226,
+      "added_stars": "1,010 stars this month"
     },
     {
       "title": "google-deepmind / formal-conjectures",
@@ -41,8 +31,18 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": 1563,
-      "forks": 957,
-      "added_stars": "198 stars this month"
+      "forks": 961,
+      "added_stars": "192 stars this month"
+    },
+    {
+      "title": "leanprover-community / mathlib4",
+      "url": "https://github.com/leanprover-community/mathlib4",
+      "description": "The math library of Lean 4",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 4894,
+      "forks": 2105,
+      "added_stars": "359 stars this month"
     },
     {
       "title": "leanprover-community / physlib",
@@ -52,7 +52,7 @@
       "languageColor": "#3d6ac9",
       "stars": 994,
       "forks": 297,
-      "added_stars": "153 stars this month"
+      "added_stars": "135 stars this month"
     },
     {
       "title": "leanprover / cslib",
@@ -60,9 +60,9 @@
       "description": "The Lean Computer Science Library (CSLib)",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 922,
+      "stars": 923,
       "forks": 261,
-      "added_stars": "101 stars this month"
+      "added_stars": "86 stars this month"
     },
     {
       "title": "leanprover-community / batteries",
@@ -72,7 +72,7 @@
       "languageColor": "#3d6ac9",
       "stars": 449,
       "forks": 184,
-      "added_stars": "14 stars this month"
+      "added_stars": "13 stars this month"
     },
     {
       "title": "leanprover-community / ProofWidgets4",
@@ -82,7 +82,7 @@
       "languageColor": "#3d6ac9",
       "stars": 240,
       "forks": 50,
-      "added_stars": "7 stars this month"
+      "added_stars": "6 stars this month"
     },
     {
       "title": "leanprover-community / aesop",
@@ -91,8 +91,8 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": 429,
-      "forks": 62,
-      "added_stars": "13 stars this month"
+      "forks": 63,
+      "added_stars": "12 stars this month"
     },
     {
       "title": "leanprover-community / quote4",
@@ -102,7 +102,17 @@
       "languageColor": "#3d6ac9",
       "stars": 116,
       "forks": 28,
-      "added_stars": "5 stars this month"
+      "added_stars": "4 stars this month"
+    },
+    {
+      "title": "leanprover-community / LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "description": "Syntax for searching with natural language from Lean, using https://leansearch.net/ (may extend to other services)",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 42,
+      "forks": 15,
+      "added_stars": "3 stars this month"
     },
     {
       "title": "leanprover / lean4-cli",
@@ -115,16 +125,6 @@
       "added_stars": "7 stars this month"
     },
     {
-      "title": "leanprover-community / LeanSearchClient",
-      "url": "https://github.com/leanprover-community/LeanSearchClient",
-      "description": "Syntax for searching with natural language from Lean, using https://leansearch.net/ (may extend to other services)",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 42,
-      "forks": 15,
-      "added_stars": "4 stars this month"
-    },
-    {
       "title": "leanprover-community / plausible",
       "url": "https://github.com/leanprover-community/plausible",
       "description": "",
@@ -132,7 +132,7 @@
       "languageColor": "#3d6ac9",
       "stars": 133,
       "forks": 29,
-      "added_stars": "8 stars this month"
+      "added_stars": "7 stars this month"
     },
     {
       "title": "leanprover-community / import-graph",
@@ -142,7 +142,17 @@
       "languageColor": "#3d6ac9",
       "stars": 34,
       "forks": 17,
-      "added_stars": "4 stars this month"
+      "added_stars": "3 stars this month"
+    },
+    {
+      "title": "josevalim / lynx",
+      "url": "https://github.com/josevalim/lynx",
+      "description": "Formally verify Erlang/Elixir programs through embedded LEAN proofs",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 486,
+      "forks": 37,
+      "added_stars": "261 stars this month"
     },
     {
       "title": "cslib-community / cslib-frontier",
@@ -150,9 +160,29 @@
       "description": "A frontier formalization of all of theoretical computer science built atop CSLib.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 102,
-      "forks": 79,
-      "added_stars": "49 stars this month"
+      "stars": 103,
+      "forks": 80,
+      "added_stars": "46 stars this month"
+    },
+    {
+      "title": "leanprover-community / mathlib3",
+      "url": "https://github.com/leanprover-community/mathlib3",
+      "description": "Lean 3's obsolete mathematical components library: please use mathlib4",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 1665,
+      "forks": 293,
+      "added_stars": "3 stars this month"
+    },
+    {
+      "title": "verse-lab / veil",
+      "url": "https://github.com/verse-lab/veil",
+      "description": "A verifier for automated and interactive proofs about transition systems.",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 513,
+      "forks": 46,
+      "added_stars": "86 stars this month"
     }
   ]
 }

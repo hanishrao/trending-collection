@@ -2,7 +2,7 @@
   "title": "GitHub Starlark Languages Daily Trending",
   "description": "Daily Trending of Starlark Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 21 Dec 2026 08:21:09 GMT",
+  "pubDate": "Tue, 22 Dec 2026 08:24:18 GMT",
   "items": [
     {
       "title": "bazelbuild / bazel-central-registry",
@@ -11,18 +11,18 @@
       "language": "Starlark",
       "languageColor": "#76d275",
       "stars": 405,
-      "forks": 1020,
+      "forks": 1024,
       "added_stars": "1 star this week"
     },
     {
-      "title": "bazel-contrib / rules_python",
-      "url": "https://github.com/bazel-contrib/rules_python",
-      "description": "Bazel Python Rules",
+      "title": "bazelbuild / rules_rust",
+      "url": "https://github.com/bazelbuild/rules_rust",
+      "description": "Rust rules for Bazel",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 696,
-      "forks": 753,
-      "added_stars": "1 star this week"
+      "stars": 863,
+      "forks": 709,
+      "added_stars": "5 stars this week"
     },
     {
       "title": "googleapis / googleapis",
@@ -31,8 +31,18 @@
       "language": "Starlark",
       "languageColor": "#76d275",
       "stars": 8870,
-      "forks": 2642,
-      "added_stars": "8 stars this week"
+      "forks": 2644,
+      "added_stars": "7 stars this week"
+    },
+    {
+      "title": "tronbyt / apps",
+      "url": "https://github.com/tronbyt/apps",
+      "description": "Hard Fork of Tidbyt Community Repo",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 73,
+      "forks": 186,
+      "added_stars": "1 star this week"
     },
     {
       "title": "uber / hermetic_cc_toolchain",
@@ -45,16 +55,6 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "bazelbuild / rules_rust",
-      "url": "https://github.com/bazelbuild/rules_rust",
-      "description": "Rust rules for Bazel",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 862,
-      "forks": 709,
-      "added_stars": "4 stars this week"
-    },
-    {
       "title": "bazelbuild / rules_swift",
       "url": "https://github.com/bazelbuild/rules_swift",
       "description": "Bazel rules to build Swift on Apple and Linux platforms",
@@ -62,16 +62,6 @@
       "languageColor": "#76d275",
       "stars": 358,
       "forks": 190,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "openconfig / gnoi",
-      "url": "https://github.com/openconfig/gnoi",
-      "description": "gRPC Network Operations Interface (gNOI) defines a set of gRPC-based microservices for executing operational commands on network devices.",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 197,
-      "forks": 92,
       "added_stars": "1 star this week"
     },
     {
@@ -85,6 +75,26 @@
       "added_stars": "1 star this week"
     },
     {
+      "title": "bazel-contrib / rules_python",
+      "url": "https://github.com/bazel-contrib/rules_python",
+      "description": "Bazel Python Rules",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 696,
+      "forks": 753,
+      "added_stars": "1 star this week"
+    },
+    {
+      "title": "openconfig / gnoi",
+      "url": "https://github.com/openconfig/gnoi",
+      "description": "gRPC Network Operations Interface (gNOI) defines a set of gRPC-based microservices for executing operational commands on network devices.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 197,
+      "forks": 92,
+      "added_stars": "0 stars this week"
+    },
+    {
       "title": "cncf / xds",
       "url": "https://github.com/cncf/xds",
       "description": "xDS API Working Group",
@@ -92,16 +102,6 @@
       "languageColor": "#76d275",
       "stars": 274,
       "forks": 86,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "bazelbuild / apple_support",
-      "url": "https://github.com/bazelbuild/apple_support",
-      "description": "Apple support for Bazel rules",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 111,
-      "forks": 81,
       "added_stars": "1 star this week"
     },
     {
@@ -115,6 +115,26 @@
       "added_stars": "0 stars this week"
     },
     {
+      "title": "bazel-contrib / rules_distroless",
+      "url": "https://github.com/bazel-contrib/rules_distroless",
+      "description": "Bazel rules to construct images using https://github.com/GoogleContainerTools/distroless",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 105,
+      "forks": 92,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "bazelbuild / apple_support",
+      "url": "https://github.com/bazelbuild/apple_support",
+      "description": "Apple support for Bazel rules",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 111,
+      "forks": 81,
+      "added_stars": "1 star this week"
+    },
+    {
       "title": "bazelbuild / rules_cc",
       "url": "https://github.com/bazelbuild/rules_cc",
       "description": "C++ Rules for Bazel",
@@ -125,14 +145,14 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "ethpandaops / ethereum-package",
-      "url": "https://github.com/ethpandaops/ethereum-package",
-      "description": "A Kurtosis package that deploys a private, portable, and modular Ethereum devnet",
+      "title": "bazel-contrib / rules_lint",
+      "url": "https://github.com/bazel-contrib/rules_lint",
+      "description": "Run static analysis tools with Bazel",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 489,
-      "forks": 362,
-      "added_stars": "2 stars this week"
+      "stars": 163,
+      "forks": 142,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "grpc / grpc-proto",
@@ -145,14 +165,14 @@
       "added_stars": "1 star this week"
     },
     {
-      "title": "bazel-contrib / rules_lint",
-      "url": "https://github.com/bazel-contrib/rules_lint",
-      "description": "Run static analysis tools with Bazel",
+      "title": "ethpandaops / ethereum-package",
+      "url": "https://github.com/ethpandaops/ethereum-package",
+      "description": "A Kurtosis package that deploys a private, portable, and modular Ethereum devnet",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 163,
-      "forks": 142,
-      "added_stars": "0 stars this week"
+      "stars": 489,
+      "forks": 362,
+      "added_stars": "2 stars this week"
     }
   ]
 }

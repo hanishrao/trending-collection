@@ -4,11 +4,11 @@
   <title>GitHub Hcl Languages Daily Trending</title>
   <description>Daily Trending of Hcl Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Mon, 21 Dec 2026 08:19:20 GMT</pubDate>
+  <pubDate>Tue, 22 Dec 2026 08:22:02 GMT</pubDate>
   <item>
-    <title>terraform-google-modules / terraform-example-foundation</title>
-    <link>https://github.com/terraform-google-modules/terraform-example-foundation</link>
-    <description>Shows how the CFT modules can be composed to build a secure cloud foundation</description>
+    <title>semgrep / semgrep-rules</title>
+    <link>https://github.com/semgrep/semgrep-rules</link>
+    <description>Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.</description>
   </item>
   <item>
     <title>iam-veeramalla / ultimate-devops-project-aws</title>
@@ -16,29 +16,54 @@
     <description>End to End DevOps project</description>
   </item>
   <item>
+    <title>RaJiska / terraform-aws-fck-nat</title>
+    <link>https://github.com/RaJiska/terraform-aws-fck-nat</link>
+    <description>Terraform module for fck-nat</description>
+  </item>
+  <item>
+    <title>terraform-google-modules / terraform-google-kms</title>
+    <link>https://github.com/terraform-google-modules/terraform-google-kms</link>
+    <description>Allows managing a keyring, zero or more keys in the keyring, and IAM role bindings on individual keys</description>
+  </item>
+  <item>
     <title>sidpalas / devops-directive-terraform-course</title>
     <link>https://github.com/sidpalas/devops-directive-terraform-course</link>
     <description>Companion repo for complete Terraform course</description>
   </item>
   <item>
-    <title>langchain-ai / terraform</title>
-    <link>https://github.com/langchain-ai/terraform</link>
-    <description>Repository containing langchain terraform modules</description>
+    <title>cloudposse / terraform-aws-s3-log-storage</title>
+    <link>https://github.com/cloudposse/terraform-aws-s3-log-storage</link>
+    <description>This module creates an S3 bucket suitable for receiving logs from other AWS services such as S3, CloudFront, and CloudTrail</description>
   </item>
   <item>
-    <title>coder / registry</title>
-    <link>https://github.com/coder/registry</link>
-    <description>Publish Coder modules and templates for other developers to use.</description>
+    <title>cloudposse / terraform-aws-iam-s3-user</title>
+    <link>https://github.com/cloudposse/terraform-aws-iam-s3-user</link>
+    <description>Terraform module to provision a basic IAM user with permissions to access S3 resources, e.g. to give the user read/write/delete access to the objects in an S3 bucket</description>
   </item>
   <item>
-    <title>LinkedInLearning / learning-terraform-3087701</title>
-    <link>https://github.com/LinkedInLearning/learning-terraform-3087701</link>
-    <description>This repo is for the Linkedin Learning course: Learning Terraform</description>
+    <title>hashicorp / terraform-cidr-subnets</title>
+    <link>https://github.com/hashicorp/terraform-cidr-subnets</link>
+    <description>A Terraform module for calculating subnet IP address prefixes</description>
   </item>
   <item>
-    <title>semgrep / semgrep-rules</title>
-    <link>https://github.com/semgrep/semgrep-rules</link>
-    <description>Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.</description>
+    <title>cloudposse / terraform-aws-ecs-container-definition</title>
+    <link>https://github.com/cloudposse/terraform-aws-ecs-container-definition</link>
+    <description>Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource</description>
+  </item>
+  <item>
+    <title>cloudposse / terraform-aws-s3-bucket</title>
+    <link>https://github.com/cloudposse/terraform-aws-s3-bucket</link>
+    <description>Terraform module that creates an S3 bucket with an optional IAM user for external CI/CD systems</description>
+  </item>
+  <item>
+    <title>hashicorp / agent-skills</title>
+    <link>https://github.com/hashicorp/agent-skills</link>
+    <description>A collection of Agent skills and Claude Code plugins for HashiCorp products.</description>
+  </item>
+  <item>
+    <title>bridgecrewio / checkov-action</title>
+    <link>https://github.com/bridgecrewio/checkov-action</link>
+    <description>This GitHub Action runs Checkov against infrastructure-as-code, open source packages, container images, and CI/CD configurations to identify misconfigurations, vulnerabilities, and license compliance issues.</description>
   </item>
 </channel>
 </rss>

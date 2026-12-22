@@ -2,27 +2,17 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 21 Dec 2026 08:19:20 GMT",
+  "pubDate": "Tue, 22 Dec 2026 08:22:02 GMT",
   "items": [
     {
-      "title": "google-gemini / gemini-api-cli",
-      "url": "https://github.com/google-gemini/gemini-api-cli",
-      "description": "An (experimental) CLI for the Gemini API",
+      "title": "HuskerMinion / techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 5558,
-      "forks": 400,
-      "added_stars": "120 stars today"
-    },
-    {
-      "title": "MHSanaei / 3x-ui",
-      "url": "https://github.com/MHSanaei/3x-ui",
-      "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 51976,
-      "forks": 13132,
-      "added_stars": "66 stars today"
+      "stars": 1850,
+      "forks": 230,
+      "added_stars": "159 stars today"
     },
     {
       "title": "meshery / meshery",
@@ -30,99 +20,9 @@
       "description": "Meshery, the cloud native manager",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 12602,
-      "forks": 4581,
-      "added_stars": "20 stars today"
-    },
-    {
-      "title": "Armur-Ai / Pentest-Swarm-AI",
-      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
-      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3773,
-      "forks": 745,
-      "added_stars": "22 stars today"
-    },
-    {
-      "title": "zzet / gortex",
-      "url": "https://github.com/zzet/gortex",
-      "description": "Fast code graph for AI coding agents in one signed binary. One local daemon serves Claude Code, Codex, Cursor and 18 more agents at once, across every repo and worktree: exact source, callers and blast radius in one call, 27–94× fewer tokens than grep + read. 258 languages. MCP + CLI. 100% local.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 2997,
-      "forks": 358,
-      "added_stars": "13 stars today"
-    },
-    {
-      "title": "aldinokemal / go-whatsapp-web-multidevice",
-      "url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
-      "description": "GOWA - WhatsApp REST API with support for UI, Voice Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 5306,
-      "forks": 1299,
-      "added_stars": "17 stars today"
-    },
-    {
-      "title": "betterleaks / betterleaks",
-      "url": "https://github.com/betterleaks/betterleaks",
-      "description": "Find leaked secrets everywhere.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3627,
-      "forks": 278,
+      "stars": 12627,
+      "forks": 4596,
       "added_stars": "40 stars today"
-    },
-    {
-      "title": "dagucloud / dagu",
-      "url": "https://github.com/dagucloud/dagu",
-      "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 4881,
-      "forks": 489,
-      "added_stars": "10 stars today"
-    },
-    {
-      "title": "strelov1 / freehire",
-      "url": "https://github.com/strelov1/freehire",
-      "description": "Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 4076,
-      "forks": 436,
-      "added_stars": "12 stars today"
-    },
-    {
-      "title": "cockroachdb / cockroach",
-      "url": "https://github.com/cockroachdb/cockroach",
-      "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 32693,
-      "forks": 4202,
-      "added_stars": "9 stars today"
-    },
-    {
-      "title": "NoFxAiOS / nofx",
-      "url": "https://github.com/NoFxAiOS/nofx",
-      "description": "Your AI trading terminal assistant for US stocks, commodities, forex, and crypto.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 13455,
-      "forks": 3085,
-      "added_stars": "6 stars today"
-    },
-    {
-      "title": "Silo-Server / silo-server",
-      "url": "https://github.com/Silo-Server/silo-server",
-      "description": "Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 1495,
-      "forks": 148,
-      "added_stars": "17 stars today"
     },
     {
       "title": "ollama / ollama",
@@ -130,99 +30,119 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 190904,
-      "forks": 19761,
-      "added_stars": "140 stars today"
+      "stars": 191017,
+      "forks": 19799,
+      "added_stars": "114 stars today"
     },
     {
-      "title": "milvus-io / milvus",
-      "url": "https://github.com/milvus-io/milvus",
-      "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
+      "title": "misakano7545 / workbuddy2api-panel",
+      "url": "https://github.com/misakano7545/workbuddy2api-panel",
+      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 46921,
-      "forks": 4382,
+      "stars": 2183,
+      "forks": 525,
+      "added_stars": "45 stars today"
+    },
+    {
+      "title": "google-gemini / gemini-api-cli",
+      "url": "https://github.com/google-gemini/gemini-api-cli",
+      "description": "An (experimental) CLI for the Gemini API",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 5589,
+      "forks": 405,
+      "added_stars": "73 stars today"
+    },
+    {
+      "title": "MHSanaei / 3x-ui",
+      "url": "https://github.com/MHSanaei/3x-ui",
+      "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 52025,
+      "forks": 13141,
+      "added_stars": "59 stars today"
+    },
+    {
+      "title": "mudler / LocalAI",
+      "url": "https://github.com/mudler/LocalAI",
+      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 51067,
+      "forks": 4725,
+      "added_stars": "46 stars today"
+    },
+    {
+      "title": "prometheus / prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "description": "The Prometheus monitoring system and time series database.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 68495,
+      "forks": 11177,
+      "added_stars": "21 stars today"
+    },
+    {
+      "title": "github / github-mcp-server",
+      "url": "https://github.com/github/github-mcp-server",
+      "description": "GitHub's official MCP Server",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 35467,
+      "forks": 5603,
+      "added_stars": "23 stars today"
+    },
+    {
+      "title": "etcd-io / etcd",
+      "url": "https://github.com/etcd-io/etcd",
+      "description": "Distributed reliable key-value store for the most critical data of a distributed system",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 52817,
+      "forks": 10694,
+      "added_stars": "17 stars today"
+    },
+    {
+      "title": "getarcaneapp / arcane",
+      "url": "https://github.com/getarcaneapp/arcane",
+      "description": "Modern Docker Management, Designed for Everyone",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 11206,
+      "forks": 503,
+      "added_stars": "28 stars today"
+    },
+    {
+      "title": "JuliusBrussee / caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 128152,
+      "forks": 7517,
+      "added_stars": "234 stars today"
+    },
+    {
+      "title": "syncthing / syncthing",
+      "url": "https://github.com/syncthing/syncthing",
+      "description": "Open Source Continuous File Synchronization",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 91986,
+      "forks": 5716,
+      "added_stars": "51 stars today"
+    },
+    {
+      "title": "benbjohnson / litestream",
+      "url": "https://github.com/benbjohnson/litestream",
+      "description": "Streaming replication for SQLite.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 14838,
+      "forks": 481,
       "added_stars": "7 stars today"
-    },
-    {
-      "title": "SagerNet / sing-box",
-      "url": "https://github.com/SagerNet/sing-box",
-      "description": "The universal proxy platform",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 41141,
-      "forks": 5128,
-      "added_stars": "40 stars today"
-    },
-    {
-      "title": "micro-editor / micro",
-      "url": "https://github.com/micro-editor/micro",
-      "description": "A modern and intuitive terminal-based text editor",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 30137,
-      "forks": 1426,
-      "added_stars": "3 stars today"
-    },
-    {
-      "title": "qier222 / YesPlayMusic",
-      "url": "https://github.com/qier222/YesPlayMusic",
-      "description": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 34129,
-      "forks": 4686,
-      "added_stars": "19 stars today"
-    },
-    {
-      "title": "Azure / AgentBaker",
-      "url": "https://github.com/Azure/AgentBaker",
-      "description": "Agent Baker is aiming to provide a centralized, portable k8s agent node provisioning lib as well as rich support on different OS image with optimized k8s binaries.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 165,
-      "forks": 285,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "navidrome / navidrome",
-      "url": "https://github.com/navidrome/navidrome",
-      "description": "🎧 Your Personal Streaming Service",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 25455,
-      "forks": 1913,
-      "added_stars": "20 stars today"
-    },
-    {
-      "title": "Azure / azure-dev",
-      "url": "https://github.com/Azure/azure-dev",
-      "description": "A developer CLI for working with Azure resources to build and deploy AI applications. Commands map to key workflow stages: code, build, deploy, and monitor.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 581,
-      "forks": 404,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "gohugoio / hugo",
-      "url": "https://github.com/gohugoio/hugo",
-      "description": "The world’s fastest framework for building websites.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 90796,
-      "forks": 8539,
-      "added_stars": "11 stars today"
-    },
-    {
-      "title": "erigontech / erigon",
-      "url": "https://github.com/erigontech/erigon",
-      "description": "Ethereum implementation on the efficiency frontier",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3632,
-      "forks": 1610,
-      "added_stars": "3 stars today"
     }
   ]
 }

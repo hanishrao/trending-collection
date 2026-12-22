@@ -2,16 +2,16 @@
   "title": "GitHub Hcl Languages Daily Trending",
   "description": "Daily Trending of Hcl Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Mon, 21 Dec 2026 08:19:20 GMT",
+  "pubDate": "Tue, 22 Dec 2026 08:22:02 GMT",
   "items": [
     {
-      "title": "terraform-google-modules / terraform-example-foundation",
-      "url": "https://github.com/terraform-google-modules/terraform-example-foundation",
-      "description": "Shows how the CFT modules can be composed to build a secure cloud foundation",
+      "title": "semgrep / semgrep-rules",
+      "url": "https://github.com/semgrep/semgrep-rules",
+      "description": "Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 1573,
-      "forks": 840,
+      "stars": 1336,
+      "forks": 654,
       "added_stars": "0 stars today"
     },
     {
@@ -20,8 +20,28 @@
       "description": "End to End DevOps project",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 1004,
+      "stars": 1005,
       "forks": 2576,
+      "added_stars": "1 star today"
+    },
+    {
+      "title": "RaJiska / terraform-aws-fck-nat",
+      "url": "https://github.com/RaJiska/terraform-aws-fck-nat",
+      "description": "Terraform module for fck-nat",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 177,
+      "forks": 82,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "terraform-google-modules / terraform-google-kms",
+      "url": "https://github.com/terraform-google-modules/terraform-google-kms",
+      "description": "Allows managing a keyring, zero or more keys in the keyring, and IAM role bindings on individual keys",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 64,
+      "forks": 111,
       "added_stars": "0 stars today"
     },
     {
@@ -31,47 +51,77 @@
       "language": "HCL",
       "languageColor": "#844FBA",
       "stars": 1513,
-      "forks": 2495,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "langchain-ai / terraform",
-      "url": "https://github.com/langchain-ai/terraform",
-      "description": "Repository containing langchain terraform modules",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 25,
-      "forks": 19,
+      "forks": 2496,
       "added_stars": "0 stars today"
     },
     {
-      "title": "coder / registry",
-      "url": "https://github.com/coder/registry",
-      "description": "Publish Coder modules and templates for other developers to use.",
+      "title": "cloudposse / terraform-aws-s3-log-storage",
+      "url": "https://github.com/cloudposse/terraform-aws-s3-log-storage",
+      "description": "This module creates an S3 bucket suitable for receiving logs from other AWS services such as S3, CloudFront, and CloudTrail",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 85,
-      "forks": 186,
+      "stars": 121,
+      "forks": 109,
       "added_stars": "0 stars today"
     },
     {
-      "title": "LinkedInLearning / learning-terraform-3087701",
-      "url": "https://github.com/LinkedInLearning/learning-terraform-3087701",
-      "description": "This repo is for the Linkedin Learning course: Learning Terraform",
+      "title": "cloudposse / terraform-aws-iam-s3-user",
+      "url": "https://github.com/cloudposse/terraform-aws-iam-s3-user",
+      "description": "Terraform module to provision a basic IAM user with permissions to access S3 resources, e.g. to give the user read/write/delete access to the objects in an S3 bucket",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 152,
-      "forks": 7402,
+      "stars": 58,
+      "forks": 41,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "hashicorp / terraform-cidr-subnets",
+      "url": "https://github.com/hashicorp/terraform-cidr-subnets",
+      "description": "A Terraform module for calculating subnet IP address prefixes",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 80,
+      "forks": 39,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "cloudposse / terraform-aws-ecs-container-definition",
+      "url": "https://github.com/cloudposse/terraform-aws-ecs-container-definition",
+      "description": "Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 350,
+      "forks": 237,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "cloudposse / terraform-aws-s3-bucket",
+      "url": "https://github.com/cloudposse/terraform-aws-s3-bucket",
+      "description": "Terraform module that creates an S3 bucket with an optional IAM user for external CI/CD systems",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 178,
+      "forks": 858,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "hashicorp / agent-skills",
+      "url": "https://github.com/hashicorp/agent-skills",
+      "description": "A collection of Agent skills and Claude Code plugins for HashiCorp products.",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 959,
+      "forks": 139,
       "added_stars": "1 star today"
     },
     {
-      "title": "semgrep / semgrep-rules",
-      "url": "https://github.com/semgrep/semgrep-rules",
-      "description": "Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.",
+      "title": "bridgecrewio / checkov-action",
+      "url": "https://github.com/bridgecrewio/checkov-action",
+      "description": "This GitHub Action runs Checkov against infrastructure-as-code, open source packages, container images, and CI/CD configurations to identify misconfigurations, vulnerabilities, and license compliance issues.",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 1336,
-      "forks": 651,
+      "stars": 322,
+      "forks": 116,
       "added_stars": "0 stars today"
     }
   ]
