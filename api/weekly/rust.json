@@ -2,37 +2,27 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 22 Dec 2026 08:24:18 GMT",
+  "pubDate": "Wed, 23 Dec 2026 08:14:26 GMT",
   "items": [
+    {
+      "title": "danieldaeschle / rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 3799,
+      "forks": 411,
+      "added_stars": "2,253 stars this week"
+    },
     {
       "title": "Ray-lea / Argus",
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 31852,
-      "forks": 1061,
-      "added_stars": "11,237 stars this week"
-    },
-    {
-      "title": "magnitudedev / magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 24032,
-      "forks": 2014,
-      "added_stars": "4,335 stars this week"
-    },
-    {
-      "title": "horizon-rust / horizon",
-      "url": "https://github.com/horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 15642,
-      "forks": 2625,
-      "added_stars": "3,261 stars this week"
+      "stars": 33500,
+      "forks": 1105,
+      "added_stars": "11,708 stars this week"
     },
     {
       "title": "fastrepl / anarlog",
@@ -40,9 +30,19 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 12817,
-      "forks": 985,
-      "added_stars": "2,079 stars this week"
+      "stars": 13450,
+      "forks": 1014,
+      "added_stars": "2,823 stars this week"
+    },
+    {
+      "title": "horizon-rust / horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 15840,
+      "forks": 2636,
+      "added_stars": "2,217 stars this week"
     },
     {
       "title": "anomalyco / rune",
@@ -50,59 +50,19 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 13756,
-      "forks": 614,
-      "added_stars": "3,009 stars this week"
+      "stars": 14115,
+      "forks": 635,
+      "added_stars": "3,217 stars this week"
     },
     {
-      "title": "zed-industries / gpui",
-      "url": "https://github.com/zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "title": "magnitudedev / magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 8382,
-      "forks": 439,
-      "added_stars": "1,712 stars this week"
-    },
-    {
-      "title": "clash-verge-rev / clash-verge-rev",
-      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
-      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 166638,
-      "forks": 11914,
-      "added_stars": "2,193 stars this week"
-    },
-    {
-      "title": "AlexsJones / llmfit",
-      "url": "https://github.com/AlexsJones/llmfit",
-      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 41812,
-      "forks": 2756,
-      "added_stars": "1,239 stars this week"
-    },
-    {
-      "title": "danieldaeschle / rusty-teams",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 3671,
-      "forks": 400,
-      "added_stars": "2,750 stars this week"
-    },
-    {
-      "title": "longbridge / nsh",
-      "url": "https://github.com/longbridge/nsh",
-      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": 5407,
-      "forks": 466,
-      "added_stars": "836 stars this week"
+      "stars": 24493,
+      "forks": 2065,
+      "added_stars": "4,045 stars this week"
     },
     {
       "title": "1jehuang / jcode",
@@ -110,19 +70,69 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 23564,
-      "forks": 2767,
-      "added_stars": "760 stars this week"
+      "stars": 23825,
+      "forks": 2782,
+      "added_stars": "1,094 stars this week"
     },
     {
-      "title": "flectar / mail",
-      "url": "https://github.com/flectar/mail",
-      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "title": "ZSeven-W / op-studio",
+      "url": "https://github.com/ZSeven-W/op-studio",
+      "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 5283,
-      "forks": 331,
-      "added_stars": "705 stars this week"
+      "stars": 7882,
+      "forks": 683,
+      "added_stars": "259 stars this week"
+    },
+    {
+      "title": "cube-js / cube",
+      "url": "https://github.com/cube-js/cube",
+      "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 21762,
+      "forks": 2270,
+      "added_stars": "359 stars this week"
+    },
+    {
+      "title": "fabio-rovai / open-ontologies",
+      "url": "https://github.com/fabio-rovai/open-ontologies",
+      "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 3552,
+      "forks": 400,
+      "added_stars": "290 stars this week"
+    },
+    {
+      "title": "clash-verge-rev / clash-verge-rev",
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 166878,
+      "forks": 11917,
+      "added_stars": "2,126 stars this week"
+    },
+    {
+      "title": "trycua / cua",
+      "url": "https://github.com/trycua/cua",
+      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 36867,
+      "forks": 2793,
+      "added_stars": "959 stars this week"
+    },
+    {
+      "title": "longbridge / nsh",
+      "url": "https://github.com/longbridge/nsh",
+      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 5465,
+      "forks": 471,
+      "added_stars": "797 stars this week"
     },
     {
       "title": "ardia-browser / ardia",
@@ -130,9 +140,9 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 5449,
-      "forks": 668,
-      "added_stars": "1,115 stars this week"
+      "stars": 5695,
+      "forks": 702,
+      "added_stars": "1,313 stars this week"
     }
   ]
 }

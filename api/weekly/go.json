@@ -2,87 +2,27 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 22 Dec 2026 08:24:18 GMT",
+  "pubDate": "Wed, 23 Dec 2026 08:14:26 GMT",
   "items": [
-    {
-      "title": "abhinavxd / libredesk",
-      "url": "https://github.com/abhinavxd/libredesk",
-      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 5690,
-      "forks": 530,
-      "added_stars": "1,010 stars this week"
-    },
     {
       "title": "aquasecurity / trivy",
       "url": "https://github.com/aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 41278,
-      "forks": 1109,
-      "added_stars": "1,086 stars this week"
+      "stars": 41303,
+      "forks": 1117,
+      "added_stars": "1,065 stars this week"
     },
     {
-      "title": "gofiber / fiber",
-      "url": "https://github.com/gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
+      "title": "t8y2 / motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 41153,
-      "forks": 2189,
-      "added_stars": "752 stars this week"
-    },
-    {
-      "title": "HelixDB / helix-foundry",
-      "url": "https://github.com/HelixDB/helix-foundry",
-      "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 2794,
-      "forks": 380,
-      "added_stars": "182 stars this week"
-    },
-    {
-      "title": "sundowndev / phoneinfoga",
-      "url": "https://github.com/sundowndev/phoneinfoga",
-      "description": "Information gathering framework for phone numbers",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 19065,
-      "forks": 6650,
-      "added_stars": "183 stars this week"
-    },
-    {
-      "title": "betterleaks / betterleaks",
-      "url": "https://github.com/betterleaks/betterleaks",
-      "description": "Find leaked secrets everywhere.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3648,
-      "forks": 280,
-      "added_stars": "306 stars this week"
-    },
-    {
-      "title": "HuskerMinion / techo5",
-      "url": "https://github.com/HuskerMinion/techo5",
-      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 1850,
-      "forks": 230,
-      "added_stars": "454 stars this week"
-    },
-    {
-      "title": "milvus-io / milvus",
-      "url": "https://github.com/milvus-io/milvus",
-      "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 46926,
-      "forks": 4380,
-      "added_stars": "66 stars this week"
+      "stars": 5339,
+      "forks": 495,
+      "added_stars": "971 stars this week"
     },
     {
       "title": "aldinokemal / go-whatsapp-web-multidevice",
@@ -90,9 +30,19 @@
       "description": "GOWA - WhatsApp REST API with support for UI, Voice & Video Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 5317,
-      "forks": 1302,
+      "stars": 5327,
+      "forks": 1305,
       "added_stars": "116 stars this week"
+    },
+    {
+      "title": "sundowndev / phoneinfoga",
+      "url": "https://github.com/sundowndev/phoneinfoga",
+      "description": "Information gathering framework for phone numbers",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 19081,
+      "forks": 6664,
+      "added_stars": "188 stars this week"
     },
     {
       "title": "ollama / ollama",
@@ -100,99 +50,29 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 191018,
-      "forks": 19799,
-      "added_stars": "950 stars this week"
+      "stars": 191127,
+      "forks": 19835,
+      "added_stars": "946 stars this week"
     },
     {
-      "title": "siderolabs / talos",
-      "url": "https://github.com/siderolabs/talos",
-      "description": "Talos Linux is a modern Linux distribution built for Kubernetes.",
+      "title": "HuskerMinion / techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 11749,
-      "forks": 997,
-      "added_stars": "67 stars this week"
+      "stars": 1912,
+      "forks": 234,
+      "added_stars": "773 stars this week"
     },
     {
-      "title": "dagucloud / dagu",
-      "url": "https://github.com/dagucloud/dagu",
-      "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
+      "title": "betterleaks / betterleaks",
+      "url": "https://github.com/betterleaks/betterleaks",
+      "description": "Find leaked secrets everywhere.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 4893,
-      "forks": 494,
-      "added_stars": "66 stars this week"
-    },
-    {
-      "title": "Armur-Ai / Pentest-Swarm-AI",
-      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
-      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3791,
-      "forks": 749,
-      "added_stars": "243 stars this week"
-    },
-    {
-      "title": "misakano7545 / workbuddy2api-panel",
-      "url": "https://github.com/misakano7545/workbuddy2api-panel",
-      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 2183,
-      "forks": 525,
-      "added_stars": "276 stars this week"
-    },
-    {
-      "title": "eugenioenko / ttt",
-      "url": "https://github.com/eugenioenko/ttt",
-      "description": "TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 1458,
-      "forks": 181,
-      "added_stars": "160 stars this week"
-    },
-    {
-      "title": "external-secrets / external-secrets",
-      "url": "https://github.com/external-secrets/external-secrets",
-      "description": "External Secrets Operator reads information from a third-party service like AWS Secrets Manager and automatically injects the values as Kubernetes Secrets.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 7016,
-      "forks": 1529,
-      "added_stars": "17 stars this week"
-    },
-    {
-      "title": "superplanehq / superplane",
-      "url": "https://github.com/superplanehq/superplane",
-      "description": "Open Source workflow engine for building your own software factory.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 10622,
-      "forks": 763,
-      "added_stars": "168 stars this week"
-    },
-    {
-      "title": "d2lang / d2",
-      "url": "https://github.com/d2lang/d2",
-      "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 26285,
-      "forks": 821,
-      "added_stars": "118 stars this week"
-    },
-    {
-      "title": "vshulcz / deja-vu",
-      "url": "https://github.com/vshulcz/deja-vu",
-      "description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 1970,
-      "forks": 294,
-      "added_stars": "99 stars this week"
+      "stars": 3664,
+      "forks": 284,
+      "added_stars": "319 stars this week"
     },
     {
       "title": "mudler / LocalAI",
@@ -200,9 +80,59 @@
       "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 51067,
-      "forks": 4725,
-      "added_stars": "196 stars this week"
+      "stars": 51092,
+      "forks": 4732,
+      "added_stars": "221 stars this week"
+    },
+    {
+      "title": "dagucloud / dagu",
+      "url": "https://github.com/dagucloud/dagu",
+      "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 4904,
+      "forks": 498,
+      "added_stars": "72 stars this week"
+    },
+    {
+      "title": "eugenioenko / ttt",
+      "url": "https://github.com/eugenioenko/ttt",
+      "description": "TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1468,
+      "forks": 184,
+      "added_stars": "166 stars this week"
+    },
+    {
+      "title": "HelixDB / helix-foundry",
+      "url": "https://github.com/HelixDB/helix-foundry",
+      "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2807,
+      "forks": 387,
+      "added_stars": "165 stars this week"
+    },
+    {
+      "title": "misakano7545 / workbuddy2api-panel",
+      "url": "https://github.com/misakano7545/workbuddy2api-panel",
+      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2225,
+      "forks": 533,
+      "added_stars": "267 stars this week"
+    },
+    {
+      "title": "Armur-Ai / Pentest-Swarm-AI",
+      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3803,
+      "forks": 758,
+      "added_stars": "256 stars this week"
     },
     {
       "title": "meshery / meshery",
@@ -210,9 +140,79 @@
       "description": "Meshery, the cloud native manager",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 12627,
-      "forks": 4596,
-      "added_stars": "120 stars this week"
+      "stars": 12635,
+      "forks": 4610,
+      "added_stars": "128 stars this week"
+    },
+    {
+      "title": "pocket-id / pocket-id",
+      "url": "https://github.com/pocket-id/pocket-id",
+      "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 11164,
+      "forks": 388,
+      "added_stars": "196 stars this week"
+    },
+    {
+      "title": "milvus-io / milvus",
+      "url": "https://github.com/milvus-io/milvus",
+      "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 46934,
+      "forks": 4380,
+      "added_stars": "68 stars this week"
+    },
+    {
+      "title": "traefik / traefik",
+      "url": "https://github.com/traefik/traefik",
+      "description": "The Cloud Native Application Proxy",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 66132,
+      "forks": 6405,
+      "added_stars": "177 stars this week"
+    },
+    {
+      "title": "vllm-project / semantic-router",
+      "url": "https://github.com/vllm-project/semantic-router",
+      "description": "An open, programmable decision layer for models and compute.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 6872,
+      "forks": 1268,
+      "added_stars": "145 stars this week"
+    },
+    {
+      "title": "Christ9038 / Ydisks-Xianyu-Helper",
+      "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
+      "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2987,
+      "forks": 759,
+      "added_stars": "233 stars this week"
+    },
+    {
+      "title": "external-secrets / external-secrets",
+      "url": "https://github.com/external-secrets/external-secrets",
+      "description": "External Secrets Operator reads information from a third-party service like AWS Secrets Manager and automatically injects the values as Kubernetes Secrets.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 7018,
+      "forks": 1532,
+      "added_stars": "15 stars this week"
+    },
+    {
+      "title": "abhinavxd / libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 5705,
+      "forks": 532,
+      "added_stars": "425 stars this week"
     }
   ]
 }

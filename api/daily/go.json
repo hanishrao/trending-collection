@@ -2,147 +2,177 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 22 Dec 2026 08:22:02 GMT",
+  "pubDate": "Wed, 23 Dec 2026 08:12:10 GMT",
   "items": [
+    {
+      "title": "alibaba / open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 60142,
+      "forks": 4658,
+      "added_stars": "63 stars today"
+    },
+    {
+      "title": "CarterPerez-dev / Cybersecurity-Projects",
+      "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
+      "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 10246,
+      "forks": 1506,
+      "added_stars": "48 stars today"
+    },
     {
       "title": "HuskerMinion / techo5",
       "url": "https://github.com/HuskerMinion/techo5",
-      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 1850,
-      "forks": 230,
-      "added_stars": "159 stars today"
+      "stars": 1912,
+      "forks": 234,
+      "added_stars": "290 stars today"
     },
     {
-      "title": "meshery / meshery",
-      "url": "https://github.com/meshery/meshery",
-      "description": "Meshery, the cloud native manager",
+      "title": "BaaRai / ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 12627,
-      "forks": 4596,
-      "added_stars": "40 stars today"
+      "stars": 50169,
+      "forks": 18105,
+      "added_stars": "1,076 stars today"
     },
     {
-      "title": "ollama / ollama",
-      "url": "https://github.com/ollama/ollama",
-      "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "title": "Tencent / WeKnora",
+      "url": "https://github.com/Tencent/WeKnora",
+      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 191017,
-      "forks": 19799,
-      "added_stars": "114 stars today"
+      "stars": 39886,
+      "forks": 5732,
+      "added_stars": "61 stars today"
     },
     {
-      "title": "misakano7545 / workbuddy2api-panel",
-      "url": "https://github.com/misakano7545/workbuddy2api-panel",
-      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
+      "title": "QuantumNous / new-api",
+      "url": "https://github.com/QuantumNous/new-api",
+      "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 2183,
-      "forks": 525,
-      "added_stars": "45 stars today"
+      "stars": 54059,
+      "forks": 13248,
+      "added_stars": "92 stars today"
     },
     {
-      "title": "google-gemini / gemini-api-cli",
-      "url": "https://github.com/google-gemini/gemini-api-cli",
-      "description": "An (experimental) CLI for the Gemini API",
+      "title": "Christ9038 / Ydisks-Xianyu-Helper",
+      "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
+      "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 5589,
-      "forks": 405,
-      "added_stars": "73 stars today"
-    },
-    {
-      "title": "MHSanaei / 3x-ui",
-      "url": "https://github.com/MHSanaei/3x-ui",
-      "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 52025,
-      "forks": 13141,
+      "stars": 2987,
+      "forks": 759,
       "added_stars": "59 stars today"
     },
     {
-      "title": "mudler / LocalAI",
-      "url": "https://github.com/mudler/LocalAI",
-      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+      "title": "aoci-spec / aoci-code",
+      "url": "https://github.com/aoci-spec/aoci-code",
+      "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 51067,
-      "forks": 4725,
-      "added_stars": "46 stars today"
+      "stars": 3401,
+      "forks": 303,
+      "added_stars": "15 stars today"
     },
     {
-      "title": "prometheus / prometheus",
-      "url": "https://github.com/prometheus/prometheus",
-      "description": "The Prometheus monitoring system and time series database.",
+      "title": "router-for-me / CLIProxyAPI",
+      "url": "https://github.com/router-for-me/CLIProxyAPI",
+      "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 68495,
-      "forks": 11177,
-      "added_stars": "21 stars today"
+      "stars": 61170,
+      "forks": 9368,
+      "added_stars": "63 stars today"
     },
     {
-      "title": "github / github-mcp-server",
-      "url": "https://github.com/github/github-mcp-server",
-      "description": "GitHub's official MCP Server",
+      "title": "semaphoreui / semaphore",
+      "url": "https://github.com/semaphoreui/semaphore",
+      "description": "Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 35467,
-      "forks": 5603,
-      "added_stars": "23 stars today"
+      "stars": 14609,
+      "forks": 1373,
+      "added_stars": "14 stars today"
     },
     {
-      "title": "etcd-io / etcd",
-      "url": "https://github.com/etcd-io/etcd",
-      "description": "Distributed reliable key-value store for the most critical data of a distributed system",
+      "title": "juanfont / headscale",
+      "url": "https://github.com/juanfont/headscale",
+      "description": "An open source, self-hosted implementation of the Tailscale control server",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 52817,
-      "forks": 10694,
-      "added_stars": "17 stars today"
+      "stars": 47232,
+      "forks": 2704,
+      "added_stars": "52 stars today"
     },
     {
-      "title": "getarcaneapp / arcane",
-      "url": "https://github.com/getarcaneapp/arcane",
-      "description": "Modern Docker Management, Designed for Everyone",
+      "title": "armanlife / arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 11206,
-      "forks": 503,
-      "added_stars": "28 stars today"
+      "stars": 1713,
+      "forks": 141,
+      "added_stars": "76 stars today"
     },
     {
-      "title": "JuliusBrussee / caveman",
-      "url": "https://github.com/JuliusBrussee/caveman",
-      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "title": "dagucloud / dagu",
+      "url": "https://github.com/dagucloud/dagu",
+      "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 128152,
-      "forks": 7517,
-      "added_stars": "234 stars today"
+      "stars": 4904,
+      "forks": 498,
+      "added_stars": "10 stars today"
     },
     {
-      "title": "syncthing / syncthing",
-      "url": "https://github.com/syncthing/syncthing",
-      "description": "Open Source Continuous File Synchronization",
+      "title": "crowdsecurity / crowdsec",
+      "url": "https://github.com/crowdsecurity/crowdsec",
+      "description": "Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 91986,
-      "forks": 5716,
-      "added_stars": "51 stars today"
+      "stars": 16271,
+      "forks": 819,
+      "added_stars": "24 stars today"
     },
     {
-      "title": "benbjohnson / litestream",
-      "url": "https://github.com/benbjohnson/litestream",
-      "description": "Streaming replication for SQLite.",
+      "title": "Wei-Shaw / sub2api",
+      "url": "https://github.com/Wei-Shaw/sub2api",
+      "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 14838,
-      "forks": 481,
-      "added_stars": "7 stars today"
+      "stars": 47984,
+      "forks": 10477,
+      "added_stars": "96 stars today"
+    },
+    {
+      "title": "avelino / awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 201262,
+      "forks": 13898,
+      "added_stars": "237 stars today"
+    },
+    {
+      "title": "bitxeno / atvloadly",
+      "url": "https://github.com/bitxeno/atvloadly",
+      "description": "Easily sideload the IPA to AppleTV",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 1950,
+      "forks": 126,
+      "added_stars": "8 stars today"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "title": "GitHub Hcl Languages Daily Trending",
   "description": "Daily Trending of Hcl Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Tue, 22 Dec 2026 08:24:18 GMT",
+  "pubDate": "Wed, 23 Dec 2026 08:14:26 GMT",
   "items": [
     {
       "title": "GoogleCloudPlatform / cloud-foundation-fabric",
@@ -12,7 +12,7 @@
       "languageColor": "#844FBA",
       "stars": 2170,
       "forks": 1303,
-      "added_stars": "6 stars this week"
+      "added_stars": "5 stars this week"
     },
     {
       "title": "terraform-aws-modules / terraform-aws-eks",
@@ -20,9 +20,19 @@
       "description": "Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 5025,
-      "forks": 4418,
+      "stars": 5026,
+      "forks": 4419,
       "added_stars": "3 stars this week"
+    },
+    {
+      "title": "terraform-google-modules / terraform-google-kubernetes-engine",
+      "url": "https://github.com/terraform-google-modules/terraform-google-kubernetes-engine",
+      "description": "Configures opinionated GKE clusters",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 1287,
+      "forks": 1297,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "terraform-aws-modules / terraform-aws-vpc",
@@ -30,9 +40,9 @@
       "description": "Terraform module to create AWS VPC resources 🇺🇦",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 3289,
-      "forks": 4621,
-      "added_stars": "2 stars this week"
+      "stars": 3291,
+      "forks": 4622,
+      "added_stars": "4 stars this week"
     },
     {
       "title": "terraform-aws-modules / terraform-aws-rds-aurora",
@@ -55,14 +65,14 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "terraform-google-modules / terraform-google-kubernetes-engine",
-      "url": "https://github.com/terraform-google-modules/terraform-google-kubernetes-engine",
-      "description": "Configures opinionated GKE clusters",
+      "title": "cloudposse / terraform-aws-ecs-container-definition",
+      "url": "https://github.com/cloudposse/terraform-aws-ecs-container-definition",
+      "description": "Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 1287,
-      "forks": 1297,
-      "added_stars": "1 star this week"
+      "stars": 350,
+      "forks": 237,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "terraform-google-modules / terraform-google-network",
@@ -72,16 +82,6 @@
       "languageColor": "#844FBA",
       "stars": 500,
       "forks": 1277,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "cloudposse / terraform-aws-ecs-container-definition",
-      "url": "https://github.com/cloudposse/terraform-aws-ecs-container-definition",
-      "description": "Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource",
-      "language": "HCL",
-      "languageColor": "#844FBA",
-      "stars": 350,
-      "forks": 237,
       "added_stars": "0 stars this week"
     }
   ]
