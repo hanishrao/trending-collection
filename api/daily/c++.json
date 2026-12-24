@@ -2,107 +2,47 @@
   "title": "GitHub C++ Languages Daily Trending",
   "description": "Daily Trending of C++ Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 23 Dec 2026 08:12:10 GMT",
+  "pubDate": "Thu, 24 Dec 2026 08:08:28 GMT",
   "items": [
     {
-      "title": "deepseek-ai / 3FS",
-      "url": "https://github.com/deepseek-ai/3FS",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "title": "dmlc / xgboost",
+      "url": "https://github.com/dmlc/xgboost",
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 12323,
-      "forks": 1302,
-      "added_stars": "568 stars today"
-    },
-    {
-      "title": "IPADS-SAI / Mobiinfer-Android",
-      "url": "https://github.com/IPADS-SAI/Mobiinfer-Android",
-      "description": "An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 943,
-      "forks": 104,
-      "added_stars": "171 stars today"
-    },
-    {
-      "title": "tesseract-ocr / tesseract",
-      "url": "https://github.com/tesseract-ocr/tesseract",
-      "description": "Tesseract Open Source OCR Engine (main repository)",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 78050,
-      "forks": 10969,
-      "added_stars": "21 stars today"
-    },
-    {
-      "title": "ggml-org / llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp",
-      "description": "LLM inference in C/C++",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 140307,
-      "forks": 27672,
-      "added_stars": "172 stars today"
-    },
-    {
-      "title": "NVIDIA / cutlass",
-      "url": "https://github.com/NVIDIA/cutlass",
-      "description": "CUDA Templates and Python DSLs for High-Performance Linear Algebra",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 10869,
-      "forks": 2239,
-      "added_stars": "12 stars today"
-    },
-    {
-      "title": "protocolbuffers / protobuf",
-      "url": "https://github.com/protocolbuffers/protobuf",
-      "description": "Protocol Buffers - Google's data interchange format",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 72260,
-      "forks": 16403,
+      "stars": 29217,
+      "forks": 9049,
       "added_stars": "5 stars today"
     },
     {
-      "title": "apache / arrow",
-      "url": "https://github.com/apache/arrow",
-      "description": "Apache Arrow is the universal columnar format and multi-language toolbox for fast data interchange and in-memory analytics",
+      "title": "electron / electron",
+      "url": "https://github.com/electron/electron",
+      "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 17470,
-      "forks": 4580,
+      "stars": 124586,
+      "forks": 18010,
+      "added_stars": "17 stars today"
+    },
+    {
+      "title": "mongodb / mongo",
+      "url": "https://github.com/mongodb/mongo",
+      "description": "The MongoDB Database",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 28826,
+      "forks": 5872,
+      "added_stars": "7 stars today"
+    },
+    {
+      "title": "envoyproxy / envoy",
+      "url": "https://github.com/envoyproxy/envoy",
+      "description": "Cloud-native high-performance edge/middle/service proxy",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 29450,
+      "forks": 5826,
       "added_stars": "6 stars today"
-    },
-    {
-      "title": "google / googletest",
-      "url": "https://github.com/google/googletest",
-      "description": "GoogleTest - Google Testing and Mocking Framework",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 39923,
-      "forks": 11050,
-      "added_stars": "11 stars today"
-    },
-    {
-      "title": "incoai / splash",
-      "url": "https://github.com/incoai/splash",
-      "description": "A local inference engine for Apple silicon, built around the model.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 4773,
-      "forks": 514,
-      "added_stars": "75 stars today"
-    },
-    {
-      "title": "google / perfetto",
-      "url": "https://github.com/google/perfetto",
-      "description": "Production-grade client-side tracing, profiling, and analysis for complex software systems.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": 6986,
-      "forks": 989,
-      "added_stars": "5 stars today"
     },
     {
       "title": "ClickHouse / ClickHouse",
@@ -110,29 +50,109 @@
       "description": "ClickHouse® is a real-time analytics database management system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 51716,
-      "forks": 9521,
-      "added_stars": "51 stars today"
+      "stars": 51746,
+      "forks": 9529,
+      "added_stars": "38 stars today"
     },
     {
-      "title": "ml-explore / mlx",
-      "url": "https://github.com/ml-explore/mlx",
-      "description": "MLX: An array framework for Apple silicon",
+      "title": "incoai / splash",
+      "url": "https://github.com/incoai/splash",
+      "description": "A local inference engine for Apple silicon, built around the model.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 29598,
-      "forks": 2571,
-      "added_stars": "13 stars today"
+      "stars": 4878,
+      "forks": 528,
+      "added_stars": "91 stars today"
     },
     {
-      "title": "harry7557558 / spirula-studio",
-      "url": "https://github.com/harry7557558/spirula-studio",
-      "description": "Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.",
+      "title": "duckdb / duckdb",
+      "url": "https://github.com/duckdb/duckdb",
+      "description": "DuckDB is a high-performance analytical database system",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": 3041,
-      "forks": 302,
-      "added_stars": "23 stars today"
+      "stars": 44362,
+      "forks": 4404,
+      "added_stars": "66 stars today"
+    },
+    {
+      "title": "grpc / grpc",
+      "url": "https://github.com/grpc/grpc",
+      "description": "C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 45548,
+      "forks": 11342,
+      "added_stars": "4 stars today"
+    },
+    {
+      "title": "MariaDB / server",
+      "url": "https://github.com/MariaDB/server",
+      "description": "MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 8847,
+      "forks": 2314,
+      "added_stars": "7 stars today"
+    },
+    {
+      "title": "ggml-org / llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 140462,
+      "forks": 27741,
+      "added_stars": "172 stars today"
+    },
+    {
+      "title": "react / react-native",
+      "url": "https://github.com/react/react-native",
+      "description": "A framework for building native applications using React",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 127227,
+      "forks": 25512,
+      "added_stars": "10 stars today"
+    },
+    {
+      "title": "microsoft / WSL",
+      "url": "https://github.com/microsoft/WSL",
+      "description": "Windows Subsystem for Linux",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 34718,
+      "forks": 1936,
+      "added_stars": "10 stars today"
+    },
+    {
+      "title": "kvcache-ai / Mooncake",
+      "url": "https://github.com/kvcache-ai/Mooncake",
+      "description": "Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 7355,
+      "forks": 1727,
+      "added_stars": "5 stars today"
+    },
+    {
+      "title": "deepseek-ai / 3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 12617,
+      "forks": 1324,
+      "added_stars": "495 stars today"
+    },
+    {
+      "title": "IPADS-SAI / Mobiinfer-Android",
+      "url": "https://github.com/IPADS-SAI/Mobiinfer-Android",
+      "description": "An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 1027,
+      "forks": 117,
+      "added_stars": "89 stars today"
     }
   ]
 }

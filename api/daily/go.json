@@ -2,27 +2,217 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 23 Dec 2026 08:12:10 GMT",
+  "pubDate": "Thu, 24 Dec 2026 08:08:28 GMT",
   "items": [
+    {
+      "title": "golang / go",
+      "url": "https://github.com/golang/go",
+      "description": "The Go programming language",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 138461,
+      "forks": 19595,
+      "added_stars": "45 stars today"
+    },
+    {
+      "title": "gohugoio / hugo",
+      "url": "https://github.com/gohugoio/hugo",
+      "description": "The world’s fastest framework for building websites.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 91009,
+      "forks": 8495,
+      "added_stars": "14 stars today"
+    },
     {
       "title": "alibaba / open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 60142,
-      "forks": 4658,
-      "added_stars": "63 stars today"
+      "stars": 60562,
+      "forks": 4683,
+      "added_stars": "414 stars today"
     },
     {
-      "title": "CarterPerez-dev / Cybersecurity-Projects",
-      "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
-      "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
+      "title": "evanw / esbuild",
+      "url": "https://github.com/evanw/esbuild",
+      "description": "An extremely fast bundler for the web",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 10246,
-      "forks": 1506,
-      "added_stars": "48 stars today"
+      "stars": 40364,
+      "forks": 1448,
+      "added_stars": "4 stars today"
+    },
+    {
+      "title": "jaegertracing / jaeger",
+      "url": "https://github.com/jaegertracing/jaeger",
+      "description": "CNCF Jaeger, a Distributed Tracing Platform",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 23582,
+      "forks": 3402,
+      "added_stars": "4 stars today"
+    },
+    {
+      "title": "charmbracelet / bubbletea",
+      "url": "https://github.com/charmbracelet/bubbletea",
+      "description": "A powerful little TUI framework 🏗",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 46233,
+      "forks": 1451,
+      "added_stars": "16 stars today"
+    },
+    {
+      "title": "helm / helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 30829,
+      "forks": 8007,
+      "added_stars": "2 stars today"
+    },
+    {
+      "title": "goharbor / harbor",
+      "url": "https://github.com/goharbor/harbor",
+      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 30275,
+      "forks": 5528,
+      "added_stars": "4 stars today"
+    },
+    {
+      "title": "moby / moby",
+      "url": "https://github.com/moby/moby",
+      "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 72470,
+      "forks": 19195,
+      "added_stars": "25 stars today"
+    },
+    {
+      "title": "grafana / grafana",
+      "url": "https://github.com/grafana/grafana",
+      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 78559,
+      "forks": 15117,
+      "added_stars": "27 stars today"
+    },
+    {
+      "title": "mikefarah / yq",
+      "url": "https://github.com/mikefarah/yq",
+      "description": "yq is a portable command-line YAML, JSON, XML, CSV, TOML, HCL and properties processor",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 16519,
+      "forks": 1019,
+      "added_stars": "5 stars today"
+    },
+    {
+      "title": "etcd-io / etcd",
+      "url": "https://github.com/etcd-io/etcd",
+      "description": "Distributed reliable key-value store for the most critical data of a distributed system",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 52843,
+      "forks": 10706,
+      "added_stars": "14 stars today"
+    },
+    {
+      "title": "kubernetes / kubernetes",
+      "url": "https://github.com/kubernetes/kubernetes",
+      "description": "Production-Grade Container Scheduling and Management",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 127795,
+      "forks": 44597,
+      "added_stars": "40 stars today"
+    },
+    {
+      "title": "go-gorm / gorm",
+      "url": "https://github.com/go-gorm/gorm",
+      "description": "The fantastic ORM library for Golang, aims to be developer friendly",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 40062,
+      "forks": 4275,
+      "added_stars": "3 stars today"
+    },
+    {
+      "title": "containerd / containerd",
+      "url": "https://github.com/containerd/containerd",
+      "description": "An open and reliable container runtime",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 21657,
+      "forks": 4305,
+      "added_stars": "5 stars today"
+    },
+    {
+      "title": "go-gitea / gitea",
+      "url": "https://github.com/go-gitea/gitea",
+      "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 59818,
+      "forks": 7572,
+      "added_stars": "23 stars today"
+    },
+    {
+      "title": "podman-container-tools / podman",
+      "url": "https://github.com/podman-container-tools/podman",
+      "description": "Podman: A tool for managing OCI containers and pods.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 33600,
+      "forks": 3538,
+      "added_stars": "12 stars today"
+    },
+    {
+      "title": "spf13 / cobra",
+      "url": "https://github.com/spf13/cobra",
+      "description": "A Commander for modern Go CLI interactions",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 45003,
+      "forks": 3357,
+      "added_stars": "6 stars today"
+    },
+    {
+      "title": "mudler / LocalAI",
+      "url": "https://github.com/mudler/LocalAI",
+      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 51117,
+      "forks": 4734,
+      "added_stars": "27 stars today"
+    },
+    {
+      "title": "cli / cli",
+      "url": "https://github.com/cli/cli",
+      "description": "GitHub’s official command line tool",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 47765,
+      "forks": 9487,
+      "added_stars": "28 stars today"
+    },
+    {
+      "title": "pingcap / tidb",
+      "url": "https://github.com/pingcap/tidb",
+      "description": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 40887,
+      "forks": 6370,
+      "added_stars": "7 stars today"
     },
     {
       "title": "HuskerMinion / techo5",
@@ -30,149 +220,39 @@
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 1912,
-      "forks": 234,
-      "added_stars": "290 stars today"
+      "stars": 2011,
+      "forks": 242,
+      "added_stars": "44 stars today"
     },
     {
-      "title": "BaaRai / ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "title": "pulumi / pulumi",
+      "url": "https://github.com/pulumi/pulumi",
+      "description": "Pulumi - Infrastructure as Code in any programming language 🚀",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 50169,
-      "forks": 18105,
-      "added_stars": "1,076 stars today"
+      "stars": 26059,
+      "forks": 1554,
+      "added_stars": "5 stars today"
     },
     {
-      "title": "Tencent / WeKnora",
-      "url": "https://github.com/Tencent/WeKnora",
-      "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+      "title": "istio / istio",
+      "url": "https://github.com/istio/istio",
+      "description": "Connect, secure, control, and observe services.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 39886,
-      "forks": 5732,
-      "added_stars": "61 stars today"
+      "stars": 38639,
+      "forks": 8523,
+      "added_stars": "4 stars today"
     },
     {
-      "title": "QuantumNous / new-api",
-      "url": "https://github.com/QuantumNous/new-api",
-      "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
+      "title": "caddyserver / caddy",
+      "url": "https://github.com/caddyserver/caddy",
+      "description": "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 54059,
-      "forks": 13248,
-      "added_stars": "92 stars today"
-    },
-    {
-      "title": "Christ9038 / Ydisks-Xianyu-Helper",
-      "url": "https://github.com/Christ9038/Ydisks-Xianyu-Helper",
-      "description": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 2987,
-      "forks": 759,
-      "added_stars": "59 stars today"
-    },
-    {
-      "title": "aoci-spec / aoci-code",
-      "url": "https://github.com/aoci-spec/aoci-code",
-      "description": "A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code knowledge that gives Claude Code, Codex, Cursor, and opencode long-term context, memory, and code intelligence.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3401,
-      "forks": 303,
-      "added_stars": "15 stars today"
-    },
-    {
-      "title": "router-for-me / CLIProxyAPI",
-      "url": "https://github.com/router-for-me/CLIProxyAPI",
-      "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 61170,
-      "forks": 9368,
-      "added_stars": "63 stars today"
-    },
-    {
-      "title": "semaphoreui / semaphore",
-      "url": "https://github.com/semaphoreui/semaphore",
-      "description": "Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 14609,
-      "forks": 1373,
-      "added_stars": "14 stars today"
-    },
-    {
-      "title": "juanfont / headscale",
-      "url": "https://github.com/juanfont/headscale",
-      "description": "An open source, self-hosted implementation of the Tailscale control server",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 47232,
-      "forks": 2704,
-      "added_stars": "52 stars today"
-    },
-    {
-      "title": "armanlife / arman-vpn-client",
-      "url": "https://github.com/armanlife/arman-vpn-client",
-      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 1713,
-      "forks": 141,
-      "added_stars": "76 stars today"
-    },
-    {
-      "title": "dagucloud / dagu",
-      "url": "https://github.com/dagucloud/dagu",
-      "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 4904,
-      "forks": 498,
-      "added_stars": "10 stars today"
-    },
-    {
-      "title": "crowdsecurity / crowdsec",
-      "url": "https://github.com/crowdsecurity/crowdsec",
-      "description": "Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 16271,
-      "forks": 819,
-      "added_stars": "24 stars today"
-    },
-    {
-      "title": "Wei-Shaw / sub2api",
-      "url": "https://github.com/Wei-Shaw/sub2api",
-      "description": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 47984,
-      "forks": 10477,
-      "added_stars": "96 stars today"
-    },
-    {
-      "title": "avelino / awesome-go",
-      "url": "https://github.com/avelino/awesome-go",
-      "description": "A curated list of awesome Go frameworks, libraries and software",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 201262,
-      "forks": 13898,
-      "added_stars": "237 stars today"
-    },
-    {
-      "title": "bitxeno / atvloadly",
-      "url": "https://github.com/bitxeno/atvloadly",
-      "description": "Easily sideload the IPA to AppleTV",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 1950,
-      "forks": 126,
-      "added_stars": "8 stars today"
+      "stars": 80421,
+      "forks": 5471,
+      "added_stars": "39 stars today"
     }
   ]
 }

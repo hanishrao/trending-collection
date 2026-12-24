@@ -4,16 +4,11 @@
   <title>GitHub Go Languages Daily Trending</title>
   <description>Daily Trending of Go Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Wed, 23 Dec 2026 08:16:42 GMT</pubDate>
+  <pubDate>Thu, 24 Dec 2026 08:14:03 GMT</pubDate>
   <item>
     <title>BaaRai / ARTEX</title>
     <link>https://github.com/BaaRai/ARTEX</link>
     <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
-  </item>
-  <item>
-    <title>google-gemini / gemini-api-cli</title>
-    <link>https://github.com/google-gemini/gemini-api-cli</link>
-    <description>An (experimental) CLI for the Gemini API</description>
   </item>
   <item>
     <title>grafana / grafana</title>
@@ -26,9 +21,9 @@
     <description>GitHub’s official command line tool</description>
   </item>
   <item>
-    <title>multica-ai / multica</title>
-    <link>https://github.com/multica-ai/multica</link>
-    <description>The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.</description>
+    <title>google-gemini / gemini-api-cli</title>
+    <link>https://github.com/google-gemini/gemini-api-cli</link>
+    <description>An (experimental) CLI for the Gemini API</description>
   </item>
   <item>
     <title>tailscale / tailscale</title>
@@ -36,9 +31,19 @@
     <description>The easiest, most secure way to use WireGuard and 2FA.</description>
   </item>
   <item>
+    <title>multica-ai / multica</title>
+    <link>https://github.com/multica-ai/multica</link>
+    <description>The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.</description>
+  </item>
+  <item>
     <title>aquasecurity / trivy</title>
     <link>https://github.com/aquasecurity/trivy</link>
     <description>Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</description>
+  </item>
+  <item>
+    <title>traefik / traefik</title>
+    <link>https://github.com/traefik/traefik</link>
+    <description>The Cloud Native Application Proxy</description>
   </item>
   <item>
     <title>syncthing / syncthing</title>
@@ -51,9 +56,9 @@
     <description>⚡️ Express inspired web framework written in Go</description>
   </item>
   <item>
-    <title>traefik / traefik</title>
-    <link>https://github.com/traefik/traefik</link>
-    <description>The Cloud Native Application Proxy</description>
+    <title>k3s-io / k3s</title>
+    <link>https://github.com/k3s-io/k3s</link>
+    <description>Lightweight Kubernetes</description>
   </item>
   <item>
     <title>avelino / awesome-go</title>
@@ -61,19 +66,14 @@
     <description>A curated list of awesome Go frameworks, libraries and software</description>
   </item>
   <item>
-    <title>t8y2 / motty</title>
-    <link>https://github.com/t8y2/motty</link>
-    <description>SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.</description>
-  </item>
-  <item>
-    <title>GopeedLab / gopeed</title>
-    <link>https://github.com/GopeedLab/gopeed</link>
-    <description>A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.</description>
-  </item>
-  <item>
     <title>spf13 / viper</title>
     <link>https://github.com/spf13/viper</link>
     <description>Go configuration with fangs</description>
+  </item>
+  <item>
+    <title>t8y2 / motty</title>
+    <link>https://github.com/t8y2/motty</link>
+    <description>SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.</description>
   </item>
   <item>
     <title>grafana / loki</title>
@@ -81,34 +81,14 @@
     <description>Like Prometheus, but for logs.</description>
   </item>
   <item>
-    <title>RuoJi6 / ARTEX</title>
-    <link>https://github.com/RuoJi6/ARTEX</link>
-    <description>Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.</description>
-  </item>
-  <item>
-    <title>fluxcd / flux2</title>
-    <link>https://github.com/fluxcd/flux2</link>
-    <description>Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.</description>
-  </item>
-  <item>
-    <title>googleapis / mcp-toolbox</title>
-    <link>https://github.com/googleapis/mcp-toolbox</link>
-    <description>MCP Toolbox for Databases is an open source MCP server for databases.</description>
-  </item>
-  <item>
     <title>juanfont / headscale</title>
     <link>https://github.com/juanfont/headscale</link>
     <description>An open source, self-hosted implementation of the Tailscale control server</description>
   </item>
   <item>
-    <title>k3s-io / k3s</title>
-    <link>https://github.com/k3s-io/k3s</link>
-    <description>Lightweight Kubernetes</description>
-  </item>
-  <item>
-    <title>goharbor / harbor</title>
-    <link>https://github.com/goharbor/harbor</link>
-    <description>Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.</description>
+    <title>RuoJi6 / ARTEX</title>
+    <link>https://github.com/RuoJi6/ARTEX</link>
+    <description>Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.</description>
   </item>
   <item>
     <title>tinygo-org / tinygo</title>
@@ -116,14 +96,34 @@
     <description>Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.</description>
   </item>
   <item>
-    <title>rancher / rancher</title>
-    <link>https://github.com/rancher/rancher</link>
-    <description>Complete container management platform</description>
+    <title>fluxcd / flux2</title>
+    <link>https://github.com/fluxcd/flux2</link>
+    <description>Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.</description>
+  </item>
+  <item>
+    <title>charmbracelet / crush</title>
+    <link>https://github.com/charmbracelet/crush</link>
+    <description>Glamourous agentic coding for all 💘</description>
+  </item>
+  <item>
+    <title>gohugoio / hugo</title>
+    <link>https://github.com/gohugoio/hugo</link>
+    <description>The world’s fastest framework for building websites.</description>
+  </item>
+  <item>
+    <title>chu0119 / Pojun</title>
+    <link>https://github.com/chu0119/Pojun</link>
+    <description>AI 自主渗透测试 · 红队作战平台 | 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 | LLM 三通道轮询 | 全程证据留痕 | 原百度攻防赛冠军项目独立演进版</description>
   </item>
   <item>
     <title>HuskerMinion / techo5</title>
     <link>https://github.com/HuskerMinion/techo5</link>
     <description>Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.</description>
+  </item>
+  <item>
+    <title>rancher / rancher</title>
+    <link>https://github.com/rancher/rancher</link>
+    <description>Complete container management platform</description>
   </item>
 </channel>
 </rss>

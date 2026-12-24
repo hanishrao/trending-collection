@@ -2,47 +2,27 @@
   "title": "GitHub Nix Languages Daily Trending",
   "description": "Daily Trending of Nix Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 23 Dec 2026 08:12:10 GMT",
+  "pubDate": "Thu, 24 Dec 2026 08:08:28 GMT",
   "items": [
-    {
-      "title": "NixOS / nixpkgs",
-      "url": "https://github.com/NixOS/nixpkgs",
-      "description": "Nix Packages collection & NixOS",
-      "language": "Nix",
-      "languageColor": "#7e7eff",
-      "stars": 27306,
-      "forks": 21163,
-      "added_stars": "24 stars today"
-    },
     {
       "title": "nix-community / home-manager",
       "url": "https://github.com/nix-community/home-manager",
       "description": "Manage a user environment using Nix [maintainer=@khaneliman, @rycee]",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 10639,
+      "stars": 10640,
       "forks": 2547,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "NixOS / nixos-hardware",
-      "url": "https://github.com/NixOS/nixos-hardware",
-      "description": "A collection of NixOS modules covering hardware quirks.",
-      "language": "Nix",
-      "languageColor": "#7e7eff",
-      "stars": 3394,
-      "forks": 1020,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "microvm-nix / microvm.nix",
-      "url": "https://github.com/microvm-nix/microvm.nix",
-      "description": "NixOS MicroVMs",
-      "language": "Nix",
-      "languageColor": "#7e7eff",
-      "stars": 3174,
-      "forks": 252,
       "added_stars": "4 stars today"
+    },
+    {
+      "title": "NixOS / nixpkgs",
+      "url": "https://github.com/NixOS/nixpkgs",
+      "description": "Nix Packages collection & NixOS",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 27326,
+      "forks": 21183,
+      "added_stars": "20 stars today"
     },
     {
       "title": "numtide / llm-agents.nix",
@@ -50,19 +30,59 @@
       "description": "Nix packages for AI coding agents and development tools. Automatically updated daily.",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 2424,
-      "forks": 376,
+      "stars": 2429,
+      "forks": 378,
       "added_stars": "6 stars today"
     },
     {
-      "title": "supabase / postgres",
-      "url": "https://github.com/supabase/postgres",
-      "description": "PostgreSQL with extensions and Supabase stuff",
+      "title": "NixOS / nixos-hardware",
+      "url": "https://github.com/NixOS/nixos-hardware",
+      "description": "A collection of NixOS modules covering hardware quirks.",
       "language": "Nix",
       "languageColor": "#7e7eff",
-      "stars": 1813,
-      "forks": 292,
+      "stars": 3397,
+      "forks": 1020,
+      "added_stars": "2 stars today"
+    },
+    {
+      "title": "nix-darwin / nix-darwin",
+      "url": "https://github.com/nix-darwin/nix-darwin",
+      "description": "Manage your macOS using Nix",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 6167,
+      "forks": 690,
+      "added_stars": "3 stars today"
+    },
+    {
+      "title": "numtide / treefmt-nix",
+      "url": "https://github.com/numtide/treefmt-nix",
+      "description": "treefmt nix configuration",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 678,
+      "forks": 190,
       "added_stars": "0 stars today"
+    },
+    {
+      "title": "nix-community / disko",
+      "url": "https://github.com/nix-community/disko",
+      "description": "Declarative disk partitioning and formatting using nix [maintainers=@lassulus @Enzime @iFreilicht @Mic92 @phaer]",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 3533,
+      "forks": 352,
+      "added_stars": "3 stars today"
+    },
+    {
+      "title": "microvm-nix / microvm.nix",
+      "url": "https://github.com/microvm-nix/microvm.nix",
+      "description": "NixOS MicroVMs",
+      "language": "Nix",
+      "languageColor": "#7e7eff",
+      "stars": 3177,
+      "forks": 252,
+      "added_stars": "2 stars today"
     }
   ]
 }

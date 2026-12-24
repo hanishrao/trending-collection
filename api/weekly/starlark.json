@@ -2,7 +2,7 @@
   "title": "GitHub Starlark Languages Daily Trending",
   "description": "Daily Trending of Starlark Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Wed, 23 Dec 2026 08:14:26 GMT",
+  "pubDate": "Thu, 24 Dec 2026 08:10:45 GMT",
   "items": [
     {
       "title": "bazelbuild / rules_rust",
@@ -15,16 +15,6 @@
       "added_stars": "6 stars this week"
     },
     {
-      "title": "bazelbuild / bazel-central-registry",
-      "url": "https://github.com/bazelbuild/bazel-central-registry",
-      "description": "The central registry of Bazel modules for the Bzlmod external dependency system.",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 406,
-      "forks": 1025,
-      "added_stars": "1 star this week"
-    },
-    {
       "title": "tronbyt / apps",
       "url": "https://github.com/tronbyt/apps",
       "description": "Hard Fork of Tidbyt Community Repo",
@@ -32,7 +22,7 @@
       "languageColor": "#76d275",
       "stars": 74,
       "forks": 187,
-      "added_stars": "1 star this week"
+      "added_stars": "2 stars this week"
     },
     {
       "title": "googleapis / googleapis",
@@ -40,9 +30,9 @@
       "description": "Public interface definitions of Google APIs.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 8876,
-      "forks": 2643,
-      "added_stars": "10 stars this week"
+      "stars": 8877,
+      "forks": 2640,
+      "added_stars": "12 stars this week"
     },
     {
       "title": "bazel-contrib / rules_python",
@@ -52,6 +42,16 @@
       "languageColor": "#76d275",
       "stars": 696,
       "forks": 753,
+      "added_stars": "2 stars this week"
+    },
+    {
+      "title": "bazelbuild / bazel-central-registry",
+      "url": "https://github.com/bazelbuild/bazel-central-registry",
+      "description": "The central registry of Bazel modules for the Bzlmod external dependency system.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 406,
+      "forks": 1027,
       "added_stars": "2 stars this week"
     },
     {
@@ -65,16 +65,6 @@
       "added_stars": "1 star this week"
     },
     {
-      "title": "openconfig / gnoi",
-      "url": "https://github.com/openconfig/gnoi",
-      "description": "gRPC Network Operations Interface (gNOI) defines a set of gRPC-based microservices for executing operational commands on network devices.",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 197,
-      "forks": 92,
-      "added_stars": "0 stars this week"
-    },
-    {
       "title": "uber / hermetic_cc_toolchain",
       "url": "https://github.com/uber/hermetic_cc_toolchain",
       "description": "Bazel C/C++ toolchain for cross-compiling C/C++ programs",
@@ -82,6 +72,16 @@
       "languageColor": "#76d275",
       "stars": 406,
       "forks": 96,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "openconfig / gnoi",
+      "url": "https://github.com/openconfig/gnoi",
+      "description": "gRPC Network Operations Interface (gNOI) defines a set of gRPC-based microservices for executing operational commands on network devices.",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 197,
+      "forks": 92,
       "added_stars": "0 stars this week"
     },
     {
@@ -93,16 +93,6 @@
       "stars": 245,
       "forks": 196,
       "added_stars": "1 star this week"
-    },
-    {
-      "title": "bazel-contrib / toolchains_llvm",
-      "url": "https://github.com/bazel-contrib/toolchains_llvm",
-      "description": "Clang/LLVM toolchains for Bazel: project-controlled compiler versions, checksum-verified downloads, flexible linker selection, and cross-compilation.",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 374,
-      "forks": 293,
-      "added_stars": "0 stars this week"
     },
     {
       "title": "bazel-contrib / rules_lint",
@@ -125,34 +115,14 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "bazelbuild / rules_swift",
-      "url": "https://github.com/bazelbuild/rules_swift",
-      "description": "Bazel rules to build Swift on Apple and Linux platforms",
+      "title": "bazel-contrib / toolchains_llvm",
+      "url": "https://github.com/bazel-contrib/toolchains_llvm",
+      "description": "Clang/LLVM toolchains for Bazel: project-controlled compiler versions, checksum-verified downloads, flexible linker selection, and cross-compilation.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 358,
-      "forks": 190,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "bazelbuild / rules_cc",
-      "url": "https://github.com/bazelbuild/rules_cc",
-      "description": "C++ Rules for Bazel",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 253,
-      "forks": 221,
+      "stars": 374,
+      "forks": 293,
       "added_stars": "0 stars this week"
-    },
-    {
-      "title": "ethpandaops / ethereum-package",
-      "url": "https://github.com/ethpandaops/ethereum-package",
-      "description": "A Kurtosis package that deploys a private, portable, and modular Ethereum devnet",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 490,
-      "forks": 363,
-      "added_stars": "3 stars this week"
     }
   ]
 }
