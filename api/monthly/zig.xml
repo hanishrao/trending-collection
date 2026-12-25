@@ -4,16 +4,11 @@
   <title>GitHub Zig Languages Daily Trending</title>
   <description>Daily Trending of Zig Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Thu, 24 Dec 2026 08:14:03 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 08:33:47 GMT</pubDate>
   <item>
     <title>ziglang / zig</title>
     <link>https://github.com/ziglang/zig</link>
     <description>Moved to Codeberg</description>
-  </item>
-  <item>
-    <title>vercel-labs / fx</title>
-    <link>https://github.com/vercel-labs/fx</link>
-    <description>Unix like coding agent</description>
   </item>
   <item>
     <title>beamivalice / sushi</title>
@@ -26,9 +21,19 @@
     <description>The financial transactions database designed for mission critical safety and performance.</description>
   </item>
   <item>
+    <title>vercel-labs / fx</title>
+    <link>https://github.com/vercel-labs/fx</link>
+    <description>Unix like coding agent</description>
+  </item>
+  <item>
     <title>zml / zml</title>
     <link>https://github.com/zml/zml</link>
     <description>Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild</description>
+  </item>
+  <item>
+    <title>ddalcu / mlx-serve</title>
+    <link>https://github.com/ddalcu/mlx-serve</link>
+    <description>Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.</description>
   </item>
   <item>
     <title>ghostty-org / ghostty</title>
@@ -39,11 +44,6 @@
     <title>ashhart / TensorFold</title>
     <link>https://github.com/ashhart/TensorFold</link>
     <description>LLM Inference Engine for Metal, CUDA and Vulkan.</description>
-  </item>
-  <item>
-    <title>ddalcu / mlx-serve</title>
-    <link>https://github.com/ddalcu/mlx-serve</link>
-    <description>Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.</description>
   </item>
   <item>
     <title>roc-lang / roc</title>
@@ -61,9 +61,9 @@
     <description>A CLI tool to switch and manage Codex accounts</description>
   </item>
   <item>
-    <title>zigtools / zls</title>
-    <link>https://github.com/zigtools/zls</link>
-    <description>A language server for Zig supporting developers with features like autocomplete and goto definition</description>
+    <title>karlseguin / websocket.zig</title>
+    <link>https://github.com/karlseguin/websocket.zig</link>
+    <description>A websocket implementation for zig</description>
   </item>
   <item>
     <title>natecraddock / ziglua</title>
@@ -71,14 +71,19 @@
     <description>Zig bindings for the Lua C API</description>
   </item>
   <item>
-    <title>karlseguin / websocket.zig</title>
-    <link>https://github.com/karlseguin/websocket.zig</link>
-    <description>A websocket implementation for zig</description>
-  </item>
-  <item>
     <title>mitchellh / libxev</title>
     <link>https://github.com/mitchellh/libxev</link>
     <description>libxev is a cross-platform, high-performance event loop that provides abstractions for non-blocking IO, timers, events, and more and works on Linux (io_uring or epoll), macOS (kqueue), and Wasm + WASI. Available as both a Zig and C API.</description>
+  </item>
+  <item>
+    <title>zigtools / zls</title>
+    <link>https://github.com/zigtools/zls</link>
+    <description>A language server for Zig supporting developers with features like autocomplete and goto definition</description>
+  </item>
+  <item>
+    <title>PixelGuys / Cubyz</title>
+    <link>https://github.com/PixelGuys/Cubyz</link>
+    <description>Voxel sandbox game with a large render distance, procedurally generated content and some cool graphical effects.</description>
   </item>
 </channel>
 </rss>

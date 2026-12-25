@@ -2,7 +2,7 @@
   "title": "GitHub Systemverilog Languages Daily Trending",
   "description": "Daily Trending of Systemverilog Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 24 Dec 2026 08:10:45 GMT",
+  "pubDate": "Fri, 25 Dec 2026 08:30:38 GMT",
   "items": [
     {
       "title": "lowRISC / opentitan",
@@ -10,9 +10,59 @@
       "description": "OpenTitan: Open source silicon root of trust",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": 3874,
+      "stars": 3878,
       "forks": 1198,
-      "added_stars": "16 stars this week"
+      "added_stars": "20 stars this week"
+    },
+    {
+      "title": "openhwfoundation / cvw",
+      "url": "https://github.com/openhwfoundation/cvw",
+      "description": "CORE-V Wally is a configurable RISC-V Processor associated with RISC-V System-on-Chip Design textbook. Contains a 5-stage pipeline, support for A, B, C, D, F, M and Q extensions, and optional caches, BP, FPU, VM/MMU, AHB, RAMs, and peripherals.",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 688,
+      "forks": 618,
+      "added_stars": "3 stars this week"
+    },
+    {
+      "title": "adam-maj / tiny-gpu",
+      "url": "https://github.com/adam-maj/tiny-gpu",
+      "description": "A minimal GPU design in Verilog to learn how GPUs work from the ground up",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 14010,
+      "forks": 1377,
+      "added_stars": "28 stars this week"
+    },
+    {
+      "title": "pulp-platform / common_cells",
+      "url": "https://github.com/pulp-platform/common_cells",
+      "description": "Common SystemVerilog components",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 828,
+      "forks": 215,
+      "added_stars": "3 stars this week"
+    },
+    {
+      "title": "verilator / verilator",
+      "url": "https://github.com/verilator/verilator",
+      "description": "Verilator open-source SystemVerilog simulator and lint system",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 4213,
+      "forks": 1039,
+      "added_stars": "33 stars this week"
+    },
+    {
+      "title": "chipsalliance / adams-bridge",
+      "url": "https://github.com/chipsalliance/adams-bridge",
+      "description": "Post-Quantum Cryptography IP Core (ML-DSA and ML-KEM)",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 82,
+      "forks": 24,
+      "added_stars": "4 stars this week"
     },
     {
       "title": "chipsalliance / caliptra-ss",
@@ -21,8 +71,38 @@
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
       "stars": 59,
-      "forks": 70,
+      "forks": 71,
       "added_stars": "0 stars this week"
+    },
+    {
+      "title": "openhwfoundation / cvfpu",
+      "url": "https://github.com/openhwfoundation/cvfpu",
+      "description": "Parametric floating-point unit with support for standard RISC-V formats and operations as well as transprecision formats.",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 668,
+      "forks": 192,
+      "added_stars": "5 stars this week"
+    },
+    {
+      "title": "lowRISC / ibex",
+      "url": "https://github.com/lowRISC/ibex",
+      "description": "Ibex is a small 32-bit RISC-V CPU core with high-level of verification (previously known as zero-riscy)",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 2237,
+      "forks": 860,
+      "added_stars": "10 stars this week"
+    },
+    {
+      "title": "pulp-platform / axi",
+      "url": "https://github.com/pulp-platform/axi",
+      "description": "AXI SystemVerilog synthesizable IP modules and verification infrastructure for high-performance on-chip communication",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 1782,
+      "forks": 391,
+      "added_stars": "3 stars this week"
     },
     {
       "title": "pulp-platform / riscv-dbg",
@@ -33,76 +113,6 @@
       "stars": 331,
       "forks": 106,
       "added_stars": "0 stars this week"
-    },
-    {
-      "title": "pulp-platform / common_cells",
-      "url": "https://github.com/pulp-platform/common_cells",
-      "description": "Common SystemVerilog components",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 827,
-      "forks": 215,
-      "added_stars": "4 stars this week"
-    },
-    {
-      "title": "pulp-platform / axi",
-      "url": "https://github.com/pulp-platform/axi",
-      "description": "AXI SystemVerilog synthesizable IP modules and verification infrastructure for high-performance on-chip communication",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 1782,
-      "forks": 391,
-      "added_stars": "2 stars this week"
-    },
-    {
-      "title": "verilator / verilator",
-      "url": "https://github.com/verilator/verilator",
-      "description": "Verilator open-source SystemVerilog simulator and lint system",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 4213,
-      "forks": 1039,
-      "added_stars": "32 stars this week"
-    },
-    {
-      "title": "openhwfoundation / cvfpu",
-      "url": "https://github.com/openhwfoundation/cvfpu",
-      "description": "Parametric floating-point unit with support for standard RISC-V formats and operations as well as transprecision formats.",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 667,
-      "forks": 192,
-      "added_stars": "3 stars this week"
-    },
-    {
-      "title": "lowRISC / ibex",
-      "url": "https://github.com/lowRISC/ibex",
-      "description": "Ibex is a small 32-bit RISC-V CPU core with high-level of verification (previously known as zero-riscy)",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 2238,
-      "forks": 860,
-      "added_stars": "10 stars this week"
-    },
-    {
-      "title": "adam-maj / tiny-gpu",
-      "url": "https://github.com/adam-maj/tiny-gpu",
-      "description": "A minimal GPU design in Verilog to learn how GPUs work from the ground up",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 14006,
-      "forks": 1377,
-      "added_stars": "27 stars this week"
-    },
-    {
-      "title": "chipsalliance / adams-bridge",
-      "url": "https://github.com/chipsalliance/adams-bridge",
-      "description": "Post-Quantum Cryptography IP Core (ML-DSA and ML-KEM)",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 81,
-      "forks": 23,
-      "added_stars": "3 stars this week"
     }
   ]
 }

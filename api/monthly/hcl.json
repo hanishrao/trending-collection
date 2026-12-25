@@ -2,7 +2,7 @@
   "title": "GitHub Hcl Languages Daily Trending",
   "description": "Daily Trending of Hcl Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 24 Dec 2026 08:14:03 GMT",
+  "pubDate": "Fri, 25 Dec 2026 08:33:47 GMT",
   "items": [
     {
       "title": "terraform-google-modules / terraform-google-kubernetes-engine",
@@ -30,9 +30,9 @@
       "description": "Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 1338,
-      "forks": 654,
-      "added_stars": "34 stars this month"
+      "stars": 1342,
+      "forks": 655,
+      "added_stars": "36 stars this month"
     },
     {
       "title": "terraform-aws-modules / terraform-aws-vpc",
@@ -50,9 +50,29 @@
       "description": "Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 5023,
+      "stars": 5024,
       "forks": 4420,
       "added_stars": "18 stars this month"
+    },
+    {
+      "title": "terraform-aws-modules / terraform-aws-rds-aurora",
+      "url": "https://github.com/terraform-aws-modules/terraform-aws-rds-aurora",
+      "description": "Terraform module to create AWS RDS Aurora resources 🇺🇦",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 419,
+      "forks": 611,
+      "added_stars": "0 stars this month"
+    },
+    {
+      "title": "terraform-aws-modules / terraform-aws-alb",
+      "url": "https://github.com/terraform-aws-modules/terraform-aws-alb",
+      "description": "Terraform module to create AWS Application/Network Load Balancer (ALB/NLB) resources 🇺🇦",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 468,
+      "forks": 712,
+      "added_stars": "1 star this month"
     },
     {
       "title": "terraform-google-modules / terraform-google-project-factory",
@@ -75,13 +95,13 @@
       "added_stars": "2 stars this month"
     },
     {
-      "title": "terraform-aws-modules / terraform-aws-elasticache",
-      "url": "https://github.com/terraform-aws-modules/terraform-aws-elasticache",
-      "description": "Terraform module to create AWS ElastiCache resources 🇺🇦",
+      "title": "terraform-google-modules / terraform-google-network",
+      "url": "https://github.com/terraform-google-modules/terraform-google-network",
+      "description": "Sets up a new VPC network on Google Cloud",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 32,
-      "forks": 73,
+      "stars": 500,
+      "forks": 1277,
       "added_stars": "0 stars this month"
     }
   ]

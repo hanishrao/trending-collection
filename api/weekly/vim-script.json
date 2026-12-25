@@ -2,7 +2,7 @@
   "title": "GitHub Vim-script Languages Daily Trending",
   "description": "Daily Trending of Vim-script Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 24 Dec 2026 08:10:45 GMT",
+  "pubDate": "Fri, 25 Dec 2026 08:30:38 GMT",
   "items": [
     {
       "title": "vim / vim",
@@ -10,9 +10,9 @@
       "description": "The official Vim repository",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 41505,
-      "forks": 6271,
-      "added_stars": "130 stars this week"
+      "stars": 41551,
+      "forks": 6269,
+      "added_stars": "153 stars this week"
     },
     {
       "title": "neovim / neovim",
@@ -20,9 +20,9 @@
       "description": "Vim-fork focused on extensibility and usability",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 104455,
+      "stars": 104507,
       "forks": 7405,
-      "added_stars": "305 stars this week"
+      "added_stars": "310 stars this week"
     },
     {
       "title": "kristijanhusak / vim-dadbod-ui",
@@ -32,7 +32,7 @@
       "languageColor": "#199f4b",
       "stars": 2063,
       "forks": 142,
-      "added_stars": "4 stars this week"
+      "added_stars": "3 stars this week"
     },
     {
       "title": "sainnhe / everforest",
@@ -40,18 +40,8 @@
       "description": "🌲 Comfortable & Pleasant Color Scheme for Vim",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 4309,
+      "stars": 4310,
       "forks": 145,
-      "added_stars": "4 stars this week"
-    },
-    {
-      "title": "sainnhe / gruvbox-material",
-      "url": "https://github.com/sainnhe/gruvbox-material",
-      "description": "Gruvbox with Material Palette",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 2677,
-      "forks": 192,
       "added_stars": "5 stars this week"
     },
     {
@@ -60,39 +50,29 @@
       "description": "🌺 Minimalist Vim Plugin Manager",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 35791,
-      "forks": 1925,
-      "added_stars": "11 stars this week"
-    },
-    {
-      "title": "fatih / vim-go",
-      "url": "https://github.com/fatih/vim-go",
-      "description": "Go development plugin for Vim",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 16218,
-      "forks": 1420,
-      "added_stars": "4 stars this week"
-    },
-    {
-      "title": "github / copilot.vim",
-      "url": "https://github.com/github/copilot.vim",
-      "description": "Neovim plugin for GitHub Copilot",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 11737,
-      "forks": 856,
+      "stars": 35790,
+      "forks": 1926,
       "added_stars": "10 stars this week"
     },
     {
-      "title": "dense-analysis / ale",
-      "url": "https://github.com/dense-analysis/ale",
-      "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
+      "title": "sainnhe / gruvbox-material",
+      "url": "https://github.com/sainnhe/gruvbox-material",
+      "description": "Gruvbox with Material Palette",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 14027,
-      "forks": 1490,
-      "added_stars": "4 stars this week"
+      "stars": 2676,
+      "forks": 192,
+      "added_stars": "5 stars this week"
+    },
+    {
+      "title": "rust-lang / rust.vim",
+      "url": "https://github.com/rust-lang/rust.vim",
+      "description": "Vim configuration for Rust.",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 4223,
+      "forks": 328,
+      "added_stars": "2 stars this week"
     },
     {
       "title": "derekhe / msfs2020-map-enhancement",
@@ -105,23 +85,53 @@
       "added_stars": "2 stars this week"
     },
     {
+      "title": "dense-analysis / ale",
+      "url": "https://github.com/dense-analysis/ale",
+      "description": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 14027,
+      "forks": 1492,
+      "added_stars": "5 stars this week"
+    },
+    {
+      "title": "github / copilot.vim",
+      "url": "https://github.com/github/copilot.vim",
+      "description": "Neovim plugin for GitHub Copilot",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 11735,
+      "forks": 857,
+      "added_stars": "10 stars this week"
+    },
+    {
+      "title": "fatih / vim-go",
+      "url": "https://github.com/fatih/vim-go",
+      "description": "Go development plugin for Vim",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 16218,
+      "forks": 1420,
+      "added_stars": "3 stars this week"
+    },
+    {
+      "title": "tpope / vim-commentary",
+      "url": "https://github.com/tpope/vim-commentary",
+      "description": "commentary.vim: comment stuff out",
+      "language": "Vim Script",
+      "languageColor": "#199f4b",
+      "stars": 6170,
+      "forks": 211,
+      "added_stars": "1 star this week"
+    },
+    {
       "title": "preservim / tagbar",
       "url": "https://github.com/preservim/tagbar",
       "description": "Vim plugin that displays tags in a window, ordered by scope",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 6213,
+      "stars": 6214,
       "forks": 475,
-      "added_stars": "2 stars this week"
-    },
-    {
-      "title": "tpope / vim-sleuth",
-      "url": "https://github.com/tpope/vim-sleuth",
-      "description": "sleuth.vim: Heuristically set buffer options",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 2151,
-      "forks": 98,
       "added_stars": "1 star this week"
     },
     {
@@ -135,84 +145,14 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "tpope / vim-commentary",
-      "url": "https://github.com/tpope/vim-commentary",
-      "description": "commentary.vim: comment stuff out",
+      "title": "tpope / vim-sleuth",
+      "url": "https://github.com/tpope/vim-sleuth",
+      "description": "sleuth.vim: Heuristically set buffer options",
       "language": "Vim Script",
       "languageColor": "#199f4b",
-      "stars": 6170,
-      "forks": 211,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "vim-test / vim-test",
-      "url": "https://github.com/vim-test/vim-test",
-      "description": "Run your tests at the speed of thought",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 3168,
-      "forks": 411,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "rust-lang / rust.vim",
-      "url": "https://github.com/rust-lang/rust.vim",
-      "description": "Vim configuration for Rust.",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 4223,
-      "forks": 328,
-      "added_stars": "2 stars this week"
-    },
-    {
-      "title": "andymass / vim-matchup",
-      "url": "https://github.com/andymass/vim-matchup",
-      "description": "vim match-up: even better % 👊 navigate and highlight matching words 👊 modern matchit and matchparen. Supports both vim and neovim + tree-sitter.",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 1939,
-      "forks": 92,
-      "added_stars": "2 stars this week"
-    },
-    {
-      "title": "preservim / nerdcommenter",
-      "url": "https://github.com/preservim/nerdcommenter",
-      "description": "Vim plugin for intensely nerdy commenting powers",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 4999,
-      "forks": 440,
+      "stars": 2151,
+      "forks": 98,
       "added_stars": "0 stars this week"
-    },
-    {
-      "title": "godlygeek / tabular",
-      "url": "https://github.com/godlygeek/tabular",
-      "description": "Vim script for text filtering and alignment",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 2652,
-      "forks": 159,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "VundleVim / Vundle.vim",
-      "url": "https://github.com/VundleVim/Vundle.vim",
-      "description": "Vundle, the plug-in manager for Vim",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 23887,
-      "forks": 2519,
-      "added_stars": "1 star this week"
-    },
-    {
-      "title": "tpope / vim-repeat",
-      "url": "https://github.com/tpope/vim-repeat",
-      "description": "repeat.vim: enable repeating supported plugin maps with \".\"",
-      "language": "Vim Script",
-      "languageColor": "#199f4b",
-      "stars": 2716,
-      "forks": 85,
-      "added_stars": "1 star this week"
     }
   ]
 }

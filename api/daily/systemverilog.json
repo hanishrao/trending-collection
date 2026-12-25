@@ -2,8 +2,18 @@
   "title": "GitHub Systemverilog Languages Daily Trending",
   "description": "Daily Trending of Systemverilog Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 24 Dec 2026 08:08:28 GMT",
+  "pubDate": "Fri, 25 Dec 2026 08:28:23 GMT",
   "items": [
+    {
+      "title": "lowRISC / opentitan",
+      "url": "https://github.com/lowRISC/opentitan",
+      "description": "OpenTitan: Open source silicon root of trust",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 3878,
+      "forks": 1198,
+      "added_stars": "8 stars today"
+    },
     {
       "title": "verilator / verilator",
       "url": "https://github.com/verilator/verilator",
@@ -15,23 +25,13 @@
       "added_stars": "3 stars today"
     },
     {
-      "title": "openhwfoundation / cvw",
-      "url": "https://github.com/openhwfoundation/cvw",
-      "description": "CORE-V Wally is a configurable RISC-V Processor associated with RISC-V System-on-Chip Design textbook. Contains a 5-stage pipeline, support for A, B, C, D, F, M and Q extensions, and optional caches, BP, FPU, VM/MMU, AHB, RAMs, and peripherals.",
+      "title": "adam-maj / tiny-gpu",
+      "url": "https://github.com/adam-maj/tiny-gpu",
+      "description": "A minimal GPU design in Verilog to learn how GPUs work from the ground up",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": 688,
-      "forks": 618,
-      "added_stars": "0 stars today"
-    },
-    {
-      "title": "lowRISC / opentitan",
-      "url": "https://github.com/lowRISC/opentitan",
-      "description": "OpenTitan: Open source silicon root of trust",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 3874,
-      "forks": 1198,
+      "stars": 14010,
+      "forks": 1377,
       "added_stars": "4 stars today"
     },
     {
@@ -40,19 +40,9 @@
       "description": "Ibex is a small 32-bit RISC-V CPU core with high-level of verification (previously known as zero-riscy)",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": 2238,
+      "stars": 2237,
       "forks": 860,
-      "added_stars": "1 star today"
-    },
-    {
-      "title": "pulp-platform / common_cells",
-      "url": "https://github.com/pulp-platform/common_cells",
-      "description": "Common SystemVerilog components",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": 827,
-      "forks": 215,
-      "added_stars": "1 star today"
+      "added_stars": "2 stars today"
     },
     {
       "title": "chipsalliance / caliptra-rtl",
@@ -61,7 +51,17 @@
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
       "stars": 172,
-      "forks": 112,
+      "forks": 113,
+      "added_stars": "0 stars today"
+    },
+    {
+      "title": "pulp-platform / common_cells",
+      "url": "https://github.com/pulp-platform/common_cells",
+      "description": "Common SystemVerilog components",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": 828,
+      "forks": 215,
       "added_stars": "0 stars today"
     }
   ]

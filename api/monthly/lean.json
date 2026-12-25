@@ -2,7 +2,7 @@
   "title": "GitHub Lean Languages Daily Trending",
   "description": "Daily Trending of Lean Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 24 Dec 2026 08:14:03 GMT",
+  "pubDate": "Fri, 25 Dec 2026 08:33:47 GMT",
   "items": [
     {
       "title": "anthropics / formal-math",
@@ -10,9 +10,9 @@
       "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 2593,
-      "forks": 304,
-      "added_stars": "2,010 stars this month"
+      "stars": 2598,
+      "forks": 305,
+      "added_stars": "1,681 stars this month"
     },
     {
       "title": "google-deepmind / formal-conjectures",
@@ -20,19 +20,9 @@
       "description": "A collection of formalized statements of conjectures in Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 1570,
-      "forks": 976,
-      "added_stars": "179 stars this month"
-    },
-    {
-      "title": "leanprover / lean4",
-      "url": "https://github.com/leanprover/lean4",
-      "description": "Lean 4 programming language and theorem prover",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 11184,
-      "forks": 1234,
-      "added_stars": "917 stars this month"
+      "stars": 1572,
+      "forks": 979,
+      "added_stars": "176 stars this month"
     },
     {
       "title": "leanprover-community / mathlib4",
@@ -40,9 +30,19 @@
       "description": "The math library of Lean 4",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 4908,
-      "forks": 2120,
-      "added_stars": "298 stars this month"
+      "stars": 4913,
+      "forks": 2124,
+      "added_stars": "287 stars this month"
+    },
+    {
+      "title": "leanprover / lean4",
+      "url": "https://github.com/leanprover/lean4",
+      "description": "Lean 4 programming language and theorem prover",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 11200,
+      "forks": 1238,
+      "added_stars": "871 stars this month"
     },
     {
       "title": "leanprover-community / physlib",
@@ -50,9 +50,9 @@
       "description": "A project to digitalise results from physics into Lean.",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": 998,
-      "forks": 301,
-      "added_stars": "122 stars this month"
+      "stars": 1000,
+      "forks": 302,
+      "added_stars": "120 stars this month"
     },
     {
       "title": "leanprover / cslib",
@@ -62,7 +62,7 @@
       "languageColor": "#3d6ac9",
       "stars": 928,
       "forks": 263,
-      "added_stars": "82 stars this month"
+      "added_stars": "78 stars this month"
     },
     {
       "title": "leanprover-community / aesop",
@@ -72,7 +72,17 @@
       "languageColor": "#3d6ac9",
       "stars": 429,
       "forks": 64,
-      "added_stars": "10 stars this month"
+      "added_stars": "9 stars this month"
+    },
+    {
+      "title": "leanprover-community / ProofWidgets4",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "description": "Helper toolkit for creating your own Lean 4 UserWidgets",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 241,
+      "forks": 50,
+      "added_stars": "7 stars this month"
     },
     {
       "title": "leanprover-community / batteries",
@@ -81,18 +91,8 @@
       "language": "Lean",
       "languageColor": "#3d6ac9",
       "stars": 449,
-      "forks": 184,
-      "added_stars": "10 stars this month"
-    },
-    {
-      "title": "leanprover-community / ProofWidgets4",
-      "url": "https://github.com/leanprover-community/ProofWidgets4",
-      "description": "Helper toolkit for creating your own Lean 4 UserWidgets",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 240,
-      "forks": 50,
-      "added_stars": "6 stars this month"
+      "forks": 185,
+      "added_stars": "9 stars this month"
     },
     {
       "title": "leanprover-community / quote4",
@@ -105,16 +105,6 @@
       "added_stars": "2 stars this month"
     },
     {
-      "title": "leanprover / lean4-cli",
-      "url": "https://github.com/leanprover/lean4-cli",
-      "description": "A Lean 4 library for configuring Command Line Interfaces and parsing command line arguments.",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 133,
-      "forks": 32,
-      "added_stars": "5 stars this month"
-    },
-    {
       "title": "leanprover-community / LeanSearchClient",
       "url": "https://github.com/leanprover-community/LeanSearchClient",
       "description": "Syntax for searching with natural language from Lean, using https://leansearch.net/ (may extend to other services)",
@@ -123,6 +113,16 @@
       "stars": 42,
       "forks": 15,
       "added_stars": "3 stars this month"
+    },
+    {
+      "title": "leanprover / lean4-cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "description": "A Lean 4 library for configuring Command Line Interfaces and parsing command line arguments.",
+      "language": "Lean",
+      "languageColor": "#3d6ac9",
+      "stars": 133,
+      "forks": 32,
+      "added_stars": "5 stars this month"
     },
     {
       "title": "leanprover-community / plausible",
@@ -145,16 +145,6 @@
       "added_stars": "2 stars this month"
     },
     {
-      "title": "cslib-community / cslib-frontier",
-      "url": "https://github.com/cslib-community/cslib-frontier",
-      "description": "A frontier formalization of all of theoretical computer science built atop CSLib.",
-      "language": "Lean",
-      "languageColor": "#3d6ac9",
-      "stars": 108,
-      "forks": 85,
-      "added_stars": "46 stars this month"
-    },
-    {
       "title": "leanprover-community / mathlib3",
       "url": "https://github.com/leanprover-community/mathlib3",
       "description": "Lean 3's obsolete mathematical components library: please use mathlib4",
@@ -162,7 +152,7 @@
       "languageColor": "#3d6ac9",
       "stars": 1666,
       "forks": 293,
-      "added_stars": "3 stars this month"
+      "added_stars": "2 stars this month"
     }
   ]
 }

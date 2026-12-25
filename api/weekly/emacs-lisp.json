@@ -2,27 +2,17 @@
   "title": "GitHub Emacs-lisp Languages Daily Trending",
   "description": "Daily Trending of Emacs-lisp Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 24 Dec 2026 08:10:45 GMT",
+  "pubDate": "Fri, 25 Dec 2026 08:30:38 GMT",
   "items": [
-    {
-      "title": "xenodium / agent-shell",
-      "url": "https://github.com/xenodium/agent-shell",
-      "description": "Brings your favorite AI agents to Emacs, keeping you at home: familiar buffers and bindings, no terminal emulation. Powered by ACP.",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": 2186,
-      "forks": 285,
-      "added_stars": "24 stars this week"
-    },
     {
       "title": "google / styleguide",
       "url": "https://github.com/google/styleguide",
       "description": "Style guides for Google-originated open-source projects",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": 39977,
+      "stars": 39980,
       "forks": 12898,
-      "added_stars": "35 stars this week"
+      "added_stars": "36 stars this week"
     },
     {
       "title": "doomemacs / core",
@@ -32,7 +22,7 @@
       "languageColor": "#c065db",
       "stars": 22877,
       "forks": 3133,
-      "added_stars": "19 stars this week"
+      "added_stars": "18 stars this week"
     },
     {
       "title": "emacs-mirror / emacs",
@@ -40,9 +30,9 @@
       "description": "Mirror of GNU Emacs",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": 5276,
+      "stars": 5277,
       "forks": 1432,
-      "added_stars": "6 stars this week"
+      "added_stars": "7 stars this week"
     },
     {
       "title": "syl20bnr / spacemacs",
@@ -53,6 +43,16 @@
       "stars": 24559,
       "forks": 4805,
       "added_stars": "3 stars this week"
+    },
+    {
+      "title": "xenodium / agent-shell",
+      "url": "https://github.com/xenodium/agent-shell",
+      "description": "Brings your favorite AI agents to Emacs, keeping you at home: familiar buffers and bindings, no terminal emulation. Powered by ACP.",
+      "language": "Emacs Lisp",
+      "languageColor": "#c065db",
+      "stars": 2188,
+      "forks": 285,
+      "added_stars": "23 stars this week"
     },
     {
       "title": "emacs-lsp / lsp-mode",
@@ -70,19 +70,9 @@
       "description": "A machine learning accelerator core designed for energy-efficient AI at the edge.",
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
-      "stars": 2776,
+      "stars": 2782,
       "forks": 401,
-      "added_stars": "13 stars this week"
-    },
-    {
-      "title": "dakra / ghostel",
-      "url": "https://github.com/dakra/ghostel",
-      "description": "Terminal emulator powered by libghostty",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": 1224,
-      "forks": 83,
-      "added_stars": "13 stars this week"
+      "added_stars": "16 stars this week"
     },
     {
       "title": "melpa / melpa",
@@ -91,18 +81,8 @@
       "language": "Emacs Lisp",
       "languageColor": "#c065db",
       "stars": 2995,
-      "forks": 2857,
+      "forks": 2858,
       "added_stars": "1 star this week"
-    },
-    {
-      "title": "karthink / gptel",
-      "url": "https://github.com/karthink/gptel",
-      "description": "A simple, extensible LLM client for Emacs",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": 3587,
-      "forks": 467,
-      "added_stars": "11 stars this week"
     },
     {
       "title": "magit / magit",
@@ -113,16 +93,6 @@
       "stars": 7270,
       "forks": 878,
       "added_stars": "3 stars this week"
-    },
-    {
-      "title": "magit / transient",
-      "url": "https://github.com/magit/transient",
-      "description": "Transient commands",
-      "language": "Emacs Lisp",
-      "languageColor": "#c065db",
-      "stars": 895,
-      "forks": 77,
-      "added_stars": "0 stars this week"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Daily Trending",
   "description": "Daily Trending of Go Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 24 Dec 2026 08:10:45 GMT",
+  "pubDate": "Fri, 25 Dec 2026 08:30:38 GMT",
   "items": [
     {
       "title": "aquasecurity / trivy",
@@ -10,79 +10,9 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 41338,
-      "forks": 1123,
-      "added_stars": "1,025 stars this week"
-    },
-    {
-      "title": "aldinokemal / go-whatsapp-web-multidevice",
-      "url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
-      "description": "GOWA - WhatsApp REST API with support for UI, Voice & Video Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 5340,
-      "forks": 1308,
-      "added_stars": "116 stars this week"
-    },
-    {
-      "title": "HuskerMinion / techo5",
-      "url": "https://github.com/HuskerMinion/techo5",
-      "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 2011,
-      "forks": 242,
-      "added_stars": "815 stars this week"
-    },
-    {
-      "title": "sundowndev / phoneinfoga",
-      "url": "https://github.com/sundowndev/phoneinfoga",
-      "description": "Information gathering framework for phone numbers",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 19087,
-      "forks": 6679,
-      "added_stars": "158 stars this week"
-    },
-    {
-      "title": "podman-container-tools / podman",
-      "url": "https://github.com/podman-container-tools/podman",
-      "description": "Podman: A tool for managing OCI containers and pods.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 33600,
-      "forks": 3538,
-      "added_stars": "89 stars this week"
-    },
-    {
-      "title": "Armur-Ai / Pentest-Swarm-AI",
-      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
-      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3818,
-      "forks": 760,
-      "added_stars": "249 stars this week"
-    },
-    {
-      "title": "t8y2 / motty",
-      "url": "https://github.com/t8y2/motty",
-      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 5447,
-      "forks": 513,
-      "added_stars": "972 stars this week"
-    },
-    {
-      "title": "betterleaks / betterleaks",
-      "url": "https://github.com/betterleaks/betterleaks",
-      "description": "Find leaked secrets everywhere.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 3680,
-      "forks": 286,
-      "added_stars": "324 stars this week"
+      "stars": 41361,
+      "forks": 1129,
+      "added_stars": "711 stars this week"
     },
     {
       "title": "ollama / ollama",
@@ -90,89 +20,19 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 191243,
-      "forks": 19849,
-      "added_stars": "950 stars this week"
+      "stars": 191333,
+      "forks": 19877,
+      "added_stars": "949 stars this week"
     },
     {
-      "title": "eugenioenko / ttt",
-      "url": "https://github.com/eugenioenko/ttt",
-      "description": "TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config.",
+      "title": "kubernetes / kubernetes",
+      "url": "https://github.com/kubernetes/kubernetes",
+      "description": "Production-Grade Container Scheduling and Management",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 1476,
-      "forks": 185,
-      "added_stars": "135 stars this week"
-    },
-    {
-      "title": "istio / istio",
-      "url": "https://github.com/istio/istio",
-      "description": "Connect, secure, control, and observe services.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 38639,
-      "forks": 8523,
-      "added_stars": "50 stars this week"
-    },
-    {
-      "title": "dagucloud / dagu",
-      "url": "https://github.com/dagucloud/dagu",
-      "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 4913,
-      "forks": 500,
-      "added_stars": "76 stars this week"
-    },
-    {
-      "title": "gofiber / fiber",
-      "url": "https://github.com/gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 41185,
-      "forks": 2199,
-      "added_stars": "551 stars this week"
-    },
-    {
-      "title": "meshery / meshery",
-      "url": "https://github.com/meshery/meshery",
-      "description": "Meshery, the cloud native manager",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 12652,
-      "forks": 4624,
-      "added_stars": "132 stars this week"
-    },
-    {
-      "title": "mudler / LocalAI",
-      "url": "https://github.com/mudler/LocalAI",
-      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 51117,
-      "forks": 4734,
-      "added_stars": "230 stars this week"
-    },
-    {
-      "title": "keploy / keploy",
-      "url": "https://github.com/keploy/keploy",
-      "description": "Open-source platform for creating safe, isolated production sandboxes for API, integration, and E2E testing.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 20483,
-      "forks": 2528,
-      "added_stars": "278 stars this week"
-    },
-    {
-      "title": "misakano7545 / workbuddy2api-panel",
-      "url": "https://github.com/misakano7545/workbuddy2api-panel",
-      "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": 2265,
-      "forks": 542,
-      "added_stars": "270 stars this week"
+      "stars": 127834,
+      "forks": 44606,
+      "added_stars": "253 stars this week"
     },
     {
       "title": "go-gitea / gitea",
@@ -180,19 +40,209 @@
       "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 59818,
-      "forks": 7572,
-      "added_stars": "170 stars this week"
+      "stars": 59835,
+      "forks": 7573,
+      "added_stars": "173 stars this week"
     },
     {
-      "title": "pocket-id / pocket-id",
-      "url": "https://github.com/pocket-id/pocket-id",
-      "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
+      "title": "skydive-project / skydive",
+      "url": "https://github.com/skydive-project/skydive",
+      "description": "An open source real-time network topology and protocols analyzer",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": 11194,
-      "forks": 388,
-      "added_stars": "200 stars this week"
+      "stars": 3313,
+      "forks": 497,
+      "added_stars": "270 stars this week"
+    },
+    {
+      "title": "containerd / containerd",
+      "url": "https://github.com/containerd/containerd",
+      "description": "An open and reliable container runtime",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 21658,
+      "forks": 4307,
+      "added_stars": "65 stars this week"
+    },
+    {
+      "title": "HuskerMinion / techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 2176,
+      "forks": 246,
+      "added_stars": "944 stars this week"
+    },
+    {
+      "title": "podman-container-tools / podman",
+      "url": "https://github.com/podman-container-tools/podman",
+      "description": "Podman: A tool for managing OCI containers and pods.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 33605,
+      "forks": 3541,
+      "added_stars": "90 stars this week"
+    },
+    {
+      "title": "grafana / grafana",
+      "url": "https://github.com/grafana/grafana",
+      "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 78573,
+      "forks": 15122,
+      "added_stars": "182 stars this week"
+    },
+    {
+      "title": "Armur-Ai / Pentest-Swarm-AI",
+      "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+      "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3823,
+      "forks": 760,
+      "added_stars": "246 stars this week"
+    },
+    {
+      "title": "gofiber / fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 41193,
+      "forks": 2208,
+      "added_stars": "353 stars this week"
+    },
+    {
+      "title": "cockroachdb / cockroach",
+      "url": "https://github.com/cockroachdb/cockroach",
+      "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 32746,
+      "forks": 4205,
+      "added_stars": "81 stars this week"
+    },
+    {
+      "title": "hashicorp / terraform",
+      "url": "https://github.com/hashicorp/terraform",
+      "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 50608,
+      "forks": 10603,
+      "added_stars": "149 stars this week"
+    },
+    {
+      "title": "rclone / rclone",
+      "url": "https://github.com/rclone/rclone",
+      "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 61939,
+      "forks": 5938,
+      "added_stars": "190 stars this week"
+    },
+    {
+      "title": "t8y2 / motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 5574,
+      "forks": 523,
+      "added_stars": "861 stars this week"
+    },
+    {
+      "title": "traefik / traefik",
+      "url": "https://github.com/traefik/traefik",
+      "description": "The Cloud Native Application Proxy",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 66170,
+      "forks": 6423,
+      "added_stars": "195 stars this week"
+    },
+    {
+      "title": "golang / go",
+      "url": "https://github.com/golang/go",
+      "description": "The Go programming language",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 138533,
+      "forks": 19602,
+      "added_stars": "413 stars this week"
+    },
+    {
+      "title": "istio / istio",
+      "url": "https://github.com/istio/istio",
+      "description": "Connect, secure, control, and observe services.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 38637,
+      "forks": 8520,
+      "added_stars": "48 stars this week"
+    },
+    {
+      "title": "etcd-io / etcd",
+      "url": "https://github.com/etcd-io/etcd",
+      "description": "Distributed reliable key-value store for the most critical data of a distributed system",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 52854,
+      "forks": 10706,
+      "added_stars": "114 stars this week"
+    },
+    {
+      "title": "betterleaks / betterleaks",
+      "url": "https://github.com/betterleaks/betterleaks",
+      "description": "Find leaked secrets everywhere.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 3697,
+      "forks": 286,
+      "added_stars": "321 stars this week"
+    },
+    {
+      "title": "pulumi / pulumi",
+      "url": "https://github.com/pulumi/pulumi",
+      "description": "Pulumi - Infrastructure as Code in any programming language 🚀",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 26059,
+      "forks": 1556,
+      "added_stars": "58 stars this week"
+    },
+    {
+      "title": "mudler / LocalAI",
+      "url": "https://github.com/mudler/LocalAI",
+      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 51133,
+      "forks": 4740,
+      "added_stars": "237 stars this week"
+    },
+    {
+      "title": "aldinokemal / go-whatsapp-web-multidevice",
+      "url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
+      "description": "GOWA - WhatsApp REST API with support for UI, Voice & Video Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 5348,
+      "forks": 1309,
+      "added_stars": "125 stars this week"
+    },
+    {
+      "title": "jaegertracing / jaeger",
+      "url": "https://github.com/jaegertracing/jaeger",
+      "description": "CNCF Jaeger, a Distributed Tracing Platform",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": 23584,
+      "forks": 3409,
+      "added_stars": "64 stars this week"
     }
   ]
 }

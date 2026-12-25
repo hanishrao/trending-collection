@@ -2,17 +2,27 @@
   "title": "GitHub Cuda Languages Daily Trending",
   "description": "Daily Trending of Cuda Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Thu, 24 Dec 2026 08:14:03 GMT",
+  "pubDate": "Fri, 25 Dec 2026 08:33:47 GMT",
   "items": [
+    {
+      "title": "flashinfer-ai / flashinfer",
+      "url": "https://github.com/flashinfer-ai/flashinfer",
+      "description": "FlashInfer: Kernel Library for LLM Serving",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": 7176,
+      "forks": 2027,
+      "added_stars": "175 stars this month"
+    },
     {
       "title": "karpathy / llm.c",
       "url": "https://github.com/karpathy/llm.c",
       "description": "LLM training in simple, raw C/CUDA",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 31773,
-      "forks": 3861,
-      "added_stars": "281 stars this month"
+      "stars": 31779,
+      "forks": 3862,
+      "added_stars": "280 stars this month"
     },
     {
       "title": "HenryNdubuaku / intelligent-systems-compendium",
@@ -20,29 +30,9 @@
       "description": "Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 7883,
+      "stars": 7884,
       "forks": 983,
-      "added_stars": "164 stars this month"
-    },
-    {
-      "title": "flashinfer-ai / flashinfer",
-      "url": "https://github.com/flashinfer-ai/flashinfer",
-      "description": "FlashInfer: Kernel Library for LLM Serving",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": 7165,
-      "forks": 2019,
-      "added_stars": "177 stars this month"
-    },
-    {
-      "title": "deepseek-ai / DeepEP",
-      "url": "https://github.com/deepseek-ai/DeepEP",
-      "description": "DeepEP: an efficient expert-parallel communication library",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": 10546,
-      "forks": 1588,
-      "added_stars": "88 stars this month"
+      "added_stars": "161 stars this month"
     },
     {
       "title": "NVIDIA / cuvs",
@@ -50,19 +40,29 @@
       "description": "cuVS - a library for vector search and clustering on the GPU",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 923,
-      "forks": 285,
-      "added_stars": "20 stars this month"
+      "stars": 922,
+      "forks": 284,
+      "added_stars": "19 stars this month"
+    },
+    {
+      "title": "deepseek-ai / DeepEP",
+      "url": "https://github.com/deepseek-ai/DeepEP",
+      "description": "DeepEP: an efficient expert-parallel communication library",
+      "language": "Cuda",
+      "languageColor": "#3A4E3A",
+      "stars": 10553,
+      "forks": 1592,
+      "added_stars": "90 stars this month"
     },
     {
       "title": "bpx03 / QEngine",
       "url": "https://github.com/bpx03/QEngine",
-      "description": "Fast open-source (MIT) LLM engine in C++/CUDA for NVIDIA RTX 3000/4000/5000 cards, on Linux and Windows (simple installer with a local chat). Seven models, one OpenAI/Anthropic-compatible server: Qwen4-35B-A3B, Qwen3.8-Flash-Next, Qwen3.8-27B, DeepSeek-V4.1-Flash, GLM-5.3-Flash, gpt-oss-120B, Inkling-2-Mini. Up to 1M context.",
-      "language": "Cuda",
-      "languageColor": "#3A4E3A",
-      "stars": 292,
-      "forks": 44,
-      "added_stars": "204 stars this month"
+      "description": "Fast open-source (MIT) LLM engine for NVIDIA RTX 3000/4000/5000 cards, Linux and Windows. Runs Mistral 5 Nano, Muse Glimmer 1.5, Qwen4-35B-A3B, Qwen3.8-27B, Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, GLM-5.3-Flash, gpt-oss-120B and Inkling-2-Mini on one to three 24 GB cards. OpenAI and Anthropic API, up to 1M context.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": 304,
+      "forks": 45,
+      "added_stars": "222 stars this month"
     },
     {
       "title": "NVIDIA / cuopt",
@@ -70,9 +70,9 @@
       "description": "GPU accelerated decision optimization",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 1169,
+      "stars": 1170,
       "forks": 281,
-      "added_stars": "47 stars this month"
+      "added_stars": "42 stars this month"
     },
     {
       "title": "deepseek-ai / DeepGEMM",
@@ -80,9 +80,9 @@
       "description": "DeepGEMM: clean and efficient BLAS kernel library on GPU",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 9296,
-      "forks": 1621,
-      "added_stars": "91 stars this month"
+      "stars": 9299,
+      "forks": 1623,
+      "added_stars": "88 stars this month"
     },
     {
       "title": "NVIDIA / nccl-tests",
@@ -91,8 +91,8 @@
       "language": "Cuda",
       "languageColor": "#3A4E3A",
       "stars": 1724,
-      "forks": 416,
-      "added_stars": "16 stars this month"
+      "forks": 415,
+      "added_stars": "14 stars this month"
     },
     {
       "title": "NVlabs / instant-ngp",
@@ -100,9 +100,9 @@
       "description": "Instant neural graphics primitives: lightning fast NeRF and more",
       "language": "Cuda",
       "languageColor": "#3A4E3A",
-      "stars": 17642,
-      "forks": 2067,
-      "added_stars": "50 stars this month"
+      "stars": 17645,
+      "forks": 2066,
+      "added_stars": "53 stars this month"
     }
   ]
 }
