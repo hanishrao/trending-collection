@@ -4,46 +4,11 @@
   <title>GitHub C++ Languages Daily Trending</title>
   <description>Daily Trending of C++ Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Fri, 25 Dec 2026 08:30:38 GMT</pubDate>
+  <pubDate>Sat, 26 Dec 2026 08:05:07 GMT</pubDate>
   <item>
     <title>deepseek-ai / 3FS</title>
     <link>https://github.com/deepseek-ai/3FS</link>
     <description>A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</description>
-  </item>
-  <item>
-    <title>jesdga95 / basalt</title>
-    <link>https://github.com/jesdga95/basalt</link>
-    <description>Local inference engine optimized for NVIDIA Blackwell</description>
-  </item>
-  <item>
-    <title>ClickHouse / ClickHouse</title>
-    <link>https://github.com/ClickHouse/ClickHouse</link>
-    <description>ClickHouse® is a real-time analytics database management system</description>
-  </item>
-  <item>
-    <title>godotengine / godot</title>
-    <link>https://github.com/godotengine/godot</link>
-    <description>Godot Engine – Multi-platform 2D and 3D game engine</description>
-  </item>
-  <item>
-    <title>incoai / splash</title>
-    <link>https://github.com/incoai/splash</link>
-    <description>A local inference engine for Apple silicon, built around the model.</description>
-  </item>
-  <item>
-    <title>MariaDB / server</title>
-    <link>https://github.com/MariaDB/server</link>
-    <description>MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.</description>
-  </item>
-  <item>
-    <title>microsoft / onnxruntime</title>
-    <link>https://github.com/microsoft/onnxruntime</link>
-    <description>ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator</description>
-  </item>
-  <item>
-    <title>jrouwe / JoltPhysics</title>
-    <link>https://github.com/jrouwe/JoltPhysics</link>
-    <description>A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.</description>
   </item>
   <item>
     <title>electron / electron</title>
@@ -51,19 +16,9 @@
     <description>Build cross-platform desktop apps with JavaScript, HTML, and CSS</description>
   </item>
   <item>
-    <title>0xShug0 / audio.cpp</title>
-    <link>https://github.com/0xShug0/audio.cpp</link>
-    <description>An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.</description>
-  </item>
-  <item>
-    <title>grpc / grpc</title>
-    <link>https://github.com/grpc/grpc</link>
-    <description>C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)</description>
-  </item>
-  <item>
-    <title>tensorflow / tensorflow</title>
-    <link>https://github.com/tensorflow/tensorflow</link>
-    <description>An Open Source Machine Learning Framework for Everyone</description>
+    <title>ClickHouse / ClickHouse</title>
+    <link>https://github.com/ClickHouse/ClickHouse</link>
+    <description>ClickHouse® is a real-time analytics database management system</description>
   </item>
   <item>
     <title>dmlc / xgboost</title>
@@ -71,9 +26,34 @@
     <description>Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow</description>
   </item>
   <item>
-    <title>mw00 / project-maya</title>
-    <link>https://github.com/mw00/project-maya</link>
-    <description>Run 26B-748B open MoE models locally across VRAM, RAM &amp; NVMe on NVIDIA, AMD &amp; Intel Arc (from 8 GB VRAM). Browser dashboard, OpenAI/Anthropic APIs, Linux &amp; Windows.</description>
+    <title>godotengine / godot</title>
+    <link>https://github.com/godotengine/godot</link>
+    <description>Godot Engine – Multi-platform 2D and 3D game engine</description>
+  </item>
+  <item>
+    <title>jesdga95 / basalt</title>
+    <link>https://github.com/jesdga95/basalt</link>
+    <description>Local inference engine optimized for NVIDIA Blackwell</description>
+  </item>
+  <item>
+    <title>jrouwe / JoltPhysics</title>
+    <link>https://github.com/jrouwe/JoltPhysics</link>
+    <description>A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.</description>
+  </item>
+  <item>
+    <title>MariaDB / server</title>
+    <link>https://github.com/MariaDB/server</link>
+    <description>MariaDB server is a community developed fork of MySQL server. Started by core members of the original MySQL team, MariaDB actively works with outside developers to deliver the most featureful, stable, and sanely licensed open SQL server in the industry.</description>
+  </item>
+  <item>
+    <title>incoai / splash</title>
+    <link>https://github.com/incoai/splash</link>
+    <description>A local inference engine for Apple silicon, built around the model.</description>
+  </item>
+  <item>
+    <title>0xShug0 / audio.cpp</title>
+    <link>https://github.com/0xShug0/audio.cpp</link>
+    <description>An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.</description>
   </item>
   <item>
     <title>mongodb / mongo</title>
@@ -81,9 +61,34 @@
     <description>The MongoDB Database</description>
   </item>
   <item>
-    <title>ggml-org / llama.cpp</title>
-    <link>https://github.com/ggml-org/llama.cpp</link>
-    <description>LLM inference in C/C++</description>
+    <title>microsoft / onnxruntime</title>
+    <link>https://github.com/microsoft/onnxruntime</link>
+    <description>ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator</description>
+  </item>
+  <item>
+    <title>tesseract-ocr / tesseract</title>
+    <link>https://github.com/tesseract-ocr/tesseract</link>
+    <description>Tesseract Open Source OCR Engine (main repository)</description>
+  </item>
+  <item>
+    <title>grpc / grpc</title>
+    <link>https://github.com/grpc/grpc</link>
+    <description>C++ based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)</description>
+  </item>
+  <item>
+    <title>mzzvxm / LARecomp</title>
+    <link>https://github.com/mzzvxm/LARecomp</link>
+    <description>A static recompilation project for Windows, MacOS and Linux (x86-64), built on the ReXGlue SDK.</description>
+  </item>
+  <item>
+    <title>official-stockfish / Stockfish</title>
+    <link>https://github.com/official-stockfish/Stockfish</link>
+    <description>A free and strong UCI chess engine</description>
+  </item>
+  <item>
+    <title>MrNeRF / LichtFeld-Studio</title>
+    <link>https://github.com/MrNeRF/LichtFeld-Studio</link>
+    <description>Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.</description>
   </item>
 </channel>
 </rss>

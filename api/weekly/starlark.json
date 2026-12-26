@@ -2,8 +2,18 @@
   "title": "GitHub Starlark Languages Daily Trending",
   "description": "Daily Trending of Starlark Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 25 Dec 2026 08:30:38 GMT",
+  "pubDate": "Sat, 26 Dec 2026 08:05:07 GMT",
   "items": [
+    {
+      "title": "bazelbuild / rules_rust",
+      "url": "https://github.com/bazelbuild/rules_rust",
+      "description": "Rust rules for Bazel",
+      "language": "Starlark",
+      "languageColor": "#76d275",
+      "stars": 864,
+      "forks": 709,
+      "added_stars": "5 stars this week"
+    },
     {
       "title": "tronbyt / apps",
       "url": "https://github.com/tronbyt/apps",
@@ -15,24 +25,14 @@
       "added_stars": "2 stars this week"
     },
     {
-      "title": "bazelbuild / rules_rust",
-      "url": "https://github.com/bazelbuild/rules_rust",
-      "description": "Rust rules for Bazel",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 864,
-      "forks": 709,
-      "added_stars": "7 stars this week"
-    },
-    {
       "title": "googleapis / googleapis",
       "url": "https://github.com/googleapis/googleapis",
       "description": "Public interface definitions of Google APIs.",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 8879,
-      "forks": 2640,
-      "added_stars": "12 stars this week"
+      "stars": 8880,
+      "forks": 2641,
+      "added_stars": "14 stars this week"
     },
     {
       "title": "bazel-contrib / rules_python",
@@ -41,7 +41,7 @@
       "language": "Starlark",
       "languageColor": "#76d275",
       "stars": 696,
-      "forks": 753,
+      "forks": 754,
       "added_stars": "1 star this week"
     },
     {
@@ -52,7 +52,7 @@
       "languageColor": "#76d275",
       "stars": 274,
       "forks": 86,
-      "added_stars": "1 star this week"
+      "added_stars": "0 stars this week"
     },
     {
       "title": "bazelbuild / bazel-central-registry",
@@ -65,23 +65,13 @@
       "added_stars": "2 stars this week"
     },
     {
-      "title": "uber / hermetic_cc_toolchain",
-      "url": "https://github.com/uber/hermetic_cc_toolchain",
-      "description": "Bazel C/C++ toolchain for cross-compiling C/C++ programs",
+      "title": "bazelbuild / rules_cc",
+      "url": "https://github.com/bazelbuild/rules_cc",
+      "description": "C++ Rules for Bazel",
       "language": "Starlark",
       "languageColor": "#76d275",
-      "stars": 406,
-      "forks": 97,
-      "added_stars": "0 stars this week"
-    },
-    {
-      "title": "bazelbuild / apple_support",
-      "url": "https://github.com/bazelbuild/apple_support",
-      "description": "Apple support for Bazel rules",
-      "language": "Starlark",
-      "languageColor": "#76d275",
-      "stars": 111,
-      "forks": 81,
+      "stars": 253,
+      "forks": 221,
       "added_stars": "0 stars this week"
     }
   ]

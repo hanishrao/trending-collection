@@ -2,7 +2,7 @@
   "title": "GitHub Hcl Languages Daily Trending",
   "description": "Daily Trending of Hcl Languages in GitHub",
   "link": "https://github.com/trending",
-  "pubDate": "Fri, 25 Dec 2026 08:30:38 GMT",
+  "pubDate": "Sat, 26 Dec 2026 08:05:07 GMT",
   "items": [
     {
       "title": "terraform-aws-modules / terraform-aws-vpc",
@@ -22,7 +22,7 @@
       "languageColor": "#844FBA",
       "stars": 2172,
       "forks": 1304,
-      "added_stars": "4 stars this week"
+      "added_stars": "3 stars this week"
     },
     {
       "title": "terraform-aws-modules / terraform-aws-eks",
@@ -30,9 +30,29 @@
       "description": "Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 5024,
+      "stars": 5025,
       "forks": 4420,
-      "added_stars": "3 stars this week"
+      "added_stars": "4 stars this week"
+    },
+    {
+      "title": "cloudposse / terraform-aws-ecs-container-definition",
+      "url": "https://github.com/cloudposse/terraform-aws-ecs-container-definition",
+      "description": "Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 350,
+      "forks": 237,
+      "added_stars": "0 stars this week"
+    },
+    {
+      "title": "bridgecrewio / checkov-action",
+      "url": "https://github.com/bridgecrewio/checkov-action",
+      "description": "This GitHub Action runs Checkov against infrastructure-as-code, open source packages, container images, and CI/CD configurations to identify misconfigurations, vulnerabilities, and license compliance issues.",
+      "language": "HCL",
+      "languageColor": "#844FBA",
+      "stars": 322,
+      "forks": 117,
+      "added_stars": "0 stars this week"
     },
     {
       "title": "terraform-aws-modules / terraform-aws-alb",
@@ -45,13 +65,13 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "terraform-aws-modules / terraform-aws-rds-aurora",
-      "url": "https://github.com/terraform-aws-modules/terraform-aws-rds-aurora",
-      "description": "Terraform module to create AWS RDS Aurora resources 🇺🇦",
+      "title": "GoogleCloudPlatform / terraform-google-cloud-armor",
+      "url": "https://github.com/GoogleCloudPlatform/terraform-google-cloud-armor",
+      "description": "Deploy Cloud Armor security policy",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 419,
-      "forks": 611,
+      "stars": 56,
+      "forks": 48,
       "added_stars": "0 stars this week"
     },
     {
@@ -65,14 +85,14 @@
       "added_stars": "0 stars this week"
     },
     {
-      "title": "cloudposse / terraform-aws-ecs-container-definition",
-      "url": "https://github.com/cloudposse/terraform-aws-ecs-container-definition",
-      "description": "Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource",
+      "title": "ministryofjustice / modernisation-platform",
+      "url": "https://github.com/ministryofjustice/modernisation-platform",
+      "description": "A place for the core work of the Modernisation Platform • This repository is defined and managed in Terraform",
       "language": "HCL",
       "languageColor": "#844FBA",
-      "stars": 350,
-      "forks": 237,
-      "added_stars": "0 stars this week"
+      "stars": 726,
+      "forks": 281,
+      "added_stars": "1 star this week"
     }
   ]
 }

@@ -4,41 +4,16 @@
   <title>GitHub Hcl Languages Daily Trending</title>
   <description>Daily Trending of Hcl Languages in GitHub</description>
   <link>https://github.com/trending</link>
-  <pubDate>Fri, 25 Dec 2026 08:28:23 GMT</pubDate>
-  <item>
-    <title>terraform-aws-modules / terraform-aws-eks</title>
-    <link>https://github.com/terraform-aws-modules/terraform-aws-eks</link>
-    <description>Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦</description>
-  </item>
-  <item>
-    <title>GoogleCloudPlatform / cloud-foundation-fabric</title>
-    <link>https://github.com/GoogleCloudPlatform/cloud-foundation-fabric</link>
-    <description>End-to-end modular samples and landing zones toolkit for Terraform on GCP.</description>
-  </item>
-  <item>
-    <title>terraform-google-modules / terraform-google-iam</title>
-    <link>https://github.com/terraform-google-modules/terraform-google-iam</link>
-    <description>Manages multiple IAM roles for resources on Google Cloud</description>
-  </item>
+  <pubDate>Sat, 26 Dec 2026 08:02:55 GMT</pubDate>
   <item>
     <title>terraform-aws-modules / terraform-aws-vpc</title>
     <link>https://github.com/terraform-aws-modules/terraform-aws-vpc</link>
     <description>Terraform module to create AWS VPC resources 🇺🇦</description>
   </item>
   <item>
-    <title>terraform-google-modules / terraform-google-network</title>
-    <link>https://github.com/terraform-google-modules/terraform-google-network</link>
-    <description>Sets up a new VPC network on Google Cloud</description>
-  </item>
-  <item>
-    <title>terraform-google-modules / terraform-google-project-factory</title>
-    <link>https://github.com/terraform-google-modules/terraform-google-project-factory</link>
-    <description>Creates an opinionated Google Cloud project by using Shared VPC, IAM, and Google Cloud APIs</description>
-  </item>
-  <item>
-    <title>cloudposse / terraform-aws-ecs-container-definition</title>
-    <link>https://github.com/cloudposse/terraform-aws-ecs-container-definition</link>
-    <description>Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource</description>
+    <title>semgrep / semgrep-rules</title>
+    <link>https://github.com/semgrep/semgrep-rules</link>
+    <description>Semgrep Community Edition rules, maintained by Semgrep and the community. Free to use under the Semgrep Rules License.</description>
   </item>
   <item>
     <title>chainguard-images / images</title>
@@ -46,34 +21,79 @@
     <description>Public Chainguard Images</description>
   </item>
   <item>
-    <title>terraform-google-modules / terraform-google-service-accounts</title>
-    <link>https://github.com/terraform-google-modules/terraform-google-service-accounts</link>
-    <description>Creates one or more service accounts and grants them basic roles</description>
-  </item>
-  <item>
-    <title>terraform-google-modules / terraform-google-sql-db</title>
-    <link>https://github.com/terraform-google-modules/terraform-google-sql-db</link>
-    <description>Creates a Cloud SQL database instance</description>
-  </item>
-  <item>
     <title>terraform-google-modules / terraform-google-vm</title>
     <link>https://github.com/terraform-google-modules/terraform-google-vm</link>
     <description>Provisions VMs in Google Cloud</description>
   </item>
   <item>
-    <title>terraform-google-modules / terraform-google-cloud-dns</title>
-    <link>https://github.com/terraform-google-modules/terraform-google-cloud-dns</link>
-    <description>Creates and manages Cloud DNS public or private zones and their records</description>
+    <title>cloudposse / terraform-aws-ecs-container-definition</title>
+    <link>https://github.com/cloudposse/terraform-aws-ecs-container-definition</link>
+    <description>Terraform module to generate well-formed JSON documents (container definitions) that are passed to the aws_ecs_task_definition Terraform resource</description>
   </item>
   <item>
-    <title>terraform-aws-modules / terraform-aws-dynamodb-table</title>
-    <link>https://github.com/terraform-aws-modules/terraform-aws-dynamodb-table</link>
-    <description>Terraform module to create AWS DynamoDB resources 🇺🇦</description>
+    <title>RaJiska / terraform-aws-fck-nat</title>
+    <link>https://github.com/RaJiska/terraform-aws-fck-nat</link>
+    <description>Terraform module for fck-nat</description>
+  </item>
+  <item>
+    <title>terraform-google-modules / terraform-google-kms</title>
+    <link>https://github.com/terraform-google-modules/terraform-google-kms</link>
+    <description>Allows managing a keyring, zero or more keys in the keyring, and IAM role bindings on individual keys</description>
+  </item>
+  <item>
+    <title>terraform-google-modules / terraform-google-pubsub</title>
+    <link>https://github.com/terraform-google-modules/terraform-google-pubsub</link>
+    <description>Creates Pub/Sub topic and subscriptions associated with the topic</description>
   </item>
   <item>
     <title>terraform-aws-modules / terraform-aws-alb</title>
     <link>https://github.com/terraform-aws-modules/terraform-aws-alb</link>
     <description>Terraform module to create AWS Application/Network Load Balancer (ALB/NLB) resources 🇺🇦</description>
+  </item>
+  <item>
+    <title>piyushsachdeva / Terraform-Full-Course-Aws</title>
+    <link>https://github.com/piyushsachdeva/Terraform-Full-Course-Aws</link>
+    <description></description>
+  </item>
+  <item>
+    <title>cloudposse / terraform-aws-elasticache-redis</title>
+    <link>https://github.com/cloudposse/terraform-aws-elasticache-redis</link>
+    <description>Terraform module to provision an ElastiCache Redis Cluster</description>
+  </item>
+  <item>
+    <title>terraform-aws-modules / terraform-aws-eks</title>
+    <link>https://github.com/terraform-aws-modules/terraform-aws-eks</link>
+    <description>Terraform module to create Amazon Elastic Kubernetes (EKS) resources 🇺🇦</description>
+  </item>
+  <item>
+    <title>cloudposse / terraform-aws-s3-bucket</title>
+    <link>https://github.com/cloudposse/terraform-aws-s3-bucket</link>
+    <description>Terraform module that creates an S3 bucket with an optional IAM user for external CI/CD systems</description>
+  </item>
+  <item>
+    <title>GoogleCloudPlatform / cloud-foundation-fabric</title>
+    <link>https://github.com/GoogleCloudPlatform/cloud-foundation-fabric</link>
+    <description>End-to-end modular samples and landing zones toolkit for Terraform on GCP.</description>
+  </item>
+  <item>
+    <title>bridgecrewio / checkov-action</title>
+    <link>https://github.com/bridgecrewio/checkov-action</link>
+    <description>This GitHub Action runs Checkov against infrastructure-as-code, open source packages, container images, and CI/CD configurations to identify misconfigurations, vulnerabilities, and license compliance issues.</description>
+  </item>
+  <item>
+    <title>terraform-google-modules / terraform-google-service-accounts</title>
+    <link>https://github.com/terraform-google-modules/terraform-google-service-accounts</link>
+    <description>Creates one or more service accounts and grants them basic roles</description>
+  </item>
+  <item>
+    <title>terraform-google-modules / terraform-google-cloud-storage</title>
+    <link>https://github.com/terraform-google-modules/terraform-google-cloud-storage</link>
+    <description>Creates one or more Cloud Storage buckets and assigns basic permissions on them to arbitrary users</description>
+  </item>
+  <item>
+    <title>terraform-google-modules / terraform-google-lb-http</title>
+    <link>https://github.com/terraform-google-modules/terraform-google-lb-http</link>
+    <description>Creates a global HTTP load balancer for Compute Engine by using forwarding rules</description>
   </item>
 </channel>
 </rss>
